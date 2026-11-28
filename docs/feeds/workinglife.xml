@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:26:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:37:43 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>人生如梦，快50的老登</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/353963</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/353963</guid>
+      <author>baicainiumao</author>
+      <pubDate>Sat, 28 Nov 2026 15:27:05 +0000</pubDate>
+      <description><![CDATA[今年还能年入100是不是很不错了<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>我看BOSS直聘上的程序员职位一大堆啊</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/353958</link>
@@ -392,14 +400,6 @@
       <author>inception10</author>
       <pubDate>Tue, 24 Nov 2026 03:37:34 +0000</pubDate>
       <description><![CDATA[是不是双方在 APEC 上又谈成了什么？]]></description>
-    </item>
-    <item>
-      <title>电子社保卡全国联网吗</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/353272</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/353272</guid>
-      <author>freyoneby</author>
-      <pubDate>Tue, 24 Nov 2026 03:13:09 +0000</pubDate>
-      <description><![CDATA[查讯外省的社保记录，查不到<br/>- 来自 水木社区APP v3.5.7]]></description>
     </item>
   </channel>
 </rss>
