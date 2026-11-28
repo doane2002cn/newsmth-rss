@@ -5,9 +5,48 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 03:16:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:26:43 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>数学教授要转行AI吗？能转行AI吗？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040131</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040131</guid>
+      <author>piyao</author>
+      <pubDate>Sat, 28 Nov 2026 10:03:28 +0000</pubDate>
+      <description><![CDATA[人类数学科研已经完全被AI超越了<br/>数学教授还能做什么？]]></description>
+    </item>
+    <item>
+      <title>清华应该算好学校吧，实在不知道报那个，建议报这个</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040104</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040104</guid>
+      <author>dataee</author>
+      <pubDate>Sat, 28 Nov 2026 07:44:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>重庆副校长被查，80后，数学教授</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040054</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040054</guid>
+      <author>popcorners</author>
+      <pubDate>Sat, 28 Nov 2026 05:21:07 +0000</pubDate>
+      <description><![CDATA[长期致力于现代偏微分方程理论及应用研究，主持国家自然科学基金面上项目、青年项目以及省部级科研项目20余项，在《Journal of Differential Equations》等期刊发表论文60余篇（SCI收录50余篇）（《Journal of Differential Equations》（6篇）、《Annali di Matematica Pura ed Applicata》（3篇）、《Monatshefte fur Mathematik》（3篇）、《Proceedings of the Royal Society of Edinburgh：Section A Mathematics》、《Applied and Computational Mathematics》、《Discrete and ContinuousDynamical Systems》、《Kinetic and Related Models》等）。研究成果涉及广义Camassa-Holm方程的局部适定性、全局解存在性及奇点形成理论。]]></description>
+    </item>
+    <item>
+      <title>论文打假可以搞顶岗发表，让打假人能拿到回报</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040040</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040040</guid>
+      <author>pkupctner</author>
+      <pubDate>Sat, 28 Nov 2026 04:37:59 +0000</pubDate>
+      <description><![CDATA[逻辑也很简单，你发现一篇文章有问题，你去指出来，然后这个论文就撤稿了，那这个撤稿的版面就由你顶上去。你自己搞一篇文章，只要审稿发现科学上没问题，不管意义多大，就给你发上去了，连版面费都省了]]></description>
+    </item>
+    <item>
+      <title>AI什么时候能看到苹果落地，想道万有引力？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040018</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040018</guid>
+      <author>ohiostate</author>
+      <pubDate>Sat, 28 Nov 2026 03:19:06 +0000</pubDate>
+      <description><![CDATA[短期内看不到。AI 能“算出”万有引力，但“看到苹果落地就想到万有引力”这件事，它目前做不到，而且缺的不是算力。?<br/>? 先纠正一个前提<br/>牛顿不是被砸出来的?：他亲口说的是“看见苹果垂直落地”，不是被砸中。<br/>也不是瞬间顿悟?：从 1666 年思考到 1687 年成书，隔了 ?20 多年?。<br/>关键在“为什么总垂直向下”?：这个追问，才是真正的起点。<br/>? AI 已经做到的部分<br/>AI-Newton 重新发现定律?：北大团队的系统在无物理先验下，自主推出?牛顿第二定律、能量守恒、万有引力?。<br/>靠的是符号回归?：搜索哪个方程最能描述数据，产出人类可读的公式。<br/>但它要的是数据?：输入是实验数据，不是“看见一个苹果”。<br/>? 它做不到的部分<br/>MIT 的测试很扎心?：模型能准确预测行星轨迹，却?给不出正确的引力公式?。<br/>换个星系就换套规则?：同一模型在不同数据上给出互相矛盾的公式。<br/>说明它在拟合，不在理解?：预测对了，规律没抓住。<br/>Apple-π 的追问?：视频模型生成“苹果下落”像模像样，但那是?视觉统计?，不是重力定律。<br/>? 真正的鸿沟在哪<br/>牛顿的起点是“异常感”?：千万人见过苹果落地，只有他觉得“这不对劲”。<br/>他手里有微积分?：把“平方反比”从猜想变成可算的命题。<br/>他还做了月亮检验?：用月球数据验证苹果与月亮受同一力。<br/>AI 缺的是“觉得不对劲”?：它不会对习以为常的现象产生疑问。<br/>所以答案是：?AI 已经能“算出”万有引力，但要它“看见苹果落地就想到万有引力”，得先让它学会对理所当然的事感到不安——这一步，目前没有时间表。<br/>结论，好像最牛的那一些人还有救]]></description>
+    </item>
     <item>
       <title>大的课题组聚餐，办年会的经费怎么筹措？</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1040001</link>
@@ -360,45 +399,6 @@
       <author>luojq01</author>
       <pubDate>Tue, 24 Nov 2026 01:21:48 +0000</pubDate>
       <description><![CDATA[哪个不是花了上千万运作的]]></description>
-    </item>
-    <item>
-      <title>逗主任什么时候进去</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039154</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039154</guid>
-      <author>luojq01</author>
-      <pubDate>Tue, 24 Nov 2026 01:19:23 +0000</pubDate>
-      <description><![CDATA[烂完了]]></description>
-    </item>
-    <item>
-      <title>听说现在各大高校很慌</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039118</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039118</guid>
-      <author>livingdead</author>
-      <pubDate>Tue, 24 Nov 2026 00:34:23 +0000</pubDate>
-      <description><![CDATA[学校这波严查估计要动真格的，很多老师干的那事确实上不了台面。我们研究所也很慌，怕被合作的项目牵连。]]></description>
-    </item>
-    <item>
-      <title>当年武大和中山大规模招博士当特聘副研的校长是窦院士和罗院士</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039117</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039117</guid>
-      <author>dust25</author>
-      <pubDate>Tue, 24 Nov 2026 00:28:51 +0000</pubDate>
-      <description><![CDATA[国家看到了窦院士对人才的高度重视和独特思路，把他提拔到基金委当主任来推广经验]]></description>
-    </item>
-    <item>
-      <title>豆主任还没表态吗？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039096</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039096</guid>
-      <author>biangan</author>
-      <pubDate>Mon, 23 Nov 2026 22:59:55 +0000</pubDate>
-      <description><![CDATA[发自「今日水木 on VKY-AL00」]]></description>
-    </item>
-    <item>
-      <title>抓的那些人跟普通坐牢的一样么</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039090</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039090</guid>
-      <author>dataee</author>
-      <pubDate>Mon, 23 Nov 2026 22:13:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
