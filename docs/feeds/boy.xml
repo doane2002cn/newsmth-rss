@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Boy</link>
     <description>老男孩（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 23:37:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:08:40 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/boy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>父母好难啊</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1310972</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1310972</guid>
+      <author>shuhanmoon</author>
+      <pubDate>Sun, 29 Nov 2026 04:44:09 +0000</pubDate>
+      <description><![CDATA[我们一个同事<br/>父母都是教授<br/>985高校毕业的博士<br/>女儿就是不学习<br/>放出话来<br/>你只要逼我学<br/>我高考就交白卷<br/>不信你就试试<br/>这可咋办<br/>老两口急的要跳楼了]]></description>
+    </item>
     <item>
       <title>早晨跑了五公里</title>
       <link>https://www.newsmth.net/nForum/article/Boy/1310967</link>
@@ -397,14 +405,6 @@
       <author>shuhanmoon</author>
       <pubDate>Fri, 30 Oct 2026 06:14:01 +0000</pubDate>
       <description><![CDATA[大概是半个月<br/>这半个月干点啥呢]]></description>
-    </item>
-    <item>
-      <title>树洞</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1310389</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1310389</guid>
-      <author>xiaokafei</author>
-      <pubDate>Thu, 29 Oct 2026 14:37:30 +0000</pubDate>
-      <description><![CDATA[在这里避避风头<br/>--发自 ismth(丝滑版)]]></description>
     </item>
   </channel>
 </rss>
