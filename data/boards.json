@@ -79,6 +79,7 @@
   "Conan": "名侦探柯南",
   "Couplet": "对联天地",
   "CouponsLife": "辣妈羊毛党",
+  "CreditCard": "信用卡·贷款",
   "Cyclone": "自行车运动",
   "DC": "数码相机",
   "DIY": "独具匠心",
@@ -218,6 +219,7 @@
   "Mentality": "心理",
   "Metaphysics": "五术玄学",
   "Microsoft": "微软",
+  "Mobile": "手机·移动通信",
   "MobileDev": "手机开发",
   "Modern_CHN": "中国近现代史",
   "Motorbike": "摩托天地",
@@ -380,5 +382,5 @@
   "Zhejiang": "诗画之江·浙江",
   "ZuFang": "中介租房"
  },
- "generated": "2026-11-27T21:03:29+00:00"
+ "generated": "2026-11-29T23:57:47+00:00"
 }
