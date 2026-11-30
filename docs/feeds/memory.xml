@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Memory</link>
     <description>似水流年（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:56:58 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/memory.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>苏州买的蝴蝶</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/194162</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194162</guid>
+      <author>yulin2</author>
+      <pubDate>Mon, 30 Nov 2026 03:25:35 +0000</pubDate>
+      <description><![CDATA[第一次用<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>云中彼岸</title>
       <link>https://www.newsmth.net/nForum/article/Memory/194138</link>
@@ -394,14 +402,6 @@
       <author>gegeblue</author>
       <pubDate>Sun, 22 Nov 2026 00:49:02 +0000</pubDate>
       <description><![CDATA[有工作的忙死，没工作的郁闷死，有工作的还要没工作惶惶不安死。<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>娃难得的在放梁祝</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/193210</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/193210</guid>
-      <author>ptlicuzn</author>
-      <pubDate>Sat, 21 Nov 2026 14:32:04 +0000</pubDate>
-      <description><![CDATA[用天猫精灵，一边洗澡]]></description>
     </item>
   </channel>
 </rss>

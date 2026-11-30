@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Food</link>
     <description>我爱吃，我想吃（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:59:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:56:58 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/food.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>求小学生放学后的健康零食推荐</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1783290</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783290</guid>
+      <author>Sarazhangj</author>
+      <pubDate>Mon, 30 Nov 2026 03:08:34 +0000</pubDate>
+      <description><![CDATA[如题，小学生自己放学回家后，大人还没到家，在晚饭前有什么健康零食可以先吃点垫补一下？求各位推荐，添加剂少，不含奶酪（过敏），谢谢！]]></description>
+    </item>
     <item>
       <title>高压锅真是神器，炖肉又快又烂</title>
       <link>https://www.newsmth.net/nForum/article/Food/1783225</link>
@@ -398,14 +406,6 @@
       <author>sqsl</author>
       <pubDate>Mon, 16 Nov 2026 09:28:07 +0000</pubDate>
       <description><![CDATA[【 以下文字转载自 NewExpress 讨论区 】<br/>京客隆买的的不好吃，酸，带筋膜<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>人，果然都在围城。</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1782433</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1782433</guid>
-      <author>myrose</author>
-      <pubDate>Mon, 16 Nov 2026 08:39:40 +0000</pubDate>
-      <description><![CDATA[作为农村人，拼命读书就是不想干农活，什么新米陈米的，差不了多少，每年搞双抢累个半死。<br/>但是看到还有人想去租地种菜的，体验用脚踩脱谷机脱稻谷的<br/>所以人生真是贵在折腾和体验。]]></description>
     </item>
   </channel>
 </rss>
