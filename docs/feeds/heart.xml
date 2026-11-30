@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:56:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:23:11 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>周末拯救了一块牛肉</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250672</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250672</guid>
+      <author>teetea</author>
+      <pubDate>Mon, 30 Nov 2026 13:51:05 +0000</pubDate>
+      <description><![CDATA[起因是上上周末灵机一动凑单买了一把迷迭香，复刻低温慢烤牛肉的时候扔了两根。虽然娃吃着还好，但我觉得味道非常yue就扔冰箱冻着了。<br/>上周末想着改造一下，把迷迭香彻底摘干净，切了两个西红柿+一个洋葱+100ml水一勺豆瓣酱后来又觉得没味道放了点盐和糖，和肉一起扔电饭锅里又咕嘟了半个小时，味道终于对了，肉还更加软烂。而且因为整个过程没加什么水，最后的浓汤也非常原汁原味，满意了。]]></description>
+    </item>
     <item>
       <title>很久没来，没有人想我啊</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250664</link>
@@ -399,14 +407,6 @@
       <author>newluna81</author>
       <pubDate>Tue, 03 Nov 2026 10:59:30 +0000</pubDate>
       <description><![CDATA[我很开心]]></description>
-    </item>
-    <item>
-      <title>发不了财，唉</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250366</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250366</guid>
-      <author>Yxchai</author>
-      <pubDate>Mon, 02 Nov 2026 03:58:08 +0000</pubDate>
-      <description><![CDATA[早出晚归的，财神都是白天来敲门，都没在家。]]></description>
     </item>
   </channel>
 </rss>
