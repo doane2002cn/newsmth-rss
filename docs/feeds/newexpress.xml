@@ -5,9 +5,49 @@
     <link>https://www.newsmth.net/nForum/board/NewExpress</link>
     <description>水木特快（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:53:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:04:42 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/newexpress.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>原来是个演习</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47894077</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47894077</guid>
+      <author>nighthawk</author>
+      <pubDate>Tue, 01 Dec 2026 16:23:53 +0000</pubDate>
+      <description><![CDATA[有一同事说他年轻时的事<br/>和女朋友约了一起去看电影，结果日期记错了一天<br/>那时候打电话都不方便]]></description>
+    </item>
+    <item>
+      <title>今天在这里遛小地婧</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47894020</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47894020</guid>
+      <author>Beyond0921</author>
+      <pubDate>Tue, 01 Dec 2026 16:01:26 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>我想出来证明哥德巴赫猜想的思路了</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47894021</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47894021</guid>
+      <author>AaYaYa</author>
+      <pubDate>Tue, 01 Dec 2026 16:01:13 +0000</pubDate>
+      <description><![CDATA[但是来不及写证明了，先挖一个坑，明早来填]]></description>
+    </item>
+    <item>
+      <title>ZZ DeepSeek开源DeepInfer</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47893996</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47893996</guid>
+      <author>woolgather</author>
+      <pubDate>Tue, 01 Dec 2026 15:53:04 +0000</pubDate>
+      <description><![CDATA[12月1日，DeepSeek正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。<br/>基于本次已完成的优化，DeepInfer在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并在生产环境中承接了DeepSeek V4.1 Flash的大规模用户流量。在平均98K Tokens的输入长度下，模型的P50首字时延为277 ms，单流输出速度达到138 Tokens/s，折合每卡每小时收入118元（按闲时价格）。]]></description>
+    </item>
+    <item>
+      <title>我会想念你们</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47893994</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47893994</guid>
+      <author>tekuai</author>
+      <pubDate>Tue, 01 Dec 2026 15:52:45 +0000</pubDate>
+      <description><![CDATA[你们会想我吗？<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
     <item>
       <title>半个月，狄青去哪里聊天？</title>
       <link>https://www.newsmth.net/nForum/article/NewExpress/47893979</link>
@@ -165,6 +205,29 @@
       <author>energy</author>
       <pubDate>Tue, 01 Dec 2026 14:57:46 +0000</pubDate>
       <description><![CDATA[跟上次一样，关门后才^w]]></description>
+    </item>
+    <item>
+      <title>这种妹子地青喜欢吗？</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47893793</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47893793</guid>
+      <author>pkupctner</author>
+      <pubDate>Tue, 01 Dec 2026 14:57:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>鄙人觉得在家吃饭是健康的重要保证</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47893784</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47893784</guid>
+      <author>goodmansy</author>
+      <pubDate>Tue, 01 Dec 2026 14:56:01 +0000</pubDate>
+      <description><![CDATA[餐厅的菜，味道完全不一样]]></description>
+    </item>
+    <item>
+      <title>打完疫苗</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47893777</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47893777</guid>
+      <author>trabalhar</author>
+      <pubDate>Tue, 01 Dec 2026 14:55:17 +0000</pubDate>
+      <description><![CDATA[周六打<br/>周日周一睡觉胸前出汗湿透<br/>就像发烧痊愈那个临界点的症状<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
       <title>旅顺港到底是谁的地盘？ (转载)</title>
@@ -338,70 +401,6 @@
       <author>siluhuayu</author>
       <pubDate>Mon, 30 Nov 2026 07:51:46 +0000</pubDate>
       <description><![CDATA[top2还是30年，复交已经退后5年到35年了]]></description>
-    </item>
-    <item>
-      <title>瑞士厕所倒计时</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47884030</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47884030</guid>
-      <author>trabalhar</author>
-      <pubDate>Mon, 30 Nov 2026 07:50:15 +0000</pubDate>
-      <description><![CDATA[开门啦十三分钟！发达国家括约肌不发达就别去了！<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>杨利伟说的第一次飞行体验的身体和飞船产生共振</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883997</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883997</guid>
-      <author>ZNZP</author>
-      <pubDate>Mon, 30 Nov 2026 07:48:00 +0000</pubDate>
-      <description><![CDATA[是一种什么感觉<br/>说当时感觉要牺牲了]]></description>
-    </item>
-    <item>
-      <title>怎么区分ai图片与非ai图片？</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883991</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883991</guid>
-      <author>goodmansy</author>
-      <pubDate>Mon, 30 Nov 2026 07:47:42 +0000</pubDate>
-      <description><![CDATA[视频目前还是能一目了然。图片能吗？]]></description>
-    </item>
-    <item>
-      <title>阿留申群岛7.5级地震</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883985</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883985</guid>
-      <author>yeguo</author>
-      <pubDate>Mon, 30 Nov 2026 07:46:32 +0000</pubDate>
-      <description><![CDATA[rt]]></description>
-    </item>
-    <item>
-      <title>这是什么教的制服？</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883961</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883961</guid>
-      <author>Reop</author>
-      <pubDate>Mon, 30 Nov 2026 07:43:05 +0000</pubDate>
-      <description><![CDATA[和尚还能安心念经吗？]]></description>
-    </item>
-    <item>
-      <title>PDD退货承运商换成韵达后，不知道为啥揽收快递员反感我拍照？</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883978</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883978</guid>
-      <author>syr</author>
-      <pubDate>Mon, 30 Nov 2026 07:40:41 +0000</pubDate>
-      <description><![CDATA[以前是邮政时，每次退货，我都要拍照，比方说服装类，一定要把吊牌拍进去，表明退货时吊牌还在，邮政的快递员也很配合，还说他自己也会拍。<br/>现在换成韵达后，韵达的快递员好像都很反感，说什么交给我你就放心吧，不用拍。<br/>但我还是坚持拍，因为我在这上面是吃过亏的，有一次在京东上退货，商家收到后说吊牌没了，不予退货，但我能发任何毒誓，退货时衣服的吊牌绝对是在的。最后几轮拉扯下来，京东还是判我输。从此以后，但凡是退货，我都要拍照留存。]]></description>
-    </item>
-    <item>
-      <title>怎么会有人去炒股</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883940</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883940</guid>
-      <author>chrome2000</author>
-      <pubDate>Mon, 30 Nov 2026 07:40:25 +0000</pubDate>
-      <description><![CDATA[明摆着赔钱的事<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>第一批航天员没飞上天的</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47883878</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47883878</guid>
-      <author>ZNZP</author>
-      <pubDate>Mon, 30 Nov 2026 07:31:43 +0000</pubDate>
-      <description><![CDATA[退役的也享受航天员待遇吗？]]></description>
     </item>
   </channel>
 </rss>

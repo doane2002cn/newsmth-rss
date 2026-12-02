@@ -5,9 +5,127 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:53:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:04:42 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>青椒讨伐学阀的勇气是因为自己的paper太差吗？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041106</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041106</guid>
+      <author>vehicle9</author>
+      <pubDate>Wed, 02 Dec 2026 11:25:01 +0000</pubDate>
+      <description><![CDATA[因为paper差，人家不屑打你假。<br/>因为paper差，拿不到帽子挤不进圈子。<br/>发现普通青椒的研究生做实验其实也不老实啊<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>网红师徒不可能造假</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041100</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041100</guid>
+      <author>whisvender</author>
+      <pubDate>Wed, 02 Dec 2026 11:10:28 +0000</pubDate>
+      <description><![CDATA[网红师徒是靠买极其昂贵的电镜给国外送大量的钱换取论文发表的，还需要造假？]]></description>
+    </item>
+    <item>
+      <title>有偿求技术专家</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041093</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041093</guid>
+      <author>lzybtxning</author>
+      <pubDate>Wed, 02 Dec 2026 10:52:44 +0000</pubDate>
+      <description><![CDATA[【需求】X产品被诉民事案件，专家意见寻访<br/>我司X产品被诉民事案件庭审中，我方需就相关技术事实提交专家意见，现拟寻访合适专家并出具书面意见。用途为提交法庭作为专家意见，必要时考虑以专家辅助人身份出庭说明。<br/>待论证的技术问题，初步为以下：<br/>1、同一性比对的技术可行性。 对不同封装 / 编码格式的视频文件，能否通过 TS 切片的哈希值比对确认其同一性？请专家说明可比对的技术前提（切片边界是否对齐、重封装或转码后哈希值是否仍保持一致、容器与码率差异是否影响结论），以及在该前提下比对结论的可靠性边界与失效情形。<br/>2、“页面不能播” 能否等同于 “站内无资源”。 第三方网站页面显示无法播放（包括返回 404、无有效播放源、播放器报错等），而浏览器极速播服务或转码网页可正常播放同一内容时，能否据此认定该第三方网站内不存在可播放的视频资源？404 等技术状态是否等同于 “站内无该视频资源”？请结合相关技术情形（如抓取时序与页面状态、防盗链及地域 / UA 限制、资源动态下架、CDN 回源等），逐一说明其含义。<br/>专家画像：<br/>研究方向聚焦计算机与互联网，重点在浏览器技术与架构、视频播放与流媒体传输（编解码、封装、TS/HLS、转码）、网络内容分发（CDN/PCDN）、网页抓取与链接有效性判定等领域；<br/>来自权威高校或国家级研究机构，具备一定学术地位和影响力，有可查的代表性论文、标准制定参与或工程实践经历优先；<br/>能够独立、客观出具书面意见，观点不受委托方预设结论影响。<br/>有兴趣的可联系ning115289<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>难怪冯仑说，企业家一旦沾明星，那就离出问题不远了。</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041090</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041090</guid>
+      <author>popcorners</author>
+      <pubDate>Wed, 02 Dec 2026 10:40:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>都是何苦呢？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041070</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041070</guid>
+      <author>schiwann</author>
+      <pubDate>Wed, 02 Dec 2026 09:22:46 +0000</pubDate>
+      <description><![CDATA[看到一条评论，大意是这样<br/>这么多数据这么明显的操纵，还不影响结论，那您又何苦整这么多数据呢，直接说结论不好吗？<br/>一拍胸脯拿下项目，一拍脑袋出个结论，再一拍胸脯保证是真的，院士杰青担保，我们都相信，这多省事？<br/>你不用费那么大劲儿整数据，经费节约下来虽然我们也用不上，但至少不用费那劲儿琢磨你的数据了，皆大欢喜，多好的事啊！]]></description>
+    </item>
+    <item>
+      <title>985大学老师去外校当校长，为啥科研都还在985大学？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041060</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041060</guid>
+      <author>babu2015</author>
+      <pubDate>Wed, 02 Dec 2026 08:29:45 +0000</pubDate>
+      <description><![CDATA[会在新学校招生建立实验室吗？]]></description>
+    </item>
+    <item>
+      <title>变不可能为可能</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041035</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041035</guid>
+      <author>FiftyCent</author>
+      <pubDate>Wed, 02 Dec 2026 06:49:35 +0000</pubDate>
+      <description><![CDATA[换个角度，消除不可能三角。]]></description>
+    </item>
+    <item>
+      <title>再讨论一下初级科研感觉</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041033</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041033</guid>
+      <author>treeflowerer</author>
+      <pubDate>Wed, 02 Dec 2026 06:40:00 +0000</pubDate>
+      <description><![CDATA[有时候我想做一个东西，在推进过程中会遇到不懂的问题。然后就查文献，看相关知识。<br/>看着看着，一个问题中又有另一个问题，就跑远了。<br/>虽然花了几周都搞明白了，可是回头一看，这些和我的研究主线没什么太大关系。就算是不搞懂，直接用也行。<br/>可是我就是想搞懂。这样是不是不对？]]></description>
+    </item>
+    <item>
+      <title>现在青椒们科研都是对着AI许愿了嘛？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041027</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041027</guid>
+      <author>Crusade</author>
+      <pubDate>Wed, 02 Dec 2026 06:18:14 +0000</pubDate>
+      <description><![CDATA[还有古法用脑仁硬搓的嘛？]]></description>
+    </item>
+    <item>
+      <title>众青且平心静气静待吃瓜</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041011</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041011</guid>
+      <author>carbon</author>
+      <pubDate>Wed, 02 Dec 2026 05:55:56 +0000</pubDate>
+      <description><![CDATA[随着这种有组织科研的展开和博士生的大幅扩张，<br/>飞身疾走的青椒为了生存，手停口停的博士生为了毕业，<br/>大胆干他一票的肯定是越来越多，瓜肯定也是越来越多，]]></description>
+    </item>
+    <item>
+      <title>中国科学界打破了林子大了什么鸟都有的规律</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040975</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040975</guid>
+      <author>carbon</author>
+      <pubDate>Wed, 02 Dec 2026 05:15:54 +0000</pubDate>
+      <description><![CDATA[鸟虽然多，但种类很稀少，都是些麻雀，顶多还有点乌鸦。<br/>咱们读点科学史，都能看到这个跟那个不对付，那个跟那个又不对付，<br/>仗义执言也好私人恩怨也好，都是一盆狗血，让吃瓜群众看的晶晶有味，<br/>就是80年代都有谷超豪和苏步青(其实还有老多只是知名度低些)。<br/>独独在当代是众正营巢一团和气。只有一个饶毅呶呶不休。]]></description>
+    </item>
+    <item>
+      <title>当年华理校长陈敏恒学生造假直接开除院士</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040944</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040944</guid>
+      <author>circlezh</author>
+      <pubDate>Wed, 02 Dec 2026 04:28:12 +0000</pubDate>
+      <description><![CDATA[现在学生造假大佬们p事没有，撤个稿还被夸有错就改<br/>还有人觉得大佬们很冤枉，学生造假无法防范]]></description>
+    </item>
+    <item>
+      <title>刚发的通知，论文发表前要备案</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040906</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040906</guid>
+      <author>siluhuayu</author>
+      <pubDate>Wed, 02 Dec 2026 03:17:57 +0000</pubDate>
+      <description><![CDATA[教育部要求尼玛这都什么玩意]]></description>
+    </item>
+    <item>
+      <title>电力北斗监测，钱多，技术含量低，国企很多这种项目，幸福。</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040890</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040890</guid>
+      <author>popcorners</author>
+      <pubDate>Wed, 02 Dec 2026 02:52:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>颜宁院士问题论文是被合作者学生坑了</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1040825</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1040825</guid>
+      <author>amaoadiao</author>
+      <pubDate>Wed, 02 Dec 2026 00:40:10 +0000</pubDate>
+      <description><![CDATA[根据我了解到的情况<br/>出问题的数据是电生理，不是结构。颜宁主要是做了结构，但是需要做一些电生理来解释功能。他不会做电生理，就找了一个合作者。颜宁本人并没有必要去直接操刀改数据<br/>现在合作者也是无辜的，主要是合作者的那个学生（共同一作）搞了一些数据美化。实际上数据本身也是可用的，只是看上去没有那么美观。第一作者就改动了几个数字而已<br/>仅此而已，屁事没有，都散了吧<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>其实利用行政力量制造收入鸿沟，才是主要问题</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1040754</link>
@@ -281,122 +399,6 @@
       <author>babu2015</author>
       <pubDate>Fri, 27 Nov 2026 02:39:17 +0000</pubDate>
       <description><![CDATA[付磊和邹杰青都是关系不在原单位了。]]></description>
-    </item>
-    <item>
-      <title>寻事组那个举报码登录学校内网才能出来，是不是会被网关过滤打</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039900</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039900</guid>
-      <author>siluhuayu</author>
-      <pubDate>Fri, 27 Nov 2026 01:23:25 +0000</pubDate>
-      <description><![CDATA[发自「今日水木 on ADA-AL00」]]></description>
-    </item>
-    <item>
-      <title>基金委和国外商业出版机构签这样的协议，合适吗</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039895</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039895</guid>
-      <author>yuemijindu</author>
-      <pubDate>Fri, 27 Nov 2026 01:07:12 +0000</pubDate>
-      <description><![CDATA[2026 年 3 月 24 日， Frontiers 与国家自然科学基金委员会（以下简称自然科学基金委）科学传播与成果转化中心、中国教育图书进出口有限公司（以下简称中教图）共同签署战略合作协议，旨在促进学术资源共享，扩大公共资助科研成果的可及性。作为合作内容之一，Frontiers 将为获自然科学基金资助的录用论文提供文章处理费（APC）10% 折扣。]]></description>
-    </item>
-    <item>
-      <title>看调查结果，冤枉了付某啊</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039885</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039885</guid>
-      <author>mmmmmmmmmm</author>
-      <pubDate>Fri, 27 Nov 2026 00:29:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>武汉大学女教师曾某某被免职；安徽大学副校长付某被免职</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039860</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039860</guid>
-      <author>duke2015</author>
-      <pubDate>Thu, 26 Nov 2026 15:06:53 +0000</pubDate>
-      <description><![CDATA[一对狗男女]]></description>
-    </item>
-    <item>
-      <title>经查，付某在武汉大学工作期间</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039800</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039800</guid>
-      <author>ximei</author>
-      <pubDate>Thu, 26 Nov 2026 12:02:26 +0000</pubDate>
-      <description><![CDATA[在其牵头负责的科研项目中，将劳务费发给学生后部分收回，<br/>指定学生保管，用于课题组集体支出。<br/>付某违规使用科研经费问题属实，其行为违反财经纪律。]]></description>
-    </item>
-    <item>
-      <title>成都电子科大主楼今天出啥事了？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039793</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039793</guid>
-      <author>FiftyCent</author>
-      <pubDate>Thu, 26 Nov 2026 11:24:24 +0000</pubDate>
-      <description><![CDATA[看起来不像好事？]]></description>
-    </item>
-    <item>
-      <title>经专家评议认定，4篇涉事论文的底层原始实验数据真实可查</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039761</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039761</guid>
-      <author>babu2015</author>
-      <pubDate>Thu, 26 Nov 2026 10:20:05 +0000</pubDate>
-      <description><![CDATA[经专家评议认定，4篇涉事论文的底层原始实验数据真实可查，未发现人为编造实验数据的情形，但在实验数据全流程管理、投稿前图表复核环节存在不严谨行为；邹某某作为通讯作者，对实验数据和论文图表审核把关不严格，未履行应尽责任，依据《科研失信行为调查处理规则》等相关管理规定，我中心已对其开展科研诚信诫勉谈话。<br/>中国科学院分子细胞科学卓越创新中心<br/>2026年11月23日<br/>2026年8月5日，耿同学在“杰青崩塌现场处刑”这期节目里公开披露中国科学院大学博导、海南医科大学副校长——邹杰青多篇研究论文source data的数据异常。]]></description>
-    </item>
-    <item>
-      <title>现在各大学都有自己的宣讲团吗</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039678</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039678</guid>
-      <author>lanhuijiayou</author>
-      <pubDate>Thu, 26 Nov 2026 03:49:23 +0000</pubDate>
-      <description><![CDATA[国家一有大小会，就由宣讲团成员去宣讲。宣讲算成果吗？]]></description>
-    </item>
-    <item>
-      <title>有的学阀及其徒子徒孙抱着侥幸心理</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039668</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039668</guid>
-      <author>GaiNian</author>
-      <pubDate>Thu, 26 Nov 2026 03:15:39 +0000</pubDate>
-      <description><![CDATA[认为不会大规模大张旗鼓的科研反腐，认为院士杰青长江倒了谁来干活、谁能推动科技发展，<br/>且不说这些个学阀就是逆淘汰下的产物，本身就排斥不同观点，打压不同学术流派，阻碍中国科研发展。<br/>一稿多发，学术造假，数据造假，为了上帽子院士突击出成果......<br/>就算你真的做了一点儿细枝末节的贡献，你贪腐了，学术不端了，搞你不是天经地义吗？<br/>你觉得你们跟钟伟和居委委员比起来，你算老几？<br/>钟伟和居委委员都搞了一大片，你算老几了？<br/>我是一百个支持老大澄清宇宙的！]]></description>
-    </item>
-    <item>
-      <title>贵校原校长到底因为啥被抓起来了？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039661</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039661</guid>
-      <author>icefireice</author>
-      <pubDate>Thu, 26 Nov 2026 02:58:52 +0000</pubDate>
-      <description><![CDATA[查了查48岁的贵校正校长，不多见吧，这要是不从政，应该早就是院士了，这到底是图啥啊？]]></description>
-    </item>
-    <item>
-      <title>那些因为论文数据被处理的导师，学生的毕业证没处理？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039660</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039660</guid>
-      <author>niming</author>
-      <pubDate>Thu, 26 Nov 2026 02:52:41 +0000</pubDate>
-      <description><![CDATA[小偷偷了东西，小偷没事，而片区的警察被开了，这也不合适啊。如果这个论文是第一作者毕业前发表，按理说监督的导师都处理了，学生的学位也应该处理（毕业论文数据和小论文是一致的），不然学生造假更会无所顾忌。]]></description>
-    </item>
-    <item>
-      <title>院士里的亿万富翁很多吧，也不都是来路不正吧？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039656</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039656</guid>
-      <author>babu2015</author>
-      <pubDate>Thu, 26 Nov 2026 02:36:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>积水潭田伟还没被工程院除名</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039653</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039653</guid>
-      <author>wg0510</author>
-      <pubDate>Thu, 26 Nov 2026 02:10:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>一官二吏三僧四道五医六工七匠八娼九儒十丐</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039644</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039644</guid>
-      <author>babu2015</author>
-      <pubDate>Thu, 26 Nov 2026 01:23:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>大学教学制度应该改革，允许提前毕业</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1039620</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1039620</guid>
-      <author>smallpanda03</author>
-      <pubDate>Wed, 25 Nov 2026 22:46:27 +0000</pubDate>
-      <description><![CDATA[很多公共课和专业课网上都有教学录像了，如数学物理化学英语，学生可以自学，学校提供考试即可。这样两到三年即可毕业。四年太浪费时间<br/>--发自 ismth(丝滑版)]]></description>
     </item>
   </channel>
 </rss>

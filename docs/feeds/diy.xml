@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/DIY</link>
     <description>独具匠心（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:53:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:04:42 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/diy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>废物利用，攒了一个便携 op 无线路由器</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11458</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11458</guid>
+      <author>yeguo</author>
+      <pubDate>Wed, 02 Dec 2026 04:46:36 +0000</pubDate>
+      <description><![CDATA[香橙派 r1plus 原来家里的主路由<br/>现在换 2.5g 口了<br/>这个闲置了<br/>但是没有 wifi，从零件堆里面找到一个 mt7601u 的迷你网卡 插在 usb 口上<br/>但是没有驱动 特别是 ap 功能的驱动<br/>用 ai 全自动解决了一下 重新编译了系统和驱动 0 代码 ai 改变生活呀<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>版面积分变更记录</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11455</link>
