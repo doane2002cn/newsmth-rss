@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Boy</link>
     <description>老男孩（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:04:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:14:37 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/boy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>大家好啊</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1311029</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1311029</guid>
+      <author>shuhanmoon</author>
+      <pubDate>Thu, 03 Dec 2026 01:01:21 +0000</pubDate>
+      <description><![CDATA[又是新的一天]]></description>
+    </item>
     <item>
       <title>挖坑~ good morning~</title>
       <link>https://www.newsmth.net/nForum/article/Boy/1311024</link>
@@ -397,14 +405,6 @@
       <author>sherry2010</author>
       <pubDate>Tue, 03 Nov 2026 01:45:57 +0000</pubDate>
       <description><![CDATA[昨天跟朋友聊天，发现我们都自称自己为中登了。。。<br/>再想一下<br/>我们的中年，是孩子们的童年，父母的晚年~~~]]></description>
-    </item>
-    <item>
-      <title>我又给自己买了个电脑椅</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1310484</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1310484</guid>
-      <author>shuhanmoon</author>
-      <pubDate>Mon, 02 Nov 2026 14:18:26 +0000</pubDate>
-      <description><![CDATA[还是不行<br/>不舒服]]></description>
     </item>
   </channel>
 </rss>

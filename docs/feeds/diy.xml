@@ -5,9 +5,41 @@
     <link>https://www.newsmth.net/nForum/board/DIY</link>
     <description>独具匠心（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:04:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:14:37 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/diy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>地老的等离子活性水制备装置又有进展了</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11474</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11474</guid>
+      <author>MasonBJ</author>
+      <pubDate>Thu, 03 Dec 2026 08:46:57 +0000</pubDate>
+      <description><![CDATA[针对发现的问题做了些改进,所有电路板撞进一个盒子里,加了个恒压横流模块限制功率在120W以内,高压变压器上准备放个热保护开关,防止空载烧线圈,这个电路不能空载,否则初级线圈会高温烧掉.<br/>放电管里面放不下,固定在盒子外面了.]]></description>
+    </item>
+    <item>
+      <title>找到本版，遇见真爱一样，求问，自己修美的高压锅容易吗？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11469</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11469</guid>
+      <author>archer</author>
+      <pubDate>Thu, 03 Dec 2026 07:35:18 +0000</pubDate>
+      <description><![CDATA[当时400多买的，后来坏了，后来就通电都没反应了。<br/>不知道能不能修啊，<br/>其他的都很新，也很喜欢这个锅。]]></description>
+    </item>
+    <item>
+      <title>求分享下，usb脚的4跟线，如何连接移动电源，直接用？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11461</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11461</guid>
+      <author>archer</author>
+      <pubDate>Thu, 03 Dec 2026 07:09:44 +0000</pubDate>
+      <description><![CDATA[有个移动音响坏了，就是这个usb脚坏了。]]></description>
+    </item>
+    <item>
+      <title>求助下，自己换鼠标的微动开关，有什么注意的吗，怎么都不长久</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11460</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11460</guid>
+      <author>archer</author>
+      <pubDate>Thu, 03 Dec 2026 07:07:32 +0000</pubDate>
+      <description><![CDATA[网上买的微动开关。<br/>用不了多长时间就坏了。<br/>不清楚是什么地方出问题了。<br/>买的微动开关不行？店家说上千万次啊。]]></description>
+    </item>
     <item>
       <title>废物利用，攒了一个便携 op 无线路由器</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11458</link>

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 23:04:42 +0800",
+  "generated": "2026-12-04 01:14:37 +0800",
   "banned": false,
   "sources": [
     {
@@ -47,7 +47,7 @@
     {
       "key": "book",
       "name": "书籍",
-      "count": 30,
+      "count": 31,
       "status": "更新 +20"
     },
     {
@@ -65,7 +65,7 @@
     {
       "key": "children",
       "name": "孩子",
-      "count": 54,
+      "count": 55,
       "status": "更新 +20"
     },
     {
@@ -77,7 +77,7 @@
     {
       "key": "diy",
       "name": "独具匠心",
-      "count": 45,
+      "count": 49,
       "status": "更新 +20"
     },
     {
@@ -95,7 +95,7 @@
     {
       "key": "funnytime",
       "name": "杂谈趣闻",
-      "count": 50,
+      "count": 53,
       "status": "更新 +20"
     },
     {
@@ -161,7 +161,7 @@
     {
       "key": "motorbike",
       "name": "摩托天地",
-      "count": 40,
+      "count": 41,
       "status": "更新 +20"
     },
     {
@@ -186,7 +186,7 @@
       "key": "pondoflotus",
       "name": "荷塘月色",
       "count": 26,
-      "status": "更新 +20"
+      "status": "304 未变化"
     },
     {
       "key": "pregnancy",
@@ -245,8 +245,8 @@
     {
       "key": "pictures",
       "name": "精彩贴图",
-      "count": 8,
-      "status": "更新 +8"
+      "count": 4,
+      "status": "更新 +4"
     }
   ]
 }
