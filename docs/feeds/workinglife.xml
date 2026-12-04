@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:37:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:42:30 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>今年年底还有显摆贴吗</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/355257</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355257</guid>
+      <author>bbbmmm</author>
+      <pubDate>Fri, 04 Dec 2026 14:17:31 +0000</pubDate>
+      <description><![CDATA[都崩了，干啥啥不行<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>FastExplorer更名为【Navi-标签文件管理器】啦 (转载)</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/355235</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355235</guid>
+      <author>adminsb</author>
+      <pubDate>Fri, 04 Dec 2026 10:18:18 +0000</pubDate>
+      <description><![CDATA[【 以下文字转载自 NewSoftware 讨论区 】<br/>FastExplorer有太多名称非常近似的同类软件，不容易被用户辨识也没有突出应用特色。<br/>为了提高品牌辨识度，更名为Navi-标签文件管理器，英文Navi-Tag &amp; File Explorer，新名称兼顾特色功能和应用的一般功能。各语言版本有自己本地化的名称，用户界面和品牌视觉统一为短名Navi。<br/>Navi（发音同Navy，但完全没有Navy的意思），意为Navigation即导航，即导航栏--标签快速直达文件之意。同时，Nv代表应用诞生于November，用AI开发。<br/>新版本前两个版本已经新增了6种液态玻璃主题。<br/>同时，修复了不能付费的bug，免费试用期1个月，试用期结束除了不能新增标签和标签样式外，其他所有功能（包括各种自定义搜索和全部视图模式、以及截图提取文字和翻译等小工具）都与付费用户权限完全相同。国区独享优惠定价，后期视情况会推出打折促销或免费促销。<br/>因为涉及到更名，建议先备份标签、清洁卸载再全新安装，然后导入标签。<br/>0.2.0.0版本会自动清理2个已安装的系统右键菜单，却没有加上新的菜单，后续更新会补上。<br/>本论坛发过帖子后，国内新增了7个安装用户。国外新增了2个美国用户，1个哥伦比亚用户。国外应该是自搜。<br/>如果有建议，可以回帖或者站内信，或者发邮件，后续除了大版本更新，就不在论坛里发帖子了。<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
     <item>
       <title>点餐备注餐具而未给带，还要四处寻筷子，差评退款是不是不仁义</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/355227</link>
@@ -389,21 +405,6 @@
       <author>nose</author>
       <pubDate>Tue, 01 Dec 2026 01:51:18 +0000</pubDate>
       <description><![CDATA[年龄歧视还是人力资源过剩？]]></description>
-    </item>
-    <item>
-      <title>旧闻：富士康在北京的公司竟然违法不交住房公积金</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/354257</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/354257</guid>
-      <author>guoqingjie</author>
-      <pubDate>Tue, 01 Dec 2026 00:35:20 +0000</pubDate>
-      <description><![CDATA[对富泰京精密电子（北京）有限公司的责令限期缴存通知书 京房公积金法改<br/>2010 年媒体报道北京富士康“避缴长达 9 年”，被公积金中心调查，之后才开始缴存。]]></description>
-    </item>
-    <item>
-      <title>又一个底层行业被砸毁了：煎饼机器人柜商用落地了。</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/354256</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/354256</guid>
-      <author>popcorners</author>
-      <pubDate>Tue, 01 Dec 2026 00:30:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
