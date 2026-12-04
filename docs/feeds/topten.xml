@@ -5,71 +5,16 @@
     <link>https://www.newsmth.net/nForum/topten</link>
     <description>今日十大热门话题（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:14:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:37:51 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/topten.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>众香之首·海南沉香！不容错过的顶配沉香盛宴！</title>
-      <link>https://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378</guid>
-      <author>lowa</author>
-      <pubDate>Thu, 03 Dec 2026 16:24:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>PQC不会有利于任何公司</title>
-      <link>https://www.newsmth.net/nForum/article/Stock/11661663</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Stock/11661663</guid>
-      <author>o0O0o</author>
-      <pubDate>Thu, 03 Dec 2026 16:33:23 +0000</pubDate>
-      <description><![CDATA[我正在做的项目就是升级加密算法到PQC，完全是改改代码的事情，也不需要什么硬件。PQC虽然密钥更长，运算更复杂，但是仍然是CPU运算。根本不会有利于软件公司或者网络安全公司，也不会有利于国盾量子这种硬件公司。<br/>当然了，A股一贯是瞎炒概念，最后一地鸡毛。赌场特征]]></description>
-    </item>
-    <item>
-      <title>尼康 D850 停产了</title>
-      <link>https://www.newsmth.net/nForum/article/DSLR/808771154</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DSLR/808771154</guid>
-      <author>cquptSz</author>
-      <pubDate>Thu, 03 Dec 2026 16:13:46 +0000</pubDate>
-      <description><![CDATA[信息来源nikon rumors<br/>原文翻译<br/>有史以来最好的数码单反相机之一  -- 尼康 D850 &quot;现已停产&quot;<br/>作者：NR ADMIN | 发布于 2026 年 11 月 26 日<br/>针对我上一篇博文的快速更新——有史以来最好的数码单反相机之一，尼康 D850 现已停产，依据是尼康销售支持部门发出的这份通知：<br/>&quot;我们特此通知您，D850 型号现已停产。很遗憾，我们预期不会再有后续供货，因此不再接受新订单。请相应地更新您的系统。由此带来的不便，我们深表歉意。如有任何问题，请随时联系我们。&quot;<br/>目前尼康 D850 已在 WEX Photo 网站上不再售卖，而 Foto Erhard 也只剩少量镜头套装的库存。<br/>国内的情况：京东自营货源充足原价13199，国补后：11633.01。天猫货源充足最低价格：11799。<br/>感慨啊，最后一代单反画质旗舰，落幕了。。。]]></description>
-    </item>
-    <item>
-      <title>挖个坑，武志红那一派的心理咨询是不是一个大坑</title>
-      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767791633</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FamilyLife/1767791633</guid>
-      <author>sugarfish</author>
-      <pubDate>Thu, 03 Dec 2026 16:31:25 +0000</pubDate>
-      <description><![CDATA[孩子出问题，都是从原生家庭能找到原因，这个论调，很大程度给父母造成很大的负罪<br/>内疚感，别管多贵，肯定要给孩子咨询<br/>他们这一派无限夸大原生家庭的影响，本质上就是一个变现途径]]></description>
-    </item>
-    <item>
-      <title>Claude居然在eBPF验证器中发现了一百多个可靠性漏洞</title>
-      <link>https://www.newsmth.net/nForum/article/Programming/229720</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Programming/229720</guid>
-      <author>z16166</author>
-      <pubDate>Thu, 03 Dec 2026 16:08:13 +0000</pubDate>
-      <description><![CDATA[Claude在新的挖洞报告里写的。<br/>也发现了Rust编译器的几个漏洞。<br/>w*w anthropic c0m/research/finding-logic-bugs]]></description>
-    </item>
-    <item>
-      <title>下班地铁路上</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/565579</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/565579</guid>
-      <author>whh726</author>
-      <pubDate>Thu, 03 Dec 2026 16:06:18 +0000</pubDate>
-      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>请教各位大佬，京牌闲置车辆如何处理</title>
-      <link>https://www.newsmth.net/nForum/article/AutoService/149024</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoService/149024</guid>
-      <author>zhthbj</author>
-      <pubDate>Thu, 03 Dec 2026 16:17:24 +0000</pubDate>
-      <description><![CDATA[2012年卡罗拉1.8GL-I自动挡，目前行驶8.4万公里，之前一直是自己家用，车况良好，没有任何毛病，尾号是8，这个月开始闲置了。请教各位大佬，这么老的车是不是租不出去，是不是应该卖掉然后单独出租油标？先谢谢大佬了<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>颜宁欺负师叔往事</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1041252</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041252</guid>
-      <author>amaoadiao</author>
-      <pubDate>Thu, 03 Dec 2026 16:00:27 +0000</pubDate>
-      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+      <title>我是家长，请教孩子考国防科技大学的规矩。谢谢</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1041277</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1041277</guid>
+      <author>Vexxx</author>
+      <pubDate>Fri, 04 Dec 2026 08:32:38 +0000</pubDate>
+      <description><![CDATA[我小孩想报国防科技大学，从成绩上看，基本上是稳的，我小孩的学习基本可以达到清华北大水平，正常情况下，国防科技大学达到分数不成问题，我家其他政审也没问题。<br/>据说国防科大入学就算军籍，一切费用国家包了，但是，有一点，毕业之后必须服从国家分配，例如，国家分你去偏远沙漠或海岛搞科研，你也要去。<br/>那么，我的问题是：如果我的小孩研究生毕业后，不愿意服从分配（例如分配的地方偏僻），那么，能不能脱离军籍，到地方工作？<br/>例如，我学计算机的，我拿了毕业证学位证，你分我去西部搞导弹，我不想去，那我能不能脱离军籍，到大城市的私企去工作？或者出国？或者去大城市国企高校工作？总不可能用绳子绑着我去西部工作吧？]]></description>
     </item>
     <item>
       <title>米国这房产税也太高了</title>
@@ -80,12 +25,66 @@
       <description><![CDATA[问就是私有产权。<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
-      <title>现阶段电车的一个重大缺陷</title>
-      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945352932</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoWorld/1945352932</guid>
-      <author>movediy</author>
-      <pubDate>Thu, 03 Dec 2026 16:40:23 +0000</pubDate>
-      <description><![CDATA[功能高度绑定中控车机。一旦车机卡顿、系统老化，很多基础操作都会跟着受牵连。有些车离谱到调节外后视镜、打开手套箱、切换空调内外循环，都要在屏幕里点来点去，这不扯淡吗]]></description>
+      <title>澳洲华人移民悲剧</title>
+      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767794916</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FamilyLife/1767794916</guid>
+      <author>metaers</author>
+      <pubDate>Fri, 04 Dec 2026 08:26:53 +0000</pubDate>
+      <description><![CDATA[一家人移民到澳洲没几年。男的下海抓螃蟹淹死了。女的回家把两个孩子杀死，然然后跳海了。<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>比亚迪高管李黔：在中国活下来，出海就是降维打击</title>
+      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945352970</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoWorld/1945352970</guid>
+      <author>singleboy</author>
+      <pubDate>Fri, 04 Dec 2026 07:16:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>制服女友</title>
+      <link>https://www.newsmth.net/nForum/article/Love/6342493</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Love/6342493</guid>
+      <author>qingshang147</author>
+      <pubDate>Fri, 04 Dec 2026 08:11:30 +0000</pubDate>
+      <description><![CDATA[十几年前一起户外活动认识的，和我初恋同一天生日，特别巧，她也失恋，约了一顿烧烤喝了一瓶二锅头，二环路河边散步，趁着酒精亲在一起。<br/>后来约起两个人骑车，到了野外骑了几个小时，要上厕所，豪迈到小树林就上，那年代还没有那么多摄像头，远看白花花pp，不敢直视，我说要是遇见坏人怎么办？她说“我就是抓坏人的”。<br/>骑车完回家，到我住处，直接在客厅沙发上，骑在我身上，体能好，在上面撞得我腰疼。我才知道真是抓坏人的，一般人搞不定。看着专业衬衣上的绣着徽章，干着坏事，确实很刺激。<br/>后来冬天了，上身穿着黑色毛衣，高领的，毛衣胸口也是专业徽章，在家里，都有种做坏事被抓的错觉……]]></description>
+    </item>
+    <item>
+      <title>走到到现在还在攻击华为的，不是眼瞎了脑坏了就是心坏了腿跪起</title>
+      <link>https://www.newsmth.net/nForum/article/METech/513238</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/METech/513238</guid>
+      <author>zhiyan</author>
+      <pubDate>Fri, 04 Dec 2026 07:57:18 +0000</pubDate>
+      <description><![CDATA[走到到现在还在攻击华为的，不是眼瞎了脑坏了就是心坏了腿跪起不来了。<br/>至少，黑子别说是我是水军，我坚定的华为拥护和支持者！]]></description>
+    </item>
+    <item>
+      <title>说到史诗巨作，《指环王6部曲》还是遥遥领先吧？</title>
+      <link>https://www.newsmth.net/nForum/article/Movielife/111495</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Movielife/111495</guid>
+      <author>ximei</author>
+      <pubDate>Fri, 04 Dec 2026 08:40:34 +0000</pubDate>
+      <description><![CDATA[20多年前的作品啊]]></description>
+    </item>
+    <item>
+      <title>相看两厌，是不是应认真考虑离了？</title>
+      <link>https://www.newsmth.net/nForum/article/Divorce/2231669</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Divorce/2231669</guid>
+      <author>Iberia</author>
+      <pubDate>Fri, 04 Dec 2026 08:33:52 +0000</pubDate>
+      <description><![CDATA[没有信任、没有交流，相看两厌，只是觉得孩子应该有个完整的家，只是觉得女人离异后挺不容易的，以前没有太考虑。现在觉得这样持续对谁都不好，而且对孩子的负面影响也比较大。也确定孩子大了不会继续和对方一起终老。是不是该认真考虑离的事了？<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>我认真的问一句，今年全仓盈利10%，算什么水平</title>
+      <link>https://www.newsmth.net/nForum/article/Stock/11661460</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Stock/11661460</guid>
+      <author>xuying</author>
+      <pubDate>Fri, 04 Dec 2026 08:26:35 +0000</pubDate>
+      <description><![CDATA[月内新高，年度新高，历史新高，但是我真的不满意自己，今天暴涨我又清仓了，昨天卖的，郁闷...]]></description>
+    </item>
+    <item>
+      <title>众香之首·海南沉香！不容错过的顶配沉香盛宴！</title>
+      <link>https://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378</guid>
+      <author>lowa</author>
+      <pubDate>Thu, 03 Dec 2026 16:24:37 +0000</pubDate>
     </item>
   </channel>
 </rss>

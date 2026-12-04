@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/NewExpress</link>
     <description>水木特快（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:14:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:37:51 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/newexpress.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>wwwonder被取消在NewExpress版的发文权限</title>
+      <link>https://www.newsmth.net/nForum/article/NewExpress/47894103</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47894103</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 04 Dec 2026 00:30:43 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>由于 wwwonder 在 NewExpress 版的 发表不恰当文章 行为，<br/>被暂时取消在本版的发文权力 14 天。<br/>水木站务组值班站务：Oye<br/>Fri Dec  4 08:30:43 2026]]></description>
+    </item>
     <item>
       <title>原来是个演习</title>
       <link>https://www.newsmth.net/nForum/article/NewExpress/47894077</link>
@@ -393,14 +401,6 @@
       <author>seracron</author>
       <pubDate>Mon, 30 Nov 2026 07:52:01 +0000</pubDate>
       <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>貌似各大学世界一流大学建设时间调整了</title>
-      <link>https://www.newsmth.net/nForum/article/NewExpress/47884049</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NewExpress/47884049</guid>
-      <author>siluhuayu</author>
-      <pubDate>Mon, 30 Nov 2026 07:51:46 +0000</pubDate>
-      <description><![CDATA[top2还是30年，复交已经退后5年到35年了]]></description>
     </item>
   </channel>
 </rss>

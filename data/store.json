@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-04 01:14:37 +0800",
+ "last_run": "2026-12-04 17:37:51 +0800",
  "sources": {
   "age": {
    "items": [
@@ -544,7 +544,7 @@
      "ts": 1792826124
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 09:09:38 GMT"
+   "last_modified": "Fri, 04 Dec 2026 02:19:38 GMT"
   },
   "baking": {
    "items": [
@@ -792,10 +792,19 @@
      "ts": 1772758571
     }
    ],
-   "last_modified": "Wed, 02 Dec 2026 22:13:21 GMT"
+   "last_modified": "Fri, 04 Dec 2026 03:20:24 GMT"
   },
   "beauty": {
    "items": [
+    {
+     "author": "newidyu",
+     "body": "看你们都是几万几十万的花",
+     "guid": "http://www.newsmth.net/nForum/article/Beauty/389028",
+     "link": "https://www.newsmth.net/nForum/article/Beauty/389028",
+     "pub_date": "Thu, 03 Dec 2026 23:46:32 +0000",
+     "title": "医美是不是非常赚钱？",
+     "ts": 1796341592
+    },
     {
      "author": "deliver",
      "body": "【此篇文章是由自动发信系统所张贴】\n[版面积分变更情况]\n版面积分:   100000 -> 102534  ↑2534\n[原因]: 本期版面积分考核(202611) 版面积分已达“积分帽”100000",
@@ -1031,7 +1040,7 @@
      "ts": 1759200074
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 03:49:09 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:46:32 GMT"
   },
   "beipiao": {
    "items": [
@@ -1297,7 +1306,7 @@
      "ts": 1776665376
     }
    ],
-   "last_modified": "Wed, 02 Dec 2026 23:26:07 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:29:49 GMT"
   },
   "book": {
    "items": [
@@ -1581,10 +1590,37 @@
      "ts": 1780120171
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 06:54:09 GMT"
+   "last_modified": "Fri, 04 Dec 2026 02:11:34 GMT"
   },
   "boy": {
    "items": [
+    {
+     "author": "shuhanmoon",
+     "body": "我就想睡觉\n睡了好久\n睡得特别香\n那个椅子太舒服了\n太暖活了",
+     "guid": "http://www.newsmth.net/nForum/article/Boy/1311046",
+     "link": "https://www.newsmth.net/nForum/article/Boy/1311046",
+     "pub_date": "Fri, 04 Dec 2026 08:36:55 +0000",
+     "title": "领到一开会",
+     "ts": 1796373415
+    },
+    {
+     "author": "sherry2010",
+     "body": "老二8.23买回来\n现在还在活着~\n真是太牛了",
+     "guid": "http://www.newsmth.net/nForum/article/Boy/1311035",
+     "link": "https://www.newsmth.net/nForum/article/Boy/1311035",
+     "pub_date": "Fri, 04 Dec 2026 02:58:32 +0000",
+     "title": "挖坑~ 我家的蝈蝈",
+     "ts": 1796353112
+    },
+    {
+     "author": "shuhanmoon",
+     "body": "我肩周炎犯了\n没法坐在椅子上\n只能站着工作",
+     "guid": "http://www.newsmth.net/nForum/article/Boy/1311034",
+     "link": "https://www.newsmth.net/nForum/article/Boy/1311034",
+     "pub_date": "Fri, 04 Dec 2026 02:11:52 +0000",
+     "title": "你们都在忙啥呢",
+     "ts": 1796350312
+    },
     {
      "author": "shuhanmoon",
      "body": "又是新的一天",
@@ -2097,39 +2133,192 @@
      "pub_date": "Fri, 30 Oct 2026 09:18:24 +0000",
      "title": "挖坑~ 树洞",
      "ts": 1793351904
-    },
-    {
-     "author": "shuhanmoon",
-     "body": "大概是半个月\n这半个月干点啥呢",
-     "guid": "http://www.newsmth.net/nForum/article/Boy/1310412",
-     "link": "https://www.newsmth.net/nForum/article/Boy/1310412",
-     "pub_date": "Fri, 30 Oct 2026 06:14:01 +0000",
-     "title": "地婆又要出差了",
-     "ts": 1793340841
-    },
-    {
-     "author": "xiaokafei",
-     "body": "在这里避避风头\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Boy/1310389",
-     "link": "https://www.newsmth.net/nForum/article/Boy/1310389",
-     "pub_date": "Thu, 29 Oct 2026 14:37:30 +0000",
-     "title": "树洞",
-     "ts": 1793284650
-    },
-    {
-     "author": "bluezxz",
-     "body": "骑自行车上班\n最近路上总想些工作上事情\n今天突然想到：如果我骑着骑着车，慢慢地从这个世界上消失，该多好啊！\n这样就不用面焦心的工作，以及不省心的娃\n以前的我，害怕离开，会担心爸妈难过，不放心孩子，舍不得老公，现在觉得这些都无所谓了\n这是抑郁了吗？",
-     "guid": "http://www.newsmth.net/nForum/article/Boy/1310388",
-     "link": "https://www.newsmth.net/nForum/article/Boy/1310388",
-     "pub_date": "Thu, 29 Oct 2026 14:20:50 +0000",
-     "title": "这是抑郁了吗？",
-     "ts": 1793283650
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 01:01:22 GMT"
+   "last_modified": "Fri, 04 Dec 2026 08:36:56 GMT"
   },
   "bull": {
    "items": [
+    {
+     "author": "guhj1016",
+     "body": "谁给个简要版\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608959",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608959",
+     "pub_date": "Fri, 04 Dec 2026 09:34:41 +0000",
+     "title": "瓜没看到",
+     "ts": 1796376881
+    },
+    {
+     "author": "guhj1016",
+     "body": "正在驰往魔都的G铁上，嘿嘿嘿\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608912",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608912",
+     "pub_date": "Fri, 04 Dec 2026 09:22:06 +0000",
+     "title": "咱悄悄滴说",
+     "ts": 1796376126
+    },
+    {
+     "author": "dashudashu",
+     "body": "给本中准备了一个袋子，里面有水，有方便面，有面包，有水果。。说让本中在火车上慢慢吃。。说欢迎本中这样的大专家多来指导。。本中是谈不上大专家，普通专家。。你们说说。。福生无量天尊",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608911",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608911",
+     "pub_date": "Fri, 04 Dec 2026 09:22:06 +0000",
+     "title": "去火车，这公司销售总监送本中出门",
+     "ts": 1796376126
+    },
+    {
+     "author": "shawn2024",
+     "body": "按理来说，周五下班后是一周内最放松的时光。但是如果每天都是周五，那岂不是每天都得上班？\n- 来自 水木说",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608891",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608891",
+     "pub_date": "Fri, 04 Dec 2026 09:17:17 +0000",
+     "title": "周五悖论",
+     "ts": 1796375837
+    },
+    {
+     "author": "xaiobaicai",
+     "body": "1、未婚生子，有道德问题吗？\n2、女追男，有道德问题吗？\n3、不停滴换女友/男友，有道德问题吗？\n4、男女网友互夸互相欣赏，有道德问题吗？\n5、不上正经班比如搞直播有道德问题吗？\n6、跟不是自己老公或老婆的异性单独吃饭，有道德问题吗？\n应该还有很多，有很多放在以前是不问原因就要给人沉塘的，但是现在不一样了，我们是新人类了，不要用以前的绳子捆住现代人。\n我心光明，不困住自己，也不要轻易困住他人。这个世界越来越多样化，我认为不影响他人不触犯法律的我都尊重别人的生活方式。\n大家的想法呢？\n发自「今日水木 on iPhone 12 mini」",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608890",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608890",
+     "pub_date": "Fri, 04 Dec 2026 09:16:59 +0000",
+     "title": "各位一起做做题",
+     "ts": 1796375819
+    },
+    {
+     "author": "AGust2022",
+     "body": "一瓶会稽山，应该很舒服",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608878",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608878",
+     "pub_date": "Fri, 04 Dec 2026 09:12:15 +0000",
+     "title": "晚上又可以小隐一下了",
+     "ts": 1796375535
+    },
+    {
+     "author": "zhaodaliang",
+     "body": "假如一对夫妇，生了俩孩子，想离婚不让离，那就是俩孩子。\n如果离了，各自再婚，再婚以后又至少再生一个，是不是就生的多了？\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608814",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608814",
+     "pub_date": "Fri, 04 Dec 2026 08:54:14 +0000",
+     "title": "鼓励生育和不鼓励离婚是不是矛盾？",
+     "ts": 1796374454
+    },
+    {
+     "author": "v1da",
+     "body": "示好/表白/求交往都是正常的，不是洪水猛兽，即使是女人主动发起。\n一直循规蹈矩不敢放纵做自己的人生像白开水一样无味。\n顺便旗帜鲜明地批评某个版友：过往是过往，拿今天反推过往是刻舟求剑。\n- By DeepSMTH on iPhone Duo",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608788",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608788",
+     "pub_date": "Fri, 04 Dec 2026 08:47:42 +0000",
+     "title": "窃以为贵版价值观有点问题",
+     "ts": 1796374062
+    },
+    {
+     "author": "AGust2022",
+     "body": "叫“不二点点”",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608757",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608757",
+     "pub_date": "Fri, 04 Dec 2026 08:41:25 +0000",
+     "title": "ai牛牛们给布尔弄个小助手",
+     "ts": 1796373685
+    },
+    {
+     "author": "toratora",
+     "body": "翻半天，翻得累死也没看见\n还有，人家口嗨几句就一堆私信\n我都发腹肌了，没人私信啊\n这不公平\n这不科学",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608754",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608754",
+     "pub_date": "Fri, 04 Dec 2026 08:41:12 +0000",
+     "title": "到底贴不贴私信？",
+     "ts": 1796373672
+    },
+    {
+     "author": "shawn2024",
+     "body": "只能回答是或否，连珠炮似的长时间拷问，应如何有效应对？",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608746",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608746",
+     "pub_date": "Fri, 04 Dec 2026 08:38:02 +0000",
+     "title": "地青中老如果面对",
+     "ts": 1796373482
+    },
+    {
+     "author": "Talker2020",
+     "body": "这次本青没错过？\n怎样才能火上浇油，让吵架来的更猛烈一些？\n很捉急了\n还好本青跟那个A有仇，本青很久以来从不理他，从不评价他，怀疑不到本青头上！\n什么水平？\n发自「今日水木 on iPhone 12 Pro Max」",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608717",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608717",
+     "pub_date": "Fri, 04 Dec 2026 08:28:03 +0000",
+     "title": "哎呀，又吵起来了？",
+     "ts": 1796372883
+    },
+    {
+     "author": "zhaodaliang",
+     "body": "我单位好几个人都植发了。\n有个好久没见的同事，\n刚才见到，发现也植发成功了。\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608674",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608674",
+     "pub_date": "Fri, 04 Dec 2026 08:10:14 +0000",
+     "title": "现在植发挺普遍的",
+     "ts": 1796371814
+    },
+    {
+     "author": "Missing7",
+     "body": "快来表白~",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608484",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608484",
+     "pub_date": "Fri, 04 Dec 2026 06:50:14 +0000",
+     "title": "没人稀罕本中吗？",
+     "ts": 1796367014
+    },
+    {
+     "author": "v1da",
+     "body": "一个表白都不算不上的站内信就集体高_C了....\n- By DeepSMTH on iPhone Duo",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608413",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608413",
+     "pub_date": "Fri, 04 Dec 2026 06:28:47 +0000",
+     "title": "你们太闲了",
+     "ts": 1796365727
+    },
+    {
+     "author": "xiaofeizai",
+     "body": "各位老六\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608344",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608344",
+     "pub_date": "Fri, 04 Dec 2026 06:13:55 +0000",
+     "title": "各位大佬，对女生要温柔，要有善液",
+     "ts": 1796364835
+    },
+    {
+     "author": "TexasPotato",
+     "body": "这个时候，巴巴萨应该出现，呼吁大家释放膳液",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608134",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608134",
+     "pub_date": "Fri, 04 Dec 2026 05:39:01 +0000",
+     "title": "巴巴萨呢？",
+     "ts": 1796362741
+    },
+    {
+     "author": "mymz27",
+     "body": "不知道他们在说啥\n甚至越看越迷糊\n那不是个男ID吗\n咋他们说是个女ID\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608132",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608132",
+     "pub_date": "Fri, 04 Dec 2026 05:38:48 +0000",
+     "title": "总是赶不上吃瓜",
+     "ts": 1796362728
+    },
+    {
+     "author": "wzhou",
+     "body": "刚才公厕里刚起身，手机从口袋里滑落，在坑边缘停下666出门看见两个圆滚滚相依偎的温馨画面。\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608109",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608109",
+     "pub_date": "Fri, 04 Dec 2026 05:34:32 +0000",
+     "title": "手机临渊止步",
+     "ts": 1796362472
+    },
+    {
+     "author": "kixunkao",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/Bull/3608050",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3608050",
+     "pub_date": "Fri, 04 Dec 2026 05:16:16 +0000",
+     "title": "大A又瀑布了",
+     "ts": 1796361376
+    },
     {
      "author": "yulin2",
      "body": "这睡眠习惯跟我有一拼\n不是没有时间睡觉\n是就是不能睡\n何解？",
@@ -2489,192 +2678,21 @@
      "pub_date": "Wed, 02 Dec 2026 10:16:40 +0000",
      "title": "刺入、剖开 (转载)",
      "ts": 1796206600
-    },
-    {
-     "author": "xiaofeizai",
-     "body": "哈哈哈\n那些国师憋坏了\n指点江山真的那么爽吗？\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603965",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603965",
-     "pub_date": "Tue, 01 Dec 2026 14:50:13 +0000",
-     "title": "特快只读15天",
-     "ts": 1796136613
-    },
-    {
-     "author": "lili2030",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603959",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603959",
-     "pub_date": "Tue, 01 Dec 2026 14:26:27 +0000",
-     "title": "寡人已溘然长逝",
-     "ts": 1796135187
-    },
-    {
-     "author": "zhaodaliang",
-     "body": "扔了一堆衣服\n其中有这么一件\n二十年前跑步穿的短裤\n牌子是多威\n那时候穿的跑步鞋也是多威的\n后来再也没买过这个牌子\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603954",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603954",
-     "pub_date": "Tue, 01 Dec 2026 14:10:43 +0000",
-     "title": "又断舍离了",
-     "ts": 1796134243
-    },
-    {
-     "author": "xiaofeizai",
-     "body": "地铁统一2块钱，随便坐，去哪都2块钱。\n我那时候在空军指挥学院住，坐公交去国图，3毛钱。\n幸福感高极了。\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603950",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603950",
-     "pub_date": "Tue, 01 Dec 2026 14:00:51 +0000",
-     "title": "2013年的北京很幸福",
-     "ts": 1796133651
-    },
-    {
-     "author": "addadd",
-     "body": "这个的确是我带她入坑的。同时打了一两个月，我到一千关 不玩了 也卸载了。她那会才六百多，其实她自由时间比我多。还嘲笑她笨，结果今天一看她都八千多了，我的天啊。\n我说有这时间 你干点正经事不好么。\n她说 不耽误干别的事的情况下才玩的这个，不玩这个 别的也未必能干好。\n我说 你就靠这种笨功夫 还能干成啥，差不多就得了，玩法都一样。\n她说 老娘就是靠这种执着，博士才按时毕业的，其它三分之二都延期。你管好你自己就行。",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603939",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603939",
-     "pub_date": "Tue, 01 Dec 2026 13:41:06 +0000",
-     "title": "我老婆打消消乐都八千多关了",
-     "ts": 1796132466
-    },
-    {
-     "author": "lili2030",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603935",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603935",
-     "pub_date": "Tue, 01 Dec 2026 13:34:03 +0000",
-     "title": "本屌很快上两百分了",
-     "ts": 1796132043
-    },
-    {
-     "author": "lili2030",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603912",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603912",
-     "pub_date": "Tue, 01 Dec 2026 13:03:32 +0000",
-     "title": "今日战绩",
-     "ts": 1796130212
-    },
-    {
-     "author": "Cadillac2025",
-     "body": "各位乡民。地婆说你也可以一块钱一分钟啊自己不争气怪谁\n- 来自 水木社区APP v3.5.7",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603908",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603908",
-     "pub_date": "Tue, 01 Dec 2026 13:02:21 +0000",
-     "title": "一分钟差不多一万块",
-     "ts": 1796130141
-    },
-    {
-     "author": "zhaodaliang",
-     "body": "自从夏天看完英剧黑鸽的第二季之后，就经常在偶尔想起忘了的事情的时候，或者觉得段子好傻或者好冷的时候，做一个很快的动作，在0.5秒之内完成微笑和停止微笑的全部动作。\n做这个动作的人，是那部剧的女主角（间谍）的同组织兄弟、给她擦屁股的人、一个卓越的杀手。\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603892",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603892",
-     "pub_date": "Tue, 01 Dec 2026 12:55:36 +0000",
-     "title": "影视剧对人的影响是巨大的",
-     "ts": 1796129736
-    },
-    {
-     "author": "zhaodaliang",
-     "body": "2015.03.25\n啊\n青春\n2015.06.14\n一只狗\n你看那个人\n他好像一只狗啊\n2015.07.23\n有一种狗到中年的感脚\n一个狗说道\n同时用脚把烟屁碾碎\n2015.07.24\n阿Q一点儿是好的\n赵大亮想\n不然人生会过于tough\n当然度很重要\n太阿Q的话\n人生会更tough\n赵大亮想\n2015.07.29\n感觉狗生翻开了新的一页\n一个狗想道\n然后把空啤酒罐捏扁\n扔进垃圾桶\n2015.07.30\n这页翻得不错\n一个狗觉得满意\n2015.08.24\n夏天结束了\n赵大亮很伤感\n2015.09.01\n要做一个安静的狗\n还是做一个聒噪的狗\n一个狗陷入了深深的思考",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603866",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603866",
-     "pub_date": "Tue, 01 Dec 2026 12:34:45 +0000",
-     "title": "翻出了十一年前的日记，只字未改",
-     "ts": 1796128485
-    },
-    {
-     "author": "dashudashu",
-     "body": "福州23度，应该穿凉鞋来着。。福生无量天尊",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603864",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603864",
-     "pub_date": "Tue, 01 Dec 2026 12:33:41 +0000",
-     "title": "穿着棉袜子和带毛的鞋子来到福州，热死个脚",
-     "ts": 1796128421
-    },
-    {
-     "author": "dashudashu",
-     "body": "出租车司机还开空调。。。南方确实适合生活呀。。你们说说。。福生无量天尊",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603854",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603854",
-     "pub_date": "Tue, 01 Dec 2026 12:26:17 +0000",
-     "title": "穿着羽绒服来到福州，23度，热死个人",
-     "ts": 1796127977
-    },
-    {
-     "author": "antaplus",
-     "body": "苏州吴中几个公司\n科沃斯\n追觅\n汇川苏州\n东山精密\n药明苏州\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603838",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603838",
-     "pub_date": "Tue, 01 Dec 2026 12:17:08 +0000",
-     "title": "说是追觅跪了我周末回趟苏州吧",
-     "ts": 1796127428
-    },
-    {
-     "author": "xiaofeizai",
-     "body": "太好吃了\n本猪喜欢吃一个东西，连续吃15次，就腻了\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603817",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603817",
-     "pub_date": "Tue, 01 Dec 2026 12:02:39 +0000",
-     "title": "刚吃了一大碗甜豆腐脑",
-     "ts": 1796126559
-    },
-    {
-     "author": "dashudashu",
-     "body": "出租车司机推荐去吃海鲜火锅。。福生无量天尊",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603801",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603801",
-     "pub_date": "Tue, 01 Dec 2026 11:53:26 +0000",
-     "title": "福州有啥好吃的",
-     "ts": 1796126006
-    },
-    {
-     "author": "antaplus",
-     "body": "我爸啥都不懂，跟她说她体检报告一堆问题\n其实都是些甲状腺结节，肾晶这一类的问题\n然后我妈也不懂，有点害怕\n我瞅了眼\n血脂血压血糖肝功等等全面优秀\n幽门螺杆菌也是阴性\n她开心的笑了\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603785",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603785",
-     "pub_date": "Tue, 01 Dec 2026 11:43:32 +0000",
-     "title": "那天看完我妈的体检报告她笑得好开心",
-     "ts": 1796125412
-    },
-    {
-     "author": "yulin2",
-     "body": "我却不知道怎么处理\n上次给我热情的讲了一个小时的中学校长\n我觉得他人还可以，并且显然想与我有些来往\n我怎么还这个人情呢\n想不好\n以前有个老同学在初中教物理，主动送给我一张同学聚会的光盘（我没参加，但是也有点想看到这些人的现状），然后就明白的要我还他的情，我一直懒，没送他什么东西\n这个校长，我觉得人还可以，我该怎么还人情？\n显然不是那种可以淡如水的对象，不过可能会用得上，聊一聊也能知道一些情况。\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603780",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603780",
-     "pub_date": "Tue, 01 Dec 2026 11:39:35 +0000",
-     "title": "这对你们可能都是小事",
-     "ts": 1796125175
-    },
-    {
-     "author": "Missing7",
-     "body": "垫被是4斤棉花，1.5米的床，好热啊，赶紧把窗户门，全打开！",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603761",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603761",
-     "pub_date": "Tue, 01 Dec 2026 11:23:32 +0000",
-     "title": "今晚也太热了吧",
-     "ts": 1796124212
-    },
-    {
-     "author": "xiaofeizai",
-     "body": "下午吃完晚饭就过来背\n背完了，去买点吃的，回家\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603758",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603758",
-     "pub_date": "Tue, 01 Dec 2026 11:18:58 +0000",
-     "title": "在图书馆背了62页的单词",
-     "ts": 1796123938
-    },
-    {
-     "author": "Talker2020",
-     "body": "本废废又读了一遍HP\n膜拜的五体投地\n什么水平？\n发自「今日水木 on iPhone 12 Pro Max」",
-     "guid": "http://www.newsmth.net/nForum/article/Bull/3603730",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3603730",
-     "pub_date": "Tue, 01 Dec 2026 10:54:48 +0000",
-     "title": "报告土狗们",
-     "ts": 1796122488
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 15:00:51 GMT"
+   "last_modified": "Fri, 04 Dec 2026 09:34:42 GMT"
   },
   "children": {
    "items": [
+    {
+     "author": "jake2028123",
+     "body": "好像十一月底医保账号没有扣费",
+     "guid": "http://www.newsmth.net/nForum/article/Children/932753517",
+     "link": "https://www.newsmth.net/nForum/article/Children/932753517",
+     "pub_date": "Thu, 03 Dec 2026 23:47:28 +0000",
+     "title": "今年北京市一老一小最晚什么时候扣费",
+     "ts": 1796341648
+    },
     {
      "author": "new286",
      "body": "医院是这么说的，38.5以上就吃药，但我看吃退烧药会削弱白细胞战胜病毒，你们都是咋弄的\n--发自 水木拾光(iOS)",
@@ -3171,7 +3189,7 @@
      "ts": 1789032157
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 10:56:54 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:47:28 GMT"
   },
   "coffee": {
    "items": [
@@ -3536,7 +3554,7 @@
      "ts": 1785141404
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 03:48:26 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:38:39 GMT"
   },
   "diy": {
    "items": [
@@ -3982,10 +4000,181 @@
      "ts": 1788401495
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 08:46:57 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:24:57 GMT"
   },
   "fashionshow": {
    "items": [
+    {
+     "author": "fengkang",
+     "body": "- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565728",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565728",
+     "pub_date": "Fri, 04 Dec 2026 09:19:16 +0000",
+     "title": "营销又给我推荐2个，怎么选",
+     "ts": 1796375956
+    },
+    {
+     "author": "nextworld8",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565714",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565714",
+     "pub_date": "Fri, 04 Dec 2026 07:16:58 +0000",
+     "title": "午休小憩",
+     "ts": 1796368618
+    },
+    {
+     "author": "rwgcz",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565701",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565701",
+     "pub_date": "Fri, 04 Dec 2026 05:06:22 +0000",
+     "title": "蒙古空姐",
+     "ts": 1796360782
+    },
+    {
+     "author": "lele20260212",
+     "body": "（见图）",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565689",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565689",
+     "pub_date": "Fri, 04 Dec 2026 03:53:29 +0000",
+     "title": "飘逸洒脱【美美哒！】",
+     "ts": 1796356409
+    },
+    {
+     "author": "DLong",
+     "body": "r.t.",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565688",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565688",
+     "pub_date": "Fri, 04 Dec 2026 03:44:33 +0000",
+     "title": "本版的标题都很有意思",
+     "ts": 1796355873
+    },
+    {
+     "author": "lele20260212",
+     "body": "（见图）",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565685",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565685",
+     "pub_date": "Fri, 04 Dec 2026 03:38:25 +0000",
+     "title": "没人疼，没人爱【美美哒！】",
+     "ts": 1796355505
+    },
+    {
+     "author": "siwajiao",
+     "body": "受不了\n发自「今日水木 on 2607DRA18C」",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565667",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565667",
+     "pub_date": "Fri, 04 Dec 2026 01:55:25 +0000",
+     "title": "丝袜脚太香了",
+     "ts": 1796349325
+    },
+    {
+     "author": "inikang",
+     "body": "- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565659",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565659",
+     "pub_date": "Fri, 04 Dec 2026 01:24:44 +0000",
+     "title": "氛围感美人",
+     "ts": 1796347484
+    },
+    {
+     "author": "wrt23",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565655",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565655",
+     "pub_date": "Fri, 04 Dec 2026 01:14:19 +0000",
+     "title": "周末又嗨啦",
+     "ts": 1796346859
+    },
+    {
+     "author": "UXGA",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565646",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565646",
+     "pub_date": "Fri, 04 Dec 2026 01:05:49 +0000",
+     "title": "一组",
+     "ts": 1796346349
+    },
+    {
+     "author": "fengkang",
+     "body": "- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565632",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565632",
+     "pub_date": "Fri, 04 Dec 2026 00:49:46 +0000",
+     "title": "你们喜欢吗？",
+     "ts": 1796345386
+    },
+    {
+     "author": "lele20260212",
+     "body": "（见图）",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565612",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565612",
+     "pub_date": "Thu, 03 Dec 2026 23:45:43 +0000",
+     "title": "热气球之旅【美美哒！】",
+     "ts": 1796341543
+    },
+    {
+     "author": "lele20260212",
+     "body": "（见图）",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565606",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565606",
+     "pub_date": "Thu, 03 Dec 2026 22:56:39 +0000",
+     "title": "亭亭玉立，仙姿佚貌【美美哒！】",
+     "ts": 1796338599
+    },
+    {
+     "author": "lele20260212",
+     "body": "（见图）",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565605",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565605",
+     "pub_date": "Thu, 03 Dec 2026 22:55:27 +0000",
+     "title": "沉鱼落雁【美美哒！】",
+     "ts": 1796338527
+    },
+    {
+     "author": "lele20260212",
+     "body": "（见图）",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565604",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565604",
+     "pub_date": "Thu, 03 Dec 2026 22:54:03 +0000",
+     "title": "闭月羞花【美美哒！】",
+     "ts": 1796338443
+    },
+    {
+     "author": "lele20260212",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565597",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565597",
+     "pub_date": "Thu, 03 Dec 2026 22:27:35 +0000",
+     "title": "姐就是女王！【美美哒！】",
+     "ts": 1796336855
+    },
+    {
+     "author": "lele20260212",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565595",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565595",
+     "pub_date": "Thu, 03 Dec 2026 22:24:07 +0000",
+     "title": "我是小妖怪，不是小妖精【美美哒！】",
+     "ts": 1796336647
+    },
+    {
+     "author": "lele20260212",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565594",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565594",
+     "pub_date": "Thu, 03 Dec 2026 22:19:12 +0000",
+     "title": "运动使我开心【美美哒！】",
+     "ts": 1796336352
+    },
+    {
+     "author": "lele20260212",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565584",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565584",
+     "pub_date": "Thu, 03 Dec 2026 22:12:44 +0000",
+     "title": "可爱的我【美美哒！】",
+     "ts": 1796335964
+    },
     {
      "author": "whh726",
      "body": "--发自 ismth(丝滑版)",
@@ -4354,183 +4543,21 @@
      "pub_date": "Mon, 30 Nov 2026 23:34:56 +0000",
      "title": "日出东方",
      "ts": 1796081696
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565170",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565170",
-     "pub_date": "Mon, 30 Nov 2026 23:21:36 +0000",
-     "title": "短发～穿搭【美美哒！】",
-     "ts": 1796080896
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565151",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565151",
-     "pub_date": "Mon, 30 Nov 2026 14:42:07 +0000",
-     "title": "在线等 :） 哪种穿搭，效果更好？【美美哒！】",
-     "ts": 1796049727
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565150",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565150",
-     "pub_date": "Mon, 30 Nov 2026 14:33:31 +0000",
-     "title": "【多图慎入！】疼我宠我 别爱我【美美哒！】",
-     "ts": 1796049211
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565149",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565149",
-     "pub_date": "Mon, 30 Nov 2026 14:29:07 +0000",
-     "title": "送你一个小花瓣【美美哒！】",
-     "ts": 1796048947
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565142",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565142",
-     "pub_date": "Mon, 30 Nov 2026 14:15:58 +0000",
-     "title": "【多图慎入】把自己活成一束光【美美哒！】",
-     "ts": 1796048158
-    },
-    {
-     "author": "UXGA",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565136",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565136",
-     "pub_date": "Mon, 30 Nov 2026 12:57:39 +0000",
-     "title": "小葫芦",
-     "ts": 1796043459
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565122",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565122",
-     "pub_date": "Mon, 30 Nov 2026 10:17:25 +0000",
-     "title": "松弛感【美美哒！】",
-     "ts": 1796033845
-    },
-    {
-     "author": "gxfu",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565121",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565121",
-     "pub_date": "Mon, 30 Nov 2026 09:23:40 +0000",
-     "title": "粉色系",
-     "ts": 1796030620
-    },
-    {
-     "author": "gxfu",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565119",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565119",
-     "pub_date": "Mon, 30 Nov 2026 09:15:37 +0000",
-     "title": "岁月静好",
-     "ts": 1796030137
-    },
-    {
-     "author": "ueb",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565114",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565114",
-     "pub_date": "Mon, 30 Nov 2026 08:13:37 +0000",
-     "title": "累了，休息一下",
-     "ts": 1796026417
-    },
-    {
-     "author": "lele20260212",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565087",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565087",
-     "pub_date": "Mon, 30 Nov 2026 07:40:27 +0000",
-     "title": "蓝色妖姬【美美哒！】",
-     "ts": 1796024427
-    },
-    {
-     "author": "simuwork",
-     "body": "md，害我好多次在挤地铁耍手机打开以后露出白花花的大灯和大腿\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565060",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565060",
-     "pub_date": "Mon, 30 Nov 2026 06:37:05 +0000",
-     "title": "这个版什么时候变yin窝了",
-     "ts": 1796020625
-    },
-    {
-     "author": "adminsb",
-     "body": "如图\n--发自 水木拾光(iOS)",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565052",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565052",
-     "pub_date": "Mon, 30 Nov 2026 05:48:58 +0000",
-     "title": "游泳",
-     "ts": 1796017738
-    },
-    {
-     "author": "ayayayangel",
-     "body": "双人雌竞，还是单人，嗯",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565045",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565045",
-     "pub_date": "Mon, 30 Nov 2026 05:19:25 +0000",
-     "title": "发一个",
-     "ts": 1796015965
-    },
-    {
-     "author": "nextworld8",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565040",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565040",
-     "pub_date": "Mon, 30 Nov 2026 04:56:52 +0000",
-     "title": "合租女生回家了",
-     "ts": 1796014612
-    },
-    {
-     "author": "huntwin",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565031",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565031",
-     "pub_date": "Mon, 30 Nov 2026 04:09:34 +0000",
-     "title": "观海",
-     "ts": 1796011774
-    },
-    {
-     "author": "beihainan",
-     "body": "【 以下文字转载自 Universal 讨论区 】\n我问她是拍广告吗？她说拍杂志\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565012",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565012",
-     "pub_date": "Mon, 30 Nov 2026 03:32:14 +0000",
-     "title": "哎呀，和小天搭上话了 (转载)",
-     "ts": 1796009534
-    },
-    {
-     "author": "wadg",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565008",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565008",
-     "pub_date": "Mon, 30 Nov 2026 03:16:31 +0000",
-     "title": "抱抱我",
-     "ts": 1796008591
-    },
-    {
-     "author": "inikang",
-     "body": "- 来自 水木社区APP v3.5.7",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/564960",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/564960",
-     "pub_date": "Mon, 30 Nov 2026 01:47:25 +0000",
-     "title": "happy约会",
-     "ts": 1796003245
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 17:00:36 GMT"
+   "last_modified": "Fri, 04 Dec 2026 09:19:17 GMT"
   },
   "food": {
    "items": [
+    {
+     "author": "TexasPotato",
+     "body": "还蛮复杂的，请问有人做过吗？",
+     "guid": "http://www.newsmth.net/nForum/article/Food/1783483",
+     "link": "https://www.newsmth.net/nForum/article/Food/1783483",
+     "pub_date": "Fri, 04 Dec 2026 07:25:01 +0000",
+     "title": "豆包给了我一个用熟巧克力做生巧克力的菜谱",
+     "ts": 1796369101
+    },
     {
      "author": "keymake",
      "body": "上午去通州那边开会，完了正好赶上饭点，悄悄溜了就去那个**汇。\n很想吃披萨，去了好==伦 歌，不知啥情况，除了三个男的，吃了一会儿，就我自己了。\n小龙虾没人动，本来我不吃这玩意，心想吃这个能回本，于是主干小龙虾。基本上把个大肉肥的都挑来了。\n服务员很贴心，主动给送来一次性手套，我一边刷剧，一边剥。以前我觉得小龙虾吃着不划算，很辣，几乎没什么虾肉，一盘还很贵。但是一尝，不辣，一剥，虾肉挺容易抽出来，肉也不小，哈哈，吃了一大盘。\n还有寿司，把加料贵的挑了两块。\n又随便扫荡了些别的吃的。期间也顾客进店了。\n起身要走了，服务员有主动过来了问我：今天吃开心了吗。我都要被逗乐了。低头回了句：开心。 其实心里乐开花了，能不开心吗，店里的这么多东西没人跟我抢，我专挑好的拿，吃个够，吃的太太太太开心啦。",
@@ -5061,18 +5088,9 @@
      "pub_date": "Mon, 16 Nov 2026 09:28:07 +0000",
      "title": "价格合适，好吃的柚子有推荐的嘛？吗？ (转载)",
      "ts": 1794821287
-    },
-    {
-     "author": "myrose",
-     "body": "作为农村人，拼命读书就是不想干农活，什么新米陈米的，差不了多少，每年搞双抢累个半死。\n但是看到还有人想去租地种菜的，体验用脚踩脱谷机脱稻谷的\n所以人生真是贵在折腾和体验。",
-     "guid": "http://www.newsmth.net/nForum/article/Food/1782433",
-     "link": "https://www.newsmth.net/nForum/article/Food/1782433",
-     "pub_date": "Mon, 16 Nov 2026 08:39:40 +0000",
-     "title": "人，果然都在围城。",
-     "ts": 1794818380
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 07:53:58 GMT"
+   "last_modified": "Fri, 04 Dec 2026 07:25:01 GMT"
   },
   "funnytime": {
    "items": [
@@ -5554,7 +5572,7 @@
      "ts": 1789563698
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 13:32:45 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:12:29 GMT"
   },
   "gentle_fashion": {
    "items": [
@@ -5775,7 +5793,7 @@
      "ts": 1759282307
     }
    ],
-   "last_modified": "Wed, 02 Dec 2026 21:16:29 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:01:05 GMT"
   },
   "get_pregnant": {
    "items": [
@@ -5996,7 +6014,7 @@
      "ts": 1767228173
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 11:34:28 GMT"
+   "last_modified": "Fri, 04 Dec 2026 00:17:45 GMT"
   },
   "girl": {
    "items": [
@@ -6244,7 +6262,7 @@
      "ts": 1778555245
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 11:48:45 GMT"
+   "last_modified": "Fri, 04 Dec 2026 01:00:04 GMT"
   },
   "healtheworld": {
    "items": [
@@ -6429,7 +6447,7 @@
      "ts": 1717925519
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 01:07:11 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:03:25 GMT"
   },
   "healthylife": {
    "items": [
@@ -6839,7 +6857,7 @@
      "ts": 1786339662
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 00:24:23 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:52:09 GMT"
   },
   "heart": {
    "items": [
@@ -7384,7 +7402,7 @@
      "ts": 1793442150
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 01:12:36 GMT"
+   "last_modified": "Fri, 04 Dec 2026 02:52:26 GMT"
   },
   "jade_jewelry": {
    "items": [
@@ -7614,7 +7632,7 @@
      "ts": 1771942457
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 11:53:24 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:38:48 GMT"
   },
   "liyidaiwa": {
    "items": [
@@ -8159,10 +8177,28 @@
      "ts": 1794613760
     }
    ],
-   "last_modified": "Wed, 02 Dec 2026 21:50:12 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:09:34 GMT"
   },
   "love": {
    "items": [
+    {
+     "author": "applenorth",
+     "body": "中年男人，哪里能找好男人？",
+     "guid": "http://www.newsmth.net/nForum/article/Love/6342609",
+     "link": "https://www.newsmth.net/nForum/article/Love/6342609",
+     "pub_date": "Fri, 04 Dec 2026 08:16:02 +0000",
+     "title": "好男人在哪里",
+     "ts": 1796372162
+    },
+    {
+     "author": "leopardlily",
+     "body": "再没有一群懵懂的青葱少年。只剩下淫浪无双的大伙儿。",
+     "guid": "http://www.newsmth.net/nForum/article/Love/6342576",
+     "link": "https://www.newsmth.net/nForum/article/Love/6342576",
+     "pub_date": "Fri, 04 Dec 2026 01:56:56 +0000",
+     "title": "多年不来，今儿一看，水木？这不草榴吗？",
+     "ts": 1796349416
+    },
     {
      "author": "lifeisjoke",
      "body": "白丝一穿，迪庆当场就硬了",
@@ -8684,30 +8720,30 @@
      "pub_date": "Mon, 09 Nov 2026 09:08:57 +0000",
      "title": "黄和孙要的是征服感，征服不同或更优秀的女人来证明自己",
      "ts": 1794215337
-    },
-    {
-     "author": "JavaGuyHan",
-     "body": "Spy？从男性心理学来说，有什么trick？",
-     "guid": "http://www.newsmth.net/nForum/article/Love/6341102",
-     "link": "https://www.newsmth.net/nForum/article/Love/6341102",
-     "pub_date": "Mon, 09 Nov 2026 07:44:08 +0000",
-     "title": "为什么女电台主持人极容易成为",
-     "ts": 1794210248
-    },
-    {
-     "author": "fashu168",
-     "body": "也还是无法拒绝",
-     "guid": "http://www.newsmth.net/nForum/article/Love/6341101",
-     "link": "https://www.newsmth.net/nForum/article/Love/6341101",
-     "pub_date": "Mon, 09 Nov 2026 07:35:19 +0000",
-     "title": "黄勋出轨说明，就是万亿富豪也还是缺女人 ，只要有女人送上门",
-     "ts": 1794209719
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 06:14:43 GMT"
+   "last_modified": "Fri, 04 Dec 2026 08:16:03 GMT"
   },
   "memory": {
    "items": [
+    {
+     "author": "gegeblue",
+     "body": "必须说一下\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/Memory/194465",
+     "link": "https://www.newsmth.net/nForum/article/Memory/194465",
+     "pub_date": "Fri, 04 Dec 2026 08:56:19 +0000",
+     "title": "很漂亮了",
+     "ts": 1796374579
+    },
+    {
+     "author": "wuyuetianye",
+     "body": "研一时写的，太矫情了。\n不过读起来仍然感觉温暖的，是那时的宿舍友情。\n--发自 水木拾光(android)",
+     "guid": "http://www.newsmth.net/nForum/article/Memory/194456",
+     "link": "https://www.newsmth.net/nForum/article/Memory/194456",
+     "pub_date": "Fri, 04 Dec 2026 03:42:18 +0000",
+     "title": "20年前的旧文，关于红楼再聚首，关于友情",
+     "ts": 1796355738
+    },
     {
      "author": "pangpang28",
      "body": "从初中开始，我就是个沉默寡言的人。上大学时，跟班上男生几乎没说过话，跟女生也几乎仅限于同宿舍。工作后，也尽量避免跟人多说。后来因为转行，不得不说话，不得不接触陌生人，有些人可能会认为我挺能说，但我骨子里并不喜欢。\n今晚跟两个陌生人沟通了两个半小时，有一半的时间是我在说，我第一次因为自己能说而感到恶心。我讨厌滔滔不绝的自己，讨厌自己好像很自信的样子，讨厌自己尽量表现出来的礼貌得体，讨厌彼此看似的诚恳与坦率，讨厌目的性那么强的交流。\n我也讨厌此时此刻矫情的自己。\n--发自 ismth(丝滑版)",
@@ -9229,27 +9265,9 @@
      "pub_date": "Tue, 24 Nov 2026 14:47:14 +0000",
      "title": "优秀和幼稚",
      "ts": 1795531634
-    },
-    {
-     "author": "sleepless2",
-     "body": "只有进入了城市才能体现出来。大家说呢。",
-     "guid": "http://www.newsmth.net/nForum/article/Memory/193493",
-     "link": "https://www.newsmth.net/nForum/article/Memory/193493",
-     "pub_date": "Tue, 24 Nov 2026 10:31:43 +0000",
-     "title": "一个农民的尊严。",
-     "ts": 1795516303
-    },
-    {
-     "author": "bearbear",
-     "body": "重温 the rock~\n听说背台词有益\n开启第一天~\n背熟再看下一部\n261124 come on~",
-     "guid": "http://www.newsmth.net/nForum/article/Memory/193478",
-     "link": "https://www.newsmth.net/nForum/article/Memory/193478",
-     "pub_date": "Tue, 24 Nov 2026 08:24:39 +0000",
-     "title": "The rock ~",
-     "ts": 1795508679
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 16:07:04 GMT"
+   "last_modified": "Fri, 04 Dec 2026 08:56:20 GMT"
   },
   "motorbike": {
    "items": [
@@ -9623,7 +9641,7 @@
      "ts": 1789092297
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 02:02:07 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:11:57 GMT"
   },
   "motss": {
    "items": [
@@ -9853,10 +9871,19 @@
      "ts": 1769908538
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 00:54:28 GMT"
+   "last_modified": "Thu, 03 Dec 2026 21:14:43 GMT"
   },
   "newexpress": {
    "items": [
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n由于 wwwonder 在 NewExpress 版的 发表不恰当文章 行为，\n被暂时取消在本版的发文权力 14 天。\n水木站务组值班站务：Oye\nFri Dec  4 08:30:43 2026",
+     "guid": "http://www.newsmth.net/nForum/article/NewExpress/47894103",
+     "link": "https://www.newsmth.net/nForum/article/NewExpress/47894103",
+     "pub_date": "Fri, 04 Dec 2026 00:30:43 +0000",
+     "title": "wwwonder被取消在NewExpress版的发文权限",
+     "ts": 1796344243
+    },
     {
      "author": "nighthawk",
      "body": "有一同事说他年轻时的事\n和女朋友约了一起去看电影，结果日期记错了一天\n那时候打电话都不方便",
@@ -10387,18 +10414,9 @@
      "pub_date": "Mon, 30 Nov 2026 07:30:19 +0000",
      "title": "网上流传字节员工  打压同事使绊子的说明文档",
      "ts": 1796023819
-    },
-    {
-     "author": "Jingweizz",
-     "body": "水煮荷包蛋，或者下面时，随面条煮鸡蛋，如何保证鸡蛋不碎，不沾锅底。\n煮好了，是一个形状完美，不漏不散的荷包蛋的。",
-     "guid": "http://www.newsmth.net/nForum/article/NewExpress/47883858",
-     "link": "https://www.newsmth.net/nForum/article/NewExpress/47883858",
-     "pub_date": "Mon, 30 Nov 2026 07:30:14 +0000",
-     "title": "考地老一个生活问题，水煮荷包蛋",
-     "ts": 1796023814
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 07:13:39 GMT"
+   "last_modified": "Fri, 04 Dec 2026 08:38:20 GMT"
   },
   "older": {
    "items": [
@@ -10682,7 +10700,7 @@
      "ts": 1783758720
     }
    ],
-   "last_modified": "Wed, 02 Dec 2026 22:47:28 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:17:57 GMT"
   },
   "phd": {
    "items": [
@@ -10903,52 +10921,92 @@
      "ts": 1769908523
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 06:06:48 GMT"
+   "last_modified": "Thu, 03 Dec 2026 23:03:19 GMT"
   },
   "pictures": {
    "items": [
     {
-     "author": "编程技术",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/Programming_229699.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/Programming/229699",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Programming_229699.jpg?v=\" alt=\"\" /><br/>GitHub Language Trends里，Rust排第3了",
-     "link": "https://www.newsmth.net/nForum/article/Programming/229699",
-     "pub_date": "Thu, 03 Dec 2026 17:14:37 +0000",
-     "title": "[编程技术] GitHub Language Trends里，Rust排第3了",
-     "ts": 1796318077
+     "author": "家庭生活",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/FamilyLife_1767795251.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/FamilyLife/1767795251",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/FamilyLife_1767795251.jpg?v=\" alt=\"\" /><br/>人生如戏，全靠演",
+     "link": "https://www.newsmth.net/nForum/article/FamilyLife/1767795251",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[家庭生活] 人生如戏，全靠演",
+     "ts": 1796377071
+    },
+    {
+     "author": "离婚",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Divorce_2231767.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Divorce/2231767",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Divorce_2231767.jpg?v=\" alt=\"\" /><br/>教主怎么长成这样了 (转载)",
+     "link": "https://www.newsmth.net/nForum/article/Divorce/2231767",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[离婚] 教主怎么长成这样了 (转载)",
+     "ts": 1796377071
+    },
+    {
+     "author": "团购",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/ADAgent_TG_1347378.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/ADAgent_TG/1347378",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/ADAgent_TG_1347378.jpg?v=\" alt=\"\" /><br/>众香之首·海南沉香！不容错过的顶配沉香盛宴！",
+     "link": "https://www.newsmth.net/nForum/article/ADAgent_TG/1347378",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[团购] 众香之首·海南沉香！不容错过的顶配沉香盛宴！",
+     "ts": 1796377071
+    },
+    {
+     "author": "二手房交流",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/OurEstate_3541210.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/OurEstate/3541210",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/OurEstate_3541210.jpg?v=\" alt=\"\" /><br/>存款越存越多",
+     "link": "https://www.newsmth.net/nForum/article/OurEstate/3541210",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[二手房交流] 存款越存越多",
+     "ts": 1796377071
+    },
+    {
+     "author": "股市",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Stock_11662551.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Stock/11662551",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Stock_11662551.jpg?v=\" alt=\"\" /><br/>大V我就去约技师了",
+     "link": "https://www.newsmth.net/nForum/article/Stock/11662551",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[股市] 大V我就去约技师了",
+     "ts": 1796377071
     },
     {
      "author": "服饰搭配",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/FashionShow_565523.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/FashionShow/565523",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/FashionShow_565523.jpg?v=\" alt=\"\" /><br/>银行小姐姐",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565523",
-     "pub_date": "Thu, 03 Dec 2026 17:14:37 +0000",
-     "title": "[服饰搭配] 银行小姐姐",
-     "ts": 1796318077
+     "body": "https://static.mysmth.net/nForum/img/hotpic/FashionShow_565597.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/FashionShow/565597",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/FashionShow_565597.jpg?v=\" alt=\"\" /><br/>姐就是女王！【美美哒！】",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/565597",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[服饰搭配] 姐就是女王！【美美哒！】",
+     "ts": 1796377071
     },
     {
-     "author": "青年教师",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/QingJiao_1041252.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/QingJiao/1041252",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/QingJiao_1041252.jpg?v=\" alt=\"\" /><br/>颜宁欺负师叔往事",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041252",
-     "pub_date": "Thu, 03 Dec 2026 17:14:37 +0000",
-     "title": "[青年教师] 颜宁欺负师叔往事",
-     "ts": 1796318077
+     "author": "幽默全方位",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/MMJoke_1634857454.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/MMJoke/1634857454",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/MMJoke_1634857454.jpg?v=\" alt=\"\" /><br/>徒手盗走600公斤铜板",
+     "link": "https://www.newsmth.net/nForum/article/MMJoke/1634857454",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[幽默全方位] 徒手盗走600公斤铜板",
+     "ts": 1796377071
     },
     {
-     "author": "地理",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/Geography_700847.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/Geography/700847",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Geography_700847.jpg?v=\" alt=\"\" /><br/>米国这房产税也太高了",
-     "link": "https://www.newsmth.net/nForum/article/Geography/700847",
-     "pub_date": "Thu, 03 Dec 2026 17:14:37 +0000",
-     "title": "[地理] 米国这房产税也太高了",
-     "ts": 1796318077
+     "author": "二手电脑市场",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/SecondComputer_2323517.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/SecondComputer/2323517",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/SecondComputer_2323517.jpg?v=\" alt=\"\" /><br/>[转让]兄弟 MFC-7450 黑白激光多功能一体机，打印、复印、扫描",
+     "link": "https://www.newsmth.net/nForum/article/SecondComputer/2323517",
+     "pub_date": "Fri, 04 Dec 2026 09:37:51 +0000",
+     "title": "[二手电脑市场] [转让]兄弟 MFC-7450 黑白激光多功能一体机，打印、复印、扫描",
+     "ts": 1796377071
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 17:19:36 GMT"
+   "last_modified": "Fri, 04 Dec 2026 09:42:50 GMT"
   },
   "pondoflotus": {
    "items": [
@@ -11444,10 +11502,190 @@
      "ts": 1780316493
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 05:16:35 GMT"
+   "last_modified": "Fri, 04 Dec 2026 00:00:49 GMT"
   },
   "qingjiao": {
    "items": [
+    {
+     "author": "popcorners",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1042066",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1042066",
+     "pub_date": "Fri, 04 Dec 2026 08:20:53 +0000",
+     "title": "美国社会，普遍玩推荐信制度，是更加赤裸裸的拉关系吧。",
+     "ts": 1796372453
+    },
+    {
+     "author": "carbon",
+     "body": "不需要多少智力，跟着美国做就行了。\n但是需要很多资源，钱财，学生，场地，没有资源发布了好文章，做不成科研。\n有了资源有了高IF论文，就可以树新风说做的一手好科研\n这让没有资源的青椒很郁闷，你吗我有资源我也行。",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1042059",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1042059",
+     "pub_date": "Fri, 04 Dec 2026 07:47:48 +0000",
+     "title": "表观是智力密集型科研，实际是资源密集型科研",
+     "ts": 1796370468
+    },
+    {
+     "author": "popcorners",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1042042",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1042042",
+     "pub_date": "Fri, 04 Dec 2026 07:32:40 +0000",
+     "title": "现在情形，宛如晚清知县《杜凤治日记》，县试考生不服闹了。",
+     "ts": 1796369560
+    },
+    {
+     "author": "CPYTHON",
+     "body": "人都院士了\n你们还想掀桌子？ 太不自量力了",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1042027",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1042027",
+     "pub_date": "Fri, 04 Dec 2026 07:23:12 +0000",
+     "title": "散了  都散了   颜这个事情 肯定是不了了之的",
+     "ts": 1796368992
+    },
+    {
+     "author": "popcorners",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1042025",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1042025",
+     "pub_date": "Fri, 04 Dec 2026 07:19:57 +0000",
+     "title": "本版青椒俨然是鹅城百姓，突然要反抗黄四郎了。",
+     "ts": 1796368797
+    },
+    {
+     "author": "nongda",
+     "body": "颜宁Nature论文共同通讯作者靳雪芹回应质疑近期，国际学术交流平台PubPeer上有用户发文质疑，颜宁、清华大学靳雪芹及深圳医学科学院黄健共同通讯的一篇Nature论文，其底层源数据存在多处高度雷同及人为修改痕迹。\n界面新闻获悉，12月4日，针对近期PubPeer对相关论文电生理数据雷同提出的质疑，论文共同通讯作者靳雪芹作出公开回应。\n针对主图1c与扩展数据图5e等图表间的数据差异，靳雪芹解释称，在电生理记录进入饱和阶段后，对饱和电压范围内的数据点进行识别，并在Boltzmann拟合前予以剔除，是相关数据处理的常规操作之一。图表间的差异正是这一数据识别和处理过程所致，相关数据文件本应上传剔除相应数据点后的版本。\n对于其他相关质疑，她表示情况相同。目前，已就相关问题联系期刊进一步沟通澄清。",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1042008",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1042008",
+     "pub_date": "Fri, 04 Dec 2026 07:00:54 +0000",
+     "title": "数据就是要处理的",
+     "ts": 1796367654
+    },
+    {
+     "author": "HLWJSJ",
+     "body": "看看送审的论文，多烂，同行拿到 一顿夸\n基金吧 徒子徒孙先分完，剩下一些汤给琼鬼分一分，还咬的一嘴毛\n看看重大基金 群体 多少是继承遗产式的承担项目\n重大项目，都是一拨人开个会分钱，剩下分一点给小罗罗\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041971",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041971",
+     "pub_date": "Fri, 04 Dec 2026 06:18:39 +0000",
+     "title": "我们的学术圈更像人情圈，论文和基金评审就明白了",
+     "ts": 1796365119
+    },
+    {
+     "author": "wkill",
+     "body": "专家费给2000元够不够？\n这些研究机构和大课题组可以请耿同学做讲座，给点专家费。  让科研打假更合规一点",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041936",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041936",
+     "pub_date": "Fri, 04 Dec 2026 05:26:22 +0000",
+     "title": "请耿同学来做个“科研诚信”的讲座多少钱？",
+     "ts": 1796361982
+    },
+    {
+     "author": "babu2015",
+     "body": "老婆孩子都在英国。",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041918",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041918",
+     "pub_date": "Fri, 04 Dec 2026 05:12:02 +0000",
+     "title": "才知道某个典型是公费留学，留在英国，加入英国国籍",
+     "ts": 1796361122
+    },
+    {
+     "author": "wkill",
+     "body": "邀请饶议，罗永浩，耿同学成立三人小组，\n进驻深科院进行独立调查。\n最后如果查不出大问题，颜院士就风光无限了！",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041881",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041881",
+     "pub_date": "Fri, 04 Dec 2026 04:21:32 +0000",
+     "title": "颜MM这么高调，应该直接宣布",
+     "ts": 1796358092
+    },
+    {
+     "author": "feiyiyi",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041880",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041880",
+     "pub_date": "Fri, 04 Dec 2026 04:21:29 +0000",
+     "title": "这么快就切割，还公开切割，书生斗争经验还是不足啊。",
+     "ts": 1796358089
+    },
+    {
+     "author": "wayfinder",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041864",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041864",
+     "pub_date": "Fri, 04 Dec 2026 04:05:23 +0000",
+     "title": "颜院士微博公开回应",
+     "ts": 1796357123
+    },
+    {
+     "author": "pkupctner",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041855",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041855",
+     "pub_date": "Fri, 04 Dec 2026 03:53:08 +0000",
+     "title": "我蹬了一个小时的AI给你们出了一个具体一点的报告",
+     "ts": 1796356388
+    },
+    {
+     "author": "wkill",
+     "body": "觉得自己肯定比贾国龙牛比？",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041846",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041846",
+     "pub_date": "Fri, 04 Dec 2026 03:44:59 +0000",
+     "title": "颜宁姐为啥要回复？",
+     "ts": 1796355899
+    },
+    {
+     "author": "feiyiyi",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041836",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041836",
+     "pub_date": "Fri, 04 Dec 2026 03:41:14 +0000",
+     "title": "盐拧是怎么红起来的，长的一般啊",
+     "ts": 1796355674
+    },
+    {
+     "author": "feiyiyi",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041828",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041828",
+     "pub_date": "Fri, 04 Dec 2026 03:37:55 +0000",
+     "title": "院士，是LYJT代盐人，还是算了吧，团结为主，团结",
+     "ts": 1796355475
+    },
+    {
+     "author": "popcorners",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041826",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041826",
+     "pub_date": "Fri, 04 Dec 2026 03:37:24 +0000",
+     "title": "墙倒众人推啊，这是一个征兆。",
+     "ts": 1796355444
+    },
+    {
+     "author": "dataee",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041825",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041825",
+     "pub_date": "Fri, 04 Dec 2026 03:36:37 +0000",
+     "title": "你们有颜老师同行没？她会翻车吗",
+     "ts": 1796355397
+    },
+    {
+     "author": "ccjason",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041821",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041821",
+     "pub_date": "Fri, 04 Dec 2026 03:29:33 +0000",
+     "title": "耿同学回应颜宁论文数据问题，称「身份越特殊，越要说清楚」",
+     "ts": 1796354973
+    },
+    {
+     "author": "antaplus",
+     "body": "她那些回复高层领导也看不懂啊\n看得云里雾里的\n没问题不就三个字吗\n然后1234证据\n写了一堆自己干了啥，看不懂\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041819",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041819",
+     "pub_date": "Fri, 04 Dec 2026 03:28:44 +0000",
+     "title": "颜宁为啥不说人话",
+     "ts": 1796354924
+    },
     {
      "author": "letitbe321",
      "body": "答案很好，很全面。",
@@ -11807,192 +12045,156 @@
      "pub_date": "Tue, 01 Dec 2026 07:18:10 +0000",
      "title": "颜宁教授三篇文章数据异常",
      "ts": 1796109490
-    },
-    {
-     "author": "scj1987",
-     "body": "虽然不是青年教师，总在这个版上溜达，学术界太黑暗了吧",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040635",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040635",
-     "pub_date": "Tue, 01 Dec 2026 06:08:31 +0000",
-     "title": "虽然不是青年教师，总在这个版上溜达，学术界太黑暗了吧",
-     "ts": 1796105311
-    },
-    {
-     "author": "treeflowerer",
-     "body": "AI也只是帮助我学习更快更广的把一些东西搞懂，或者只是帮写个代码。\n人如果不懂还是不行的\n问问大家，真能人不懂全靠AI吗？",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040607",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040607",
-     "pub_date": "Tue, 01 Dec 2026 03:49:04 +0000",
-     "title": "我目前对AI的体会是，还是需要人是真懂的。是不是很落后？",
-     "ts": 1796096944
-    },
-    {
-     "author": "tuerhute",
-     "body": "基础理科、医学优势明显，文史哲那就更不用说了。\n北大新工科也挺出彩，稍微比清华逊色一点的，可能就是传统工科。\n北大严重落后清华的，就是校领导出路不行。\n清华的校领导，有多少个高级干部了？陈、陈、陈、胡……",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040606",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040606",
-     "pub_date": "Tue, 01 Dec 2026 03:36:14 +0000",
-     "title": "论贡献和学术底蕴：北大已经比清华领先半个身位",
-     "ts": 1796096174
-    },
-    {
-     "author": "charkor",
-     "body": "能源央企全资公司，有配套项目。电力。站内信联系",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040523",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040523",
-     "pub_date": "Mon, 30 Nov 2026 13:10:27 +0000",
-     "title": "2027年，国家自然科学基金，求带",
-     "ts": 1796044227
-    },
-    {
-     "author": "whk",
-     "body": "本单位没一个校长院长被抓",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040511",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040511",
-     "pub_date": "Mon, 30 Nov 2026 11:53:09 +0000",
-     "title": "反腐力度不够大",
-     "ts": 1796039589
-    },
-    {
-     "author": "EStar",
-     "body": "樊建平和徐红星好像出事了，等进一步消息",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040510",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040510",
-     "pub_date": "Mon, 30 Nov 2026 11:49:11 +0000",
-     "title": "樊建平和徐红星好像出事了",
-     "ts": 1796039351
-    },
-    {
-     "author": "popcorners",
-     "body": "最后就卖那么点仅存的学术清高光环，给其他行业大鱼大肉饕餮的盘子上点缀一下。",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040456",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040456",
-     "pub_date": "Mon, 30 Nov 2026 05:44:53 +0000",
-     "title": "高校定位就是教育，想跟其他行业分科研项目蛋糕，当然门都没有",
-     "ts": 1796017493
-    },
-    {
-     "author": "noworry9797",
-     "body": "同济吹风期已过，后来者纷纷跟上，领导们乐此不疲。\n有的聘期考核，每年平均五六十W，考核不过走人。\n更有甚者，每年考核一次，不达标者待遇降级。\n国家大计，搞钱为上。\n大权在手，谁敢不从，哈哈",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040430",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040430",
-     "pub_date": "Mon, 30 Nov 2026 03:53:19 +0000",
-     "title": "据说开始陆续施行经费考核啦",
-     "ts": 1796010799
-    },
-    {
-     "author": "charkor",
-     "body": "想联合报奖。站内信联系",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040413",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040413",
-     "pub_date": "Mon, 30 Nov 2026 03:01:48 +0000",
-     "title": "请问哪位老师有电力供需互动方向的国网重大项目（已经结项）",
-     "ts": 1796007708
-    },
-    {
-     "author": "isotropic",
-     "body": "这两个「独立的生物学重复」在 9 位有效数字上完全一致",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040391",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040391",
-     "pub_date": "Mon, 30 Nov 2026 01:46:36 +0000",
-     "title": "这下好看了，ns文章数据重复，烧到施一公了",
-     "ts": 1796003196
-    },
-    {
-     "author": "HLWJSJ",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040353",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040353",
-     "pub_date": "Sun, 29 Nov 2026 15:44:45 +0000",
-     "title": "中国科学院院士王贻芳加盟南京大学",
-     "ts": 1795967085
-    },
-    {
-     "author": "newtaizi",
-     "body": "理科生物类cns比隔壁都多了\n除了数学top人才培养\n- 来自 水木社区APP v3.5.7",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040332",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040332",
-     "pub_date": "Sun, 29 Nov 2026 13:34:25 +0000",
-     "title": "贵清现在绝对top1了",
-     "ts": 1795959265
-    },
-    {
-     "author": "popcorners",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040260",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040260",
-     "pub_date": "Sun, 29 Nov 2026 06:27:22 +0000",
-     "title": "深圳西丽湖之夜创业之星，国产DSP芯片挑战国际巨头。(图)",
-     "ts": 1795933642
-    },
-    {
-     "author": "babu2015",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040227",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040227",
-     "pub_date": "Sun, 29 Nov 2026 04:47:06 +0000",
-     "title": "内蒙古科技大学土木工程系同时抓了三个开公司的老师",
-     "ts": 1795927626
-    },
-    {
-     "author": "newtaizi",
-     "body": "是不是最年轻\n- 来自 水木社区APP v3.5.7",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040225",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040225",
-     "pub_date": "Sun, 29 Nov 2026 04:45:54 +0000",
-     "title": "改开后清华最有名的校长是谁",
-     "ts": 1795927554
-    },
-    {
-     "author": "popcorners",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040191",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040191",
-     "pub_date": "Sun, 29 Nov 2026 01:13:40 +0000",
-     "title": "半导体董事长：半导体行业70%都是混子。(图)",
-     "ts": 1795914820
-    },
-    {
-     "author": "hitmanman",
-     "body": "作者的地址写了\"xxx, xxx, Taiwan\"",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040185",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040185",
-     "pub_date": "Sun, 29 Nov 2026 00:14:07 +0000",
-     "title": "大家审过对岸的学术论文吗？",
-     "ts": 1795911247
-    },
-    {
-     "author": "piyao",
-     "body": "人类数学科研已经完全被AI超越了\n数学教授还能做什么？",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040131",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040131",
-     "pub_date": "Sat, 28 Nov 2026 10:03:28 +0000",
-     "title": "数学教授要转行AI吗？能转行AI吗？",
-     "ts": 1795860208
-    },
-    {
-     "author": "dataee",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040104",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040104",
-     "pub_date": "Sat, 28 Nov 2026 07:44:54 +0000",
-     "title": "清华应该算好学校吧，实在不知道报那个，建议报这个",
-     "ts": 1795851894
-    },
-    {
-     "author": "popcorners",
-     "body": "长期致力于现代偏微分方程理论及应用研究，主持国家自然科学基金面上项目、青年项目以及省部级科研项目20余项，在《Journal of Differential Equations》等期刊发表论文60余篇（SCI收录50余篇）（《Journal of Differential Equations》（6篇）、《Annali di Matematica Pura ed Applicata》（3篇）、《Monatshefte fur Mathematik》（3篇）、《Proceedings of the Royal Society of Edinburgh：Section A Mathematics》、《Applied and Computational Mathematics》、《Discrete and ContinuousDynamical Systems》、《Kinetic and Related Models》等）。研究成果涉及广义Camassa-Holm方程的局部适定性、全局解存在性及奇点形成理论。",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1040054",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1040054",
-     "pub_date": "Sat, 28 Nov 2026 05:21:07 +0000",
-     "title": "重庆副校长被查，80后，数学教授",
-     "ts": 1795843267
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 17:00:06 GMT"
+   "last_modified": "Fri, 04 Dec 2026 09:31:07 GMT"
   },
   "shida": {
    "items": [
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n走到到现在还在攻击华为的，不是眼瞎了脑坏了就是心坏了腿跪起不来了。\n至少，黑子别说是我是水军，我坚定的华为拥护和支持者！",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190169",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190169",
+     "pub_date": "Fri, 04 Dec 2026 03:41:01 +0000",
+     "title": "[METech] 走到到现在还在攻击华为的，不是眼瞎了脑坏了就是心坏",
+     "ts": 1796355661
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n没有信任、没有交流，相看两厌，只是觉得孩子应该有个完整的家，只是觉得女人离异后挺不容易的，以前没有太考虑。现在觉得这样持续对谁都不好，而且对孩子的负面影响也比较大。也确定孩子大了不会继续和对方一起终老。是不是该认真考虑离的事了？\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190168",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190168",
+     "pub_date": "Fri, 04 Dec 2026 01:41:01 +0000",
+     "title": "[Divorce] 相看两厌，是不是应认真考虑离了？",
+     "ts": 1796348461
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n十几年前一起户外活动认识的，和我初恋同一天生日，特别巧，她也失恋，约了一顿烧烤喝了一瓶二锅头，二环路河边散步，趁着酒精亲在一起。\n后来约起两个人骑车，到了野外骑了几个小时，要上厕所，豪迈到小树林就上，那年代还没有那么多摄像头，远看白花花pp，不敢直视，我说要是遇见坏人怎么办？她说“我就是抓坏人的”。\n骑车完回家，到我住处，直接在客厅沙发上，骑在我身上，体能好，在上面撞得我腰疼。我才知道真是抓坏人的，一般人搞不定。看着专业衬衣上的绣着徽章，干着坏事，确实很刺激。\n后来冬天了，上身穿着黑色毛衣，高领的，毛衣胸口也是专业徽章，在家里，都有种做坏事被抓的错觉……",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190167",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190167",
+     "pub_date": "Thu, 03 Dec 2026 23:41:02 +0000",
+     "title": "[Love] 制服女友",
+     "ts": 1796341262
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190166",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190166",
+     "pub_date": "Thu, 03 Dec 2026 22:41:01 +0000",
+     "title": "[AutoWorld] 比亚迪高管李黔：在中国活下来，出海就是降维打击",
+     "ts": 1796337661
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n月内新高，年度新高，历史新高，但是我真的不满意自己，今天暴涨我又清仓了，昨天卖的，郁闷...",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190165",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190165",
+     "pub_date": "Thu, 03 Dec 2026 21:41:01 +0000",
+     "title": "[Stock] 我认真的问一句，今年全仓盈利10%，算什么水平",
+     "ts": 1796334061
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n高级知识分子的悲哀，有人吗？招站内非诚勿扰男嘉宾一枚\n计划：把股票做好，知道这个实现财富自由的比较快速的方法。我自己不懂复盘看盘这些基本，需要你帮助，账户合二为一搞起来。\n性格：浙大外语系女生，各方面素质可以。\n以前找过，还是有好心人的，因为新手入门不懂级别太高导致有人同情怜悯希望能够协助一点，比如曾经收到一位买妖股很厉害的人的来信，曾经在我不懂看盘又着急赚钱最终导致乱买的情况下，多次帮助我解围。但是他只顾着自己的因为炒股本身很忙再加上他投资破产急着赚钱，但他似乎忘了我也是急着赚钱的道理，总是不能和我账户联合，所以这里一并公开回复和他的信：\n因为我爸这边浙大，我妈这边也是浙大。我应该算是比普通人境界更高一点的人，所以我的打算就是一定要把股票做好，让我未来做公司有第一桶金，或者把股票做好让我未来发展变得平顺。实不相瞒，要不是要求高我也不会一直单身，我理想的男朋友是两种，一种是能力强的，还有一种是智商情商超群，所以我的定位是把外贸行业做好，这是我生子后的打算，因为我作为女人生育计划也是要先行的，我要求不高，和喜欢的人生一个孩子也行，我最怕无后被骂。\n所以我找你帮忙解套赛微电子，再帮我把股票做好，就这些。你回复我一下应该不难。\n你如果做我男朋友，那将是强强联手。我的定位和格局比较快速赛道的，就是要把一些事情做好。我的长处是比较有耐心和成熟，性格活泼开朗大方稳重，我靠自己的。\n参考我妹夫，她姐姐嫁了上市公司执行董事家族，过去三十年她公公大概有接近上亿资产，这次牛市一笔就赚五百万。都是读书人出身，也是因为上市赚到的，当然这些都是隐私你要替我们保密不要泄露出去，就像你说的你的钱不能泄露给你前妻一样的道理，所以我希望你能够按照我的思路去走，别把我当你老婆那种没素质道德的人我也不是损她因为听你描述她好像不够完美所以这是我推断。我在你们中间不想搞暧昧因为我觉得认识人性很难。我只知道识时务者为俊杰，时间效率都是需要牢牢抓住。",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190164",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190164",
+     "pub_date": "Thu, 03 Dec 2026 20:41:01 +0000",
+     "title": "[Stock] 像我这样没人帮忙解套赛微的人还有吗",
+     "ts": 1796330461
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190163",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190163",
+     "pub_date": "Thu, 03 Dec 2026 19:41:01 +0000",
+     "title": "[Shuibuzhao] 唉",
+     "ts": 1796326861
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n第一个任务是给 3D 模型转换工具新增 GLB 格式支持。游戏使用自研模型格式，需要把通用模型资源转换为内部格式。之前转换器仅支持 OBJ、FBX，而网上大量资源是 GLB，为了后续资源导入更方便，便让 AI 完成适配，几经波折，算是圆满完成任务。\n第二项是完善地图编辑器。原先工具功能简陋，仅能放置树木、基地、金矿这类基础游戏单位。让 AI 补齐地形编辑功能：地形抬升、下沉，草地、泥土、道路等地表材质绘制，还有小草等地表装饰的放置。\n对比一下之前的地面效果，游戏画面确实是顺眼了不少",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190162",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190162",
+     "pub_date": "Thu, 03 Dec 2026 18:41:01 +0000",
+     "title": "[Programming] 这几天让AI帮我完成了两个任务。",
+     "ts": 1796323261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n都是国行 包装盒子 收据都齐全 1 黑色  512 成色屏幕完美 无磕碰  电池1086次 74%   3850 2 白色  512 成色也不错屏幕有一丢丢划痕 没有磕碰 换过原装后盖总成 电池1000+次数 80% 3850 送几个casetify正品壳子\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190161",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190161",
+     "pub_date": "Thu, 03 Dec 2026 18:41:01 +0000",
+     "title": "[SecondDigi] [转让]两个iPhone 15promax 一黑一白 512G",
+     "ts": 1796323261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n我小孩想报国防科技大学，从成绩上看，基本上是稳的，我小孩的学习基本可以达到清华北大水平，正常情况下，国防科技大学达到分数不成问题，我家其他政审也没问题。\n据说国防科大入学就算军籍，一切费用国家包了，但是，有一点，毕业之后必须服从国家分配，例如，国家分你去偏远沙漠或海岛搞科研，你也要去。\n那么，我的问题是：如果我的小孩研究生毕业后，不愿意服从分配（例如分配的地方偏僻），那么，能不能脱离军籍，到地方工作？\n例如，我学计算机的，我拿了毕业证学位证，你分我去西部搞导弹，我不想去，那我能不能脱离军籍，到大城市的私企去工作？或者出国？或者去大城市国企高校工作？总不可能用绳子绑着我去西部工作吧？",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190160",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190160",
+     "pub_date": "Thu, 03 Dec 2026 18:41:01 +0000",
+     "title": "[QingJiao] 我是家长，请教孩子考国防科技大学的规矩。谢谢",
+     "ts": 1796323261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n答案很好，很全面。",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190159",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190159",
+     "pub_date": "Thu, 03 Dec 2026 17:41:00 +0000",
+     "title": "[QingJiao] 只需要咨询大模型：怎么改革目前中国科研体制弊端",
+     "ts": 1796319660
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n徒手…\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190158",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190158",
+     "pub_date": "Thu, 03 Dec 2026 17:41:00 +0000",
+     "title": "[MMJoke] 徒手盗走600公斤铜板",
+     "ts": 1796319660
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\nguenhter github io /githubstats/",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190157",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190157",
+     "pub_date": "Thu, 03 Dec 2026 17:41:00 +0000",
+     "title": "[Programming] GitHub Language Trends里，Rust排第3了",
+     "ts": 1796319660
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n金柳褰裳谢暮阳，林花了却骨千张。\n风流死尽一江水，龙马神魂万里疆。\n汉家故事鲜卑月，竖子衣冠尝大王。\n上苑笙歌黄土冢，半池流影到敦煌。\n26.12.1",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190156",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190156",
+     "pub_date": "Thu, 03 Dec 2026 17:41:00 +0000",
+     "title": "[Songs] 赋诗一首",
+     "ts": 1796319660
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n20多年前的作品啊",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190155",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190155",
+     "pub_date": "Thu, 03 Dec 2026 17:41:00 +0000",
+     "title": "[Movielife] 说到史诗巨作，《指环王6部曲》还是遥遥领先吧？",
+     "ts": 1796319660
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n一家人移民到澳洲没几年。男的下海抓螃蟹淹死了。女的回家把两个孩子杀死，然然后跳海了。\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190154",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/190154",
+     "pub_date": "Thu, 03 Dec 2026 17:41:00 +0000",
+     "title": "[FamilyLife] 澳洲华人移民悲剧",
+     "ts": 1796319660
+    },
     {
      "author": "deliver",
      "body": "【此篇文章是由自动发信系统所张贴】\n功能高度绑定中控车机。一旦车机卡顿、系统老化，很多基础操作都会跟着受牵连。有些车离谱到调节外后视镜、打开手套箱、切换空调内外循环，都要在屏幕里点来点去，这不扯淡吗",
@@ -12388,156 +12590,21 @@
      "pub_date": "Tue, 01 Dec 2026 15:41:09 +0000",
      "title": "[合集] [AutoWorld] 奥迪求助华为，能挽救在华电车吗？",
      "ts": 1796139669
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nchery (chery) 于  (Tue Dec  1 00:03:38 2026)  在\n【大学生批量回炉读技校】 的大作中提到:\n这是为哪般？\n☆─────────────────────────────────────☆\nwatchdogs (看门狗S) 于  (Tue Dec  1 00:05:52 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n包分配。\n【 在 chery 的大作中提到: 】\n: 这是为哪般？\n☆─────────────────────────────────────☆\nfuguang2 (fuguang2) 于  (Tue Dec  1 00:06:57 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n技校谁给你分配！\n无非就是进厂做工容易点\n【 在 watchdogs 的大作中提到: 】\n: 包分配。\n:\n☆─────────────────────────────────────☆\niame (志玲思敏贝鲁奇) 于  (Tue Dec  1 02:19:33 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n以前大学生毕业找不到工作，就去考研考博\n现在就找个技校上学呗\n【 在 chery 的大作中提到: 】\n: 这是为哪般？\n☆─────────────────────────────────────☆\nNine5 (Nine5) 于  (Tue Dec  1 03:42:45 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n能主动去读的，很厉害了。属于2/8理论中同龄人的2。\n☆─────────────────────────────────────☆\nygdmjg (ygdmjg) 于  (Tue Dec  1 05:57:53 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n哈哈哈\n☆─────────────────────────────────────☆\nnarpk (narpk) 于  (Tue Dec  1 06:32:15 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n都不用说现在，2003年的时候，和国贸一个公司hr聊过，招大学生好招，非常容易，好技校毕业的招不到，人家好技校毕业的人，还没毕业就被大厂包圆了\n☆─────────────────────────────────────☆\ndataee (dataee) 于  (Tue Dec  1 07:10:20 2026)  在\n【Re: 大学生批量回炉读技校】 的大作中提到:\n信个鬼\n【 在 chery 的大作中…",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190059",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190059",
-     "pub_date": "Tue, 01 Dec 2026 15:41:07 +0000",
-     "title": "[合集] [GaoKao] 大学生批量回炉读技校",
-     "ts": 1796139667
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nnarpk (narpk) 于  (Tue Dec  1 00:10:12 2026)  在\n【感觉欧美这医疗，就算是比国内多花100倍的钱】 的大作中提到:\n感觉欧美这医疗，就算是比国内多花100倍的钱，都不一定达到北京协和医院的治疗水平。听说他们有去美国梅奥诊所看病，也有误诊的时候，看的少，手生\n上十大了，补充一句，就事论事，谁扣我积分谁是我孙子\n☆─────────────────────────────────────☆\nduke2015 (welllog) 于  (Tue Dec  1 00:57:42 2026)  在\n【Re: 感觉欧美这医疗，就算是比国内多花100倍的钱】 的大作中提到:\n了解一下靶向药医保报销么，欧美寿命长主要靠吃好药，各种检查，都是免费的\n【 在 narpk 的大作中提到: 】\n: 感觉欧美这医疗，就算是比国内多花100倍的钱，都不一定达到北京协和医院的治疗水平。听说他们有去美国梅奥诊所看病，也有误诊的时候，看的少，手生\n☆─────────────────────────────────────☆\nwinsen (成长期PE) 于  (Tue Dec  1 01:27:33 2026)  在\n【Re: 感觉欧美这医疗，就算是比国内多花100倍的钱】 的大作中提到:\n欧美人寿命比中国人长？\n【 在 duke2015 的大作中提到: 】\n: 了解一下靶向药医保报销么，欧美寿命长主要靠吃好药，各种检查，都是免费的\n☆─────────────────────────────────────☆\nancksunamun (安卡苏娜) 于  (Tue Dec  1 01:38:46 2026)  在\n【Re: 感觉欧美这医疗，就算是比国内多花100倍的钱】 的大作中提到:\n是的，连美国都更长。而且要是只看美国的华人，那就更长了。\n【 在 winsen 的大作中提到: 】\n: 欧美人寿命比中国人长？\n: --\n发自「今日水木 on iPhone 15 Plus」\n☆─────────────────────────────────────☆\ncrazyli (mattmylove) 于  (Tue Dec  1 04:04:03 2026)  在\n【Re: 感觉欧美这医疗，就算是比国内多花100倍的钱】 的大作中提到:\n对比医疗质量真的没法一句话说出哪边更好，各有千秋！我的简单总结是：\n1）药和医疗器械绝对是欧美远远超越中国，无论是研发和质量都是远超中国，可以说欧美医疗水平如果说高于中国主要原因就是药和医疗器械\n2）医疗理念和信息透明度欧美要优于中国，欧美医生会培养患者健康的生活方式，严格杜绝滥用抗生素，主动避免过度医疗…",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190058",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190058",
-     "pub_date": "Tue, 01 Dec 2026 15:41:07 +0000",
-     "title": "[合集] [Age] 感觉欧美这医疗，就算是比国内多花100倍的钱",
-     "ts": 1796139667
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nxiaoni1 (xiaoni1) 于  (Mon Nov 30 02:37:50 2026)  在\n【当年买海景房的都上当了吧】 的大作中提到:\n☆─────────────────────────────────────☆\nKismeter (江海寄余生) 于  (Mon Nov 30 07:43:48 2026)  在\n【Re: 当年买海景房的都上当了吧】 的大作中提到:\n以山东为例，胶东半岛南部小县城几乎全军覆没\n☆─────────────────────────────────────☆\nc123456 (c123456) 于  (Mon Nov 30 07:53:00 2026)  在\n【Re: 当年买海景房的都上当了吧】 的大作中提到:\n买三亚的呢？\n【 在 xiaoni1 的大作中提到: 】\n: --\n:\n: FROM 111.198.242.* [北京 联通]\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nAlohaaaa (Alohaaaa) 于  (Mon Nov 30 08:06:27 2026)  在\n【Re: 当年买海景房的都上当了吧】 的大作中提到:\n是跌多了还是环境原因？为啥强调海景房\n--发自 水木拾光(android)\n【 在 Kismeter 的大作中提到: 】\n: 以山东为例，胶东半岛南部小县城几乎全军覆没 ...\n☆─────────────────────────────────────☆\nunikorn (努力一定会有报应) 于  (Mon Nov 30 08:10:57 2026)  在\n【Re: 当年买海景房的都上当了吧】 的大作中提到:\n高密度开发，供大于求\n【 在 Alohaaaa 的大作中提到: 】\n: 是跌多了还是环境原因？为啥强调海景房\n☆─────────────────────────────────────☆\nKismeter (江海寄余生) 于  (Mon Nov 30 08:38:21 2026)  在\n【Re: 当年买海景房的都上当了吧】 的大作中提到:\n情怀炒作\n- 来自 水木社区APP v3.5.7\n【 在 Alohaaaa 的大作中提到: 】\n: 是跌多了还是环境原因？为啥强调海景房\n:\n: --发自 水木拾光(android)\n☆─────────────────────────────────────☆\nAlohaaaa (Alohaaaa) 于  (Mon Nov 30 08:42:22 2026)  在\n【Re: 当年买海景房的都上当了吧】 的大作中提到:\n使劲跌，跌多了过几年本老退休买一个养…",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190057",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190057",
-     "pub_date": "Tue, 01 Dec 2026 15:41:06 +0000",
-     "title": "[合集] [OurEstate] 当年买海景房的都上当了吧",
-     "ts": 1796139666
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nfuguang2 (fuguang2) 于  (Mon Nov 30 23:32:49 2026)  在\n【旅顺港到底是谁的地盘？】 的大作中提到:\n这是归还了后悔了吗？\n☆─────────────────────────────────────☆\nrandomh (gameover) 于  (Mon Nov 30 23:34:17 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到:\n毕竟大连和高雄是两个外国人命名的城市\n☆─────────────────────────────────────☆\npingguofei (pingguofei) 于  (Tue Dec  1 00:28:23 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到:\n如果后悔了，那就跟这老毛子谈谈赤塔州的问题，可以按港澳模式交还给中国\n【 在 fuguang2 的大作中提到: 】\n: 这是归还了后悔了吗？\n: [upload=1][/upload]\n☆─────────────────────────────────────☆\nzqzz002 (zqzz002) 于  (Tue Dec  1 01:38:25 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到:\n碰上老师他敢不还？\n【 在 fuguang2 的大作中提到: 】\n: 这是归还了后悔了吗？\n:\n: --\n:\n: FROM 115.171.12.* [北京 电信]\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nNine5 (Nine5) 于  (Tue Dec  1 03:32:58 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到:\n唐努乌梁海这边闭口不谈了呀。\n☆─────────────────────────────────────☆\nygdmjg (ygdmjg) 于  (Tue Dec  1 05:58:27 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到:\n干干干\n☆─────────────────────────────────────☆\nt3w4 (VIP) 于  (Tue Dec  1 06:32:56 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到:\n日俄战争是1905年，过去没多少年\n☆─────────────────────────────────────☆\nakua (你看我中不中？) 于  (Tue Dec  1 06:48:43 2026)  在\n【Re: 旅顺港到底是谁的地盘？】 的大作中提到…",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190056",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190056",
-     "pub_date": "Tue, 01 Dec 2026 15:41:06 +0000",
-     "title": "[合集] [Geography] 旅顺港到底是谁的地盘？",
-     "ts": 1796139666
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\ngfn (郭福年) 于  (Mon Nov 30 20:51:46 2026)  在\n【老大一年级，对各种枪、炮玩具特别痴迷】 的大作中提到:\n我一点都不想让他鼓捣这些\n怕他性格暴虐，应该干预吗\n☆─────────────────────────────────────☆\nclimaxhell (anti) 于  (Mon Nov 30 21:38:37 2026)  在\n【Re: 老大一年级，对各种枪、炮玩具特别痴迷】 的大作中提到:\n我家的对tank和各种武器超级感兴趣， 无语了，各种tank的型号的了解，快有我的水平了\n【 在 gfn 的大作中提到: 】\n: 我一点都不想让他鼓捣这些\n: 怕他性格暴虐，应该干预吗\n: --\n:\n: FROM 39.144.138.* [四川–阿坝藏族羌族自治州 移动]\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nyingzh (yingzh) 于  (Mon Nov 30 22:12:02 2026)  在\n【Re: 老大一年级，对各种枪、炮玩具特别痴迷】 的大作中提到:\n哈哈哈哈，遗传的\n【 在 climaxhell 的大作中提到: 】\n:  我家的对tank和各种武器超级感兴趣， 无语了，各种tank的型号的了解，快有我的水平了\n:\n:  【 在 gfn 的大作中提到: 】\n:  : 我一点都不想让他鼓捣这些\n:  : 怕他性格暴虐，应该干预吗\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nclimaxhell (anti) 于  (Tue Dec  1 00:12:32 2026)  在\n【Re: 老大一年级，对各种枪、炮玩具特别痴迷】 的大作中提到:\n男孩子喜欢这种东西，其实我是想引导他喜欢历史的，可是他只想赢，只想打打杀杀\n【 在 yingzh 的大作中提到: 】\n: 哈哈哈哈，遗传的\n:\n: 【 在 climaxhell 的大作中提到: 】\n: :  我家的对tank和各种武器超级感兴趣， 无语了，各种tank的型号的了解，快有我的水平了\n: :\n: :  【 在 gfn 的大作中提到: 】\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nzqzz002 (zqzz002) 于  (Tue Dec  1 01:37:02 2026)  在\n【Re: 老大一年级，对各种枪、炮玩具特别痴迷】 的大作中提到:\n特别好，以后在一群没有安全意识的人里面怎么也有点知识\n【 在 gfn 的大作中提到: 】\n: …",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190055",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190055",
-     "pub_date": "Tue, 01 Dec 2026 15:41:06 +0000",
-     "title": "[合集] [ChildEducation] 老大一年级，对各种枪、炮玩具特别痴",
-     "ts": 1796139666
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\ndigbighole (daxia009) 于  (Tue Dec  1 00:24:02 2026)  在\n【太压抑了、想找商K…】 的大作中提到:\n但是我是老师又长得丑……\n☆─────────────────────────────────────☆\nxiaoni1 (xiaoni1) 于  (Tue Dec  1 02:51:44 2026)  在\n【Re: 太压抑了、想找商K…】 的大作中提到:\n拿钱包起身就去\n☆─────────────────────────────────────☆\nemulex (emulex) 于  (Tue Dec  1 03:52:26 2026)  在\n【Re: 太压抑了、想找商K…】 的大作中提到:\n那就抓紧了\n再过几年，连想去的心都没了\n【 在 digbighole (daxia009) 的大作中提到: 】\n:  但是我是老师又长得丑……\n:  --\n:\n:\n☆─────────────────────────────────────☆\ngavin060717 (gavin060717) 于  (Tue Dec  1 05:46:09 2026)  在\n【Re: 太压抑了、想找商K…】 的大作中提到:\n导师的职业操守和钱成正比\n【 在 digbighole 的大作中提到: 】\n: 但是我是老师又长得丑……\n☆─────────────────────────────────────☆\nwwsq001 (wwsq001) 于  (Tue Dec  1 06:29:32 2026)  在\n【Re: 太压抑了、想找商K…】 的大作中提到:\n现金准备好了吗\n【 在 digbighole 的大作中提到: 】\n: 但是我是老师又长得丑……\n: --\n:\n发自「今日水木 on HBN-AL00」\n☆─────────────────────────────────────☆\nNine5 (Nine5) 于  (Tue Dec  1 06:30:16 2026)  在\n【Re: 太压抑了、想找商K…】 的大作中提到:\n充电的橡胶材质的用用吧，年底了。\n☆─────────────────────────────────────☆\nskyszb (你直接上不就行了) 于  (Tue Dec  1 06:47:18 2026)  在\n【Re:太压抑了、想找商K…】 的大作中提到:\n有钱就行\n【 在 digbighole 的大作中提到: 】\n: 但是我是老师又长得丑……\n☆─────────────────────────────────────☆\nlinyiye (linyiye) 于  (Tue Dec  1 06…",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190054",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190054",
-     "pub_date": "Tue, 01 Dec 2026 15:41:05 +0000",
-     "title": "[合集] [FamilyLife] 太压抑了、想找商K…",
-     "ts": 1796139665
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n皮蓬优势是6个总冠军\n韦德优势是有一个老大冠军和一个fmvp\n这两个究竟谁更强一些？",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190053",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190053",
-     "pub_date": "Tue, 01 Dec 2026 10:41:03 +0000",
-     "title": "[BasketballForum] 韦德和皮蓬究竟谁历史地位高？",
-     "ts": 1796121663
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n时代变了",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190052",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190052",
-     "pub_date": "Tue, 01 Dec 2026 02:41:01 +0000",
-     "title": "[AutoWorld] 奥迪求助华为，能挽救在华电车吗？",
-     "ts": 1796092861
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n原油停产。",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190051",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190051",
-     "pub_date": "Tue, 01 Dec 2026 00:41:00 +0000",
-     "title": "[Stock] 沙特阿美停产",
-     "ts": 1796085660
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\nGrok4.7和之前，都是Rust和python，现在要用C/C++重写Grok 4.8。用马斯克自己的话说，就是“真男人要自己管理内存”，这是反潮流而动。那边openCode刚用Rust重写。\n不过从这里也可以看出，不同的目标确实会促使人做出不同的选择，openCode希望平台更稳定更易维护，Rust的安全编程就成为最被看重的地方。而马斯克更看重成熟的推理架构如何能进一步提升效率和性能，所以他又把C/C++端出来了。",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190050",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190050",
-     "pub_date": "Mon, 30 Nov 2026 21:41:01 +0000",
-     "title": "[Programming] Grok 4.8要用C/C++替换Rust重写",
-     "ts": 1796074861
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n惨惨惨\n越想越睡不着觉\n- 来自 水木社区APP v3.5.7",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190049",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190049",
-     "pub_date": "Mon, 30 Nov 2026 20:41:00 +0000",
-     "title": "[Shuibuzhao] 半夜想一个工作的问题 失眠",
-     "ts": 1796071260
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n手持迈瑞医疗 亿纬锂能\n今年亏损到8％了\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190048",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190048",
-     "pub_date": "Mon, 30 Nov 2026 17:41:01 +0000",
-     "title": "[Stock] 像我这样今天大亏的有吗",
-     "ts": 1796060461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190047",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190047",
-     "pub_date": "Mon, 30 Nov 2026 17:41:01 +0000",
-     "title": "[QingJiao] 半导体董事长：半导体行业70%都是混子。(图)",
-     "ts": 1796060461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190046",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190046",
-     "pub_date": "Mon, 30 Nov 2026 17:41:01 +0000",
-     "title": "[OurEstate] 当年买海景房的都上当了吧",
-     "ts": 1796060461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190045",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190045",
-     "pub_date": "Mon, 30 Nov 2026 17:41:01 +0000",
-     "title": "[FamilyLife] 航司空姐也开始了，35岁头等舱，45岁乘务长，HR约",
-     "ts": 1796060461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n这一周少骑行几天，就蹭蹭长肉了。。。",
-     "guid": "http://www.newsmth.net/nForum/article/ShiDa/190044",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/190044",
-     "pub_date": "Mon, 30 Nov 2026 16:41:00 +0000",
-     "title": "[Cyclone] 大家冬天如果不骑车了，体重都会反弹多少？",
-     "ts": 1796056860
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 17:02:38 GMT"
+   "last_modified": "Fri, 04 Dec 2026 05:22:11 GMT"
   },
   "shuibuzhao": {
    "items": [
+    {
+     "author": "Langlang0123",
+     "body": "- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/Shuibuzhao/59763",
+     "link": "https://www.newsmth.net/nForum/article/Shuibuzhao/59763",
+     "pub_date": "Thu, 03 Dec 2026 18:15:13 +0000",
+     "title": "唉",
+     "ts": 1796321713
+    },
     {
      "author": "deliver",
      "body": "【此篇文章是由自动发信系统所张贴】\n[版面积分变更情况]\n版面积分:    46531 -> 49088   ↑2557\n[原因]: 本期版面积分考核(202611)",
@@ -12971,7 +13038,7 @@
      "ts": 1788870868
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 13:23:15 GMT"
+   "last_modified": "Fri, 04 Dec 2026 04:54:02 GMT"
   },
   "single": {
    "items": [
@@ -13232,6 +13299,33 @@
   },
   "tooooold": {
    "items": [
+    {
+     "author": "qianyishi",
+     "body": "最接近的是遗觉记忆，但成年人中尚未找到这种，只有一例且存在很大争议\n现实中那些被认为有超强记忆力的人大致可以分为三类：记忆术专家，超忆者，学者综合症患者",
+     "guid": "http://www.newsmth.net/nForum/article/Tooooold/526205",
+     "link": "https://www.newsmth.net/nForum/article/Tooooold/526205",
+     "pub_date": "Fri, 04 Dec 2026 02:38:03 +0000",
+     "title": "照相式记忆（过目不忘）其实是不存在的",
+     "ts": 1796351883
+    },
+    {
+     "author": "myheart2023",
+     "body": "这两周跟好友每周去一次瑜伽小课\n上周四遇到一个退休了几年的女同事\n她说她每周四都去上小课\n我们当时是第一次去上\n非常惊讶的寒暄了一下\n上完课 我们两就琢磨\n下回避开她好了\n因为不熟悉 而且她身材保持那么好\n柔韧性也非常好 很有压力\n然而到了这周四 我两依然还是去上了那个时间段的小班课\n退休的同事却没来\n还挺意想不到的",
+     "guid": "http://www.newsmth.net/nForum/article/Tooooold/526174",
+     "link": "https://www.newsmth.net/nForum/article/Tooooold/526174",
+     "pub_date": "Fri, 04 Dec 2026 00:39:31 +0000",
+     "title": "瑜伽课",
+     "ts": 1796344771
+    },
+    {
+     "author": "Ason",
+     "body": "学生时代穿的热风，优衣库，gap都觉得很奢侈了，现在再去这些店觉得真的穿着看不上了，但是杰尼亚，阿玛尼，巴宝莉这种贵的好像也没有看得上，不知道是不是现在衣服质量不如以前了",
+     "guid": "http://www.newsmth.net/nForum/article/Tooooold/526165",
+     "link": "https://www.newsmth.net/nForum/article/Tooooold/526165",
+     "pub_date": "Thu, 03 Dec 2026 23:26:11 +0000",
+     "title": "现在的衣服质量不如以前还是本老眼光高了",
+     "ts": 1796340371
+    },
     {
      "author": "Tongyanghao",
      "body": "现在大家感觉就是这个状态。",
@@ -13744,110 +13838,20 @@
      "pub_date": "Wed, 28 Oct 2026 05:02:05 +0000",
      "title": "一时不慎得了精神分裂实在是太惨了。",
      "ts": 1793163725
-    },
-    {
-     "author": "Tongyanghao",
-     "body": "也光明正大的，看来赖是真觉得自己没有错",
-     "guid": "http://www.newsmth.net/nForum/article/Tooooold/524679",
-     "link": "https://www.newsmth.net/nForum/article/Tooooold/524679",
-     "pub_date": "Tue, 27 Oct 2026 13:32:06 +0000",
-     "title": "赖的儿子儿媳每天都在直播卖货",
-     "ts": 1793107926
-    },
-    {
-     "author": "Tongyanghao",
-     "body": "rt",
-     "guid": "http://www.newsmth.net/nForum/article/Tooooold/524676",
-     "link": "https://www.newsmth.net/nForum/article/Tooooold/524676",
-     "pub_date": "Tue, 27 Oct 2026 11:03:15 +0000",
-     "title": "上个世纪一百年在中国历史上都是最精彩的一百年",
-     "ts": 1793098995
-    },
-    {
-     "author": "sleepless2",
-     "body": "这可是实打实的外门功夫。一丝一毫都不能取巧的。这南海鳄神内外双修。甚是了得。大家说呢。\n段誉见他在这一笑之间，便又上升了丈许，无论如何不能让他上山，但又不愿再杀伤人命，便拾起一块石头在那人身旁几丈外投了下去。石头虽不甚大，但自高而落，呼呼声响，势道颇足惊人，段誉叫道：“喂，你瞧见了么？要是我投在你身上，你便没命了，快快退回去罢。”那人冷冷笑道：“臭小子，你不要狗命了？敢对我这等无礼！”\n段誉见他又纵上数丈，情势已渐危急，当下举起几块石头，对准他头顶掷了下去，双目一闭，不敢瞧他堕崖而亡的惨状。只听得呼呼两声，那人纵声长笑。段誉心中奇怪，睁开眼来，但见几块石头正向深谷中跌落，那人却是丝毫无恙。\n段誉这一下可就急了，忙将石头接二连三的向他掷去。\n那人待石头落到头顶，伸掌推拨，石头便即飞开，有时则轻轻一跃，避过石头。段誉一口气投了三十多块石头，只不过略阻他上跃之势，却损不到他毫发。段誉眼见他越跃越近，再也奈何他不得，狰狞可怖的面目已隐约可辨，忙回身奔到木婉清身旁，叫道：“木……木姑娘，那……那人好生厉害，咱们快逃。”木婉清冷冷的道：“来不及啦。”",
-     "guid": "http://www.newsmth.net/nForum/article/Tooooold/524642",
-     "link": "https://www.newsmth.net/nForum/article/Tooooold/524642",
-     "pub_date": "Mon, 26 Oct 2026 05:35:31 +0000",
-     "title": "这南海鳄神竟然如此了得。",
-     "ts": 1792992931
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 13:20:42 GMT"
+   "last_modified": "Fri, 04 Dec 2026 02:38:04 GMT"
   },
   "topten": {
    "items": [
     {
-     "author": "lowa",
-     "body": "",
-     "guid": "http://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378",
-     "link": "https://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378",
-     "pub_date": "Thu, 03 Dec 2026 16:24:37 +0000",
-     "title": "众香之首·海南沉香！不容错过的顶配沉香盛宴！",
-     "ts": 1796315077
-    },
-    {
-     "author": "o0O0o",
-     "body": "我正在做的项目就是升级加密算法到PQC，完全是改改代码的事情，也不需要什么硬件。PQC虽然密钥更长，运算更复杂，但是仍然是CPU运算。根本不会有利于软件公司或者网络安全公司，也不会有利于国盾量子这种硬件公司。\n当然了，A股一贯是瞎炒概念，最后一地鸡毛。赌场特征",
-     "guid": "http://www.newsmth.net/nForum/article/Stock/11661663",
-     "link": "https://www.newsmth.net/nForum/article/Stock/11661663",
-     "pub_date": "Thu, 03 Dec 2026 16:33:23 +0000",
-     "title": "PQC不会有利于任何公司",
-     "ts": 1796315603
-    },
-    {
-     "author": "cquptSz",
-     "body": "信息来源nikon rumors\n原文翻译\n有史以来最好的数码单反相机之一  -- 尼康 D850 \"现已停产\"\n作者：NR ADMIN | 发布于 2026 年 11 月 26 日\n针对我上一篇博文的快速更新——有史以来最好的数码单反相机之一，尼康 D850 现已停产，依据是尼康销售支持部门发出的这份通知：\n\"我们特此通知您，D850 型号现已停产。很遗憾，我们预期不会再有后续供货，因此不再接受新订单。请相应地更新您的系统。由此带来的不便，我们深表歉意。如有任何问题，请随时联系我们。\"\n目前尼康 D850 已在 WEX Photo 网站上不再售卖，而 Foto Erhard 也只剩少量镜头套装的库存。\n国内的情况：京东自营货源充足原价13199，国补后：11633.01。天猫货源充足最低价格：11799。\n感慨啊，最后一代单反画质旗舰，落幕了。。。",
-     "guid": "http://www.newsmth.net/nForum/article/DSLR/808771154",
-     "link": "https://www.newsmth.net/nForum/article/DSLR/808771154",
-     "pub_date": "Thu, 03 Dec 2026 16:13:46 +0000",
-     "title": "尼康 D850 停产了",
-     "ts": 1796314426
-    },
-    {
-     "author": "sugarfish",
-     "body": "孩子出问题，都是从原生家庭能找到原因，这个论调，很大程度给父母造成很大的负罪\n内疚感，别管多贵，肯定要给孩子咨询\n他们这一派无限夸大原生家庭的影响，本质上就是一个变现途径",
-     "guid": "http://www.newsmth.net/nForum/article/FamilyLife/1767791633",
-     "link": "https://www.newsmth.net/nForum/article/FamilyLife/1767791633",
-     "pub_date": "Thu, 03 Dec 2026 16:31:25 +0000",
-     "title": "挖个坑，武志红那一派的心理咨询是不是一个大坑",
-     "ts": 1796315485
-    },
-    {
-     "author": "z16166",
-     "body": "Claude在新的挖洞报告里写的。\n也发现了Rust编译器的几个漏洞。\nw*w anthropic c0m/research/finding-logic-bugs",
-     "guid": "http://www.newsmth.net/nForum/article/Programming/229720",
-     "link": "https://www.newsmth.net/nForum/article/Programming/229720",
-     "pub_date": "Thu, 03 Dec 2026 16:08:13 +0000",
-     "title": "Claude居然在eBPF验证器中发现了一百多个可靠性漏洞",
-     "ts": 1796314093
-    },
-    {
-     "author": "whh726",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/FashionShow/565579",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/565579",
-     "pub_date": "Thu, 03 Dec 2026 16:06:18 +0000",
-     "title": "下班地铁路上",
-     "ts": 1796313978
-    },
-    {
-     "author": "zhthbj",
-     "body": "2012年卡罗拉1.8GL-I自动挡，目前行驶8.4万公里，之前一直是自己家用，车况良好，没有任何毛病，尾号是8，这个月开始闲置了。请教各位大佬，这么老的车是不是租不出去，是不是应该卖掉然后单独出租油标？先谢谢大佬了\n- 来自 水木社区APP v3.5.7",
-     "guid": "http://www.newsmth.net/nForum/article/AutoService/149024",
-     "link": "https://www.newsmth.net/nForum/article/AutoService/149024",
-     "pub_date": "Thu, 03 Dec 2026 16:17:24 +0000",
-     "title": "请教各位大佬，京牌闲置车辆如何处理",
-     "ts": 1796314644
-    },
-    {
-     "author": "amaoadiao",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041252",
-     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041252",
-     "pub_date": "Thu, 03 Dec 2026 16:00:27 +0000",
-     "title": "颜宁欺负师叔往事",
-     "ts": 1796313627
+     "author": "Vexxx",
+     "body": "我小孩想报国防科技大学，从成绩上看，基本上是稳的，我小孩的学习基本可以达到清华北大水平，正常情况下，国防科技大学达到分数不成问题，我家其他政审也没问题。\n据说国防科大入学就算军籍，一切费用国家包了，但是，有一点，毕业之后必须服从国家分配，例如，国家分你去偏远沙漠或海岛搞科研，你也要去。\n那么，我的问题是：如果我的小孩研究生毕业后，不愿意服从分配（例如分配的地方偏僻），那么，能不能脱离军籍，到地方工作？\n例如，我学计算机的，我拿了毕业证学位证，你分我去西部搞导弹，我不想去，那我能不能脱离军籍，到大城市的私企去工作？或者出国？或者去大城市国企高校工作？总不可能用绳子绑着我去西部工作吧？",
+     "guid": "http://www.newsmth.net/nForum/article/QingJiao/1041277",
+     "link": "https://www.newsmth.net/nForum/article/QingJiao/1041277",
+     "pub_date": "Fri, 04 Dec 2026 08:32:38 +0000",
+     "title": "我是家长，请教孩子考国防科技大学的规矩。谢谢",
+     "ts": 1796373158
     },
     {
      "author": "larryxin",
@@ -13859,16 +13863,79 @@
      "ts": 1796314442
     },
     {
-     "author": "movediy",
-     "body": "功能高度绑定中控车机。一旦车机卡顿、系统老化，很多基础操作都会跟着受牵连。有些车离谱到调节外后视镜、打开手套箱、切换空调内外循环，都要在屏幕里点来点去，这不扯淡吗",
-     "guid": "http://www.newsmth.net/nForum/article/AutoWorld/1945352932",
-     "link": "https://www.newsmth.net/nForum/article/AutoWorld/1945352932",
-     "pub_date": "Thu, 03 Dec 2026 16:40:23 +0000",
-     "title": "现阶段电车的一个重大缺陷",
-     "ts": 1796316023
+     "author": "metaers",
+     "body": "一家人移民到澳洲没几年。男的下海抓螃蟹淹死了。女的回家把两个孩子杀死，然然后跳海了。\n--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/FamilyLife/1767794916",
+     "link": "https://www.newsmth.net/nForum/article/FamilyLife/1767794916",
+     "pub_date": "Fri, 04 Dec 2026 08:26:53 +0000",
+     "title": "澳洲华人移民悲剧",
+     "ts": 1796372813
+    },
+    {
+     "author": "singleboy",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/AutoWorld/1945352970",
+     "link": "https://www.newsmth.net/nForum/article/AutoWorld/1945352970",
+     "pub_date": "Fri, 04 Dec 2026 07:16:22 +0000",
+     "title": "比亚迪高管李黔：在中国活下来，出海就是降维打击",
+     "ts": 1796368582
+    },
+    {
+     "author": "qingshang147",
+     "body": "十几年前一起户外活动认识的，和我初恋同一天生日，特别巧，她也失恋，约了一顿烧烤喝了一瓶二锅头，二环路河边散步，趁着酒精亲在一起。\n后来约起两个人骑车，到了野外骑了几个小时，要上厕所，豪迈到小树林就上，那年代还没有那么多摄像头，远看白花花pp，不敢直视，我说要是遇见坏人怎么办？她说“我就是抓坏人的”。\n骑车完回家，到我住处，直接在客厅沙发上，骑在我身上，体能好，在上面撞得我腰疼。我才知道真是抓坏人的，一般人搞不定。看着专业衬衣上的绣着徽章，干着坏事，确实很刺激。\n后来冬天了，上身穿着黑色毛衣，高领的，毛衣胸口也是专业徽章，在家里，都有种做坏事被抓的错觉……",
+     "guid": "http://www.newsmth.net/nForum/article/Love/6342493",
+     "link": "https://www.newsmth.net/nForum/article/Love/6342493",
+     "pub_date": "Fri, 04 Dec 2026 08:11:30 +0000",
+     "title": "制服女友",
+     "ts": 1796371890
+    },
+    {
+     "author": "zhiyan",
+     "body": "走到到现在还在攻击华为的，不是眼瞎了脑坏了就是心坏了腿跪起不来了。\n至少，黑子别说是我是水军，我坚定的华为拥护和支持者！",
+     "guid": "http://www.newsmth.net/nForum/article/METech/513238",
+     "link": "https://www.newsmth.net/nForum/article/METech/513238",
+     "pub_date": "Fri, 04 Dec 2026 07:57:18 +0000",
+     "title": "走到到现在还在攻击华为的，不是眼瞎了脑坏了就是心坏了腿跪起",
+     "ts": 1796371038
+    },
+    {
+     "author": "ximei",
+     "body": "20多年前的作品啊",
+     "guid": "http://www.newsmth.net/nForum/article/Movielife/111495",
+     "link": "https://www.newsmth.net/nForum/article/Movielife/111495",
+     "pub_date": "Fri, 04 Dec 2026 08:40:34 +0000",
+     "title": "说到史诗巨作，《指环王6部曲》还是遥遥领先吧？",
+     "ts": 1796373634
+    },
+    {
+     "author": "Iberia",
+     "body": "没有信任、没有交流，相看两厌，只是觉得孩子应该有个完整的家，只是觉得女人离异后挺不容易的，以前没有太考虑。现在觉得这样持续对谁都不好，而且对孩子的负面影响也比较大。也确定孩子大了不会继续和对方一起终老。是不是该认真考虑离的事了？\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/Divorce/2231669",
+     "link": "https://www.newsmth.net/nForum/article/Divorce/2231669",
+     "pub_date": "Fri, 04 Dec 2026 08:33:52 +0000",
+     "title": "相看两厌，是不是应认真考虑离了？",
+     "ts": 1796373232
+    },
+    {
+     "author": "xuying",
+     "body": "月内新高，年度新高，历史新高，但是我真的不满意自己，今天暴涨我又清仓了，昨天卖的，郁闷...",
+     "guid": "http://www.newsmth.net/nForum/article/Stock/11661460",
+     "link": "https://www.newsmth.net/nForum/article/Stock/11661460",
+     "pub_date": "Fri, 04 Dec 2026 08:26:35 +0000",
+     "title": "我认真的问一句，今年全仓盈利10%，算什么水平",
+     "ts": 1796372795
+    },
+    {
+     "author": "lowa",
+     "body": "",
+     "guid": "http://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378",
+     "link": "https://www.newsmth.net/nForum/article/ADAgent%5FTG/1347378",
+     "pub_date": "Thu, 03 Dec 2026 16:24:37 +0000",
+     "title": "众香之首·海南沉香！不容错过的顶配沉香盛宴！",
+     "ts": 1796315077
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 16:41:01 GMT"
+   "last_modified": "Fri, 04 Dec 2026 08:41:03 GMT"
   },
   "wedding": {
    "items": [
@@ -14071,7 +14138,7 @@
      "ts": 1743511607
     }
    ],
-   "last_modified": "Wed, 02 Dec 2026 22:03:57 GMT"
+   "last_modified": "Thu, 03 Dec 2026 22:49:28 GMT"
   },
   "wine": {
    "items": [
@@ -14301,7 +14368,7 @@
      "ts": 1774094917
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 06:11:59 GMT"
+   "last_modified": "Fri, 04 Dec 2026 03:20:29 GMT"
   },
   "woodenart": {
    "items": [
@@ -14526,6 +14593,114 @@
   },
   "workinglife": {
    "items": [
+    {
+     "author": "iloveanfield",
+     "body": "～～～望周知。",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355227",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355227",
+     "pub_date": "Fri, 04 Dec 2026 09:19:05 +0000",
+     "title": "点餐备注餐具而未给带，还要四处寻筷子，差评退款是不是不仁义",
+     "ts": 1796375945
+    },
+    {
+     "author": "trabalhar",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355223",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355223",
+     "pub_date": "Fri, 04 Dec 2026 09:03:31 +0000",
+     "title": "单位让自查论文不端",
+     "ts": 1796375011
+    },
+    {
+     "author": "thuwgy",
+     "body": "在apple store下载，需要用代理网站才能显示一些内容\n谢谢",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355203",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355203",
+     "pub_date": "Fri, 04 Dec 2026 07:49:17 +0000",
+     "title": "借地问下，请推荐个代理网站",
+     "ts": 1796370557
+    },
+    {
+     "author": "Crusade",
+     "body": "公司用ai扫描代码库打分，看谁提交代码少，谁分低\n然后就卡擦卡擦",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355184",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355184",
+     "pub_date": "Fri, 04 Dec 2026 06:47:24 +0000",
+     "title": "特大喜讯，取消周报了",
+     "ts": 1796366844
+    },
+    {
+     "author": "Iamaluckypig",
+     "body": "以前一般是学习本专业的技能\n这么多年过去了目前的技能已经能满足本岗位的需要\n想不出啊来还想学点什么了。",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355183",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355183",
+     "pub_date": "Fri, 04 Dec 2026 06:44:50 +0000",
+     "title": "你还想学点什么？",
+     "ts": 1796366690
+    },
+    {
+     "author": "jake2028123",
+     "body": "这几年挂靠缴纳社保，就等50岁退休，感觉日子过得逍遥快活",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355153",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355153",
+     "pub_date": "Fri, 04 Dec 2026 05:55:18 +0000",
+     "title": "以前一个女同事到了四十来岁就回老家了",
+     "ts": 1796363718
+    },
+    {
+     "author": "safeiluosi",
+     "body": "好几个搭子，陆续被裁的只剩下一个了，遛弯也一直戴个耳机，还偶尔拿起手机看一眼，我识趣的不吭声了，也懒得问别人干啥，就是走动一下消消食而已，自己一个人也行。",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355135",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355135",
+     "pub_date": "Fri, 04 Dec 2026 04:48:22 +0000",
+     "title": "搭子有事没事戴个耳机，我也就不主动说话了",
+     "ts": 1796359702
+    },
+    {
+     "author": "Opzz",
+     "body": "看来中年失业只能吉祥三宝、铁人三项了。\n这个CEO 是英伟达的创始人，失业女性叫Alice huang，jesen在国会听证会上承认的。\n--发自 水木拾光(iOS)",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355129",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355129",
+     "pub_date": "Fri, 04 Dec 2026 04:13:44 +0000",
+     "title": "CEO 推荐招聘44岁失业女性，被手下拒绝了",
+     "ts": 1796357624
+    },
+    {
+     "author": "Peperstar",
+     "body": "深深震撼和刺激到了我。\n- 来自 水木社区APP v3.5.7",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355102",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355102",
+     "pub_date": "Fri, 04 Dec 2026 02:39:39 +0000",
+     "title": "今天看到这几年北大CS毕业的有在Meta 拿千万美元年薪的",
+     "ts": 1796351979
+    },
+    {
+     "author": "Iamaluckypig",
+     "body": "莫名奇妙的就没了",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355072",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355072",
+     "pub_date": "Fri, 04 Dec 2026 01:24:53 +0000",
+     "title": "到底是谁在管理水木？把我帖子给删除了，也没个通知",
+     "ts": 1796347493
+    },
+    {
+     "author": "whoareu094",
+     "body": "紧追特立尼达和多巴哥",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355068",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355068",
+     "pub_date": "Fri, 04 Dec 2026 01:21:08 +0000",
+     "title": "中国进入极高人类发展水平，比肩伊朗乌克兰",
+     "ts": 1796347268
+    },
+    {
+     "author": "jake2028123",
+     "body": "抖音小视频天天说，高铁大量的是派遣工",
+     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/355029",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/355029",
+     "pub_date": "Thu, 03 Dec 2026 23:29:36 +0000",
+     "title": "高铁大量使用外包劳务派遣  有没有安全风险",
+     "ts": 1796340576
+    },
     {
      "author": "lele20260212",
      "body": "",
@@ -14957,117 +15132,9 @@
      "pub_date": "Mon, 30 Nov 2026 01:00:10 +0000",
      "title": "各位老登四五十了，你觉得除了高考，你最牛逼高光时刻？百万年",
      "ts": 1796000410
-    },
-    {
-     "author": "xiucaibanjia",
-     "body": "63岁才能退休\n继续设立寿假，让地老们可以名正言顺理直气壮地请假办60大寿",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/354070",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/354070",
-     "pub_date": "Mon, 30 Nov 2026 00:49:20 +0000",
-     "title": "劳动部是时候为地老们设立“寿假”了",
-     "ts": 1795999760
-    },
-    {
-     "author": "iloveanfield",
-     "body": "～～～望周知。",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/354064",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/354064",
-     "pub_date": "Mon, 30 Nov 2026 00:37:08 +0000",
-     "title": "记忆力好是天赋。各位清北985大佬，你们从小学就记忆力很强吗",
-     "ts": 1795999028
-    },
-    {
-     "author": "T0P2",
-     "body": "想找个加班巨猛的地方，买个住宅\n我在家里，就能看见他们办公楼，灯火通明，一对比，幸福感拉满\n睡的也踏实\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/354036",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/354036",
-     "pub_date": "Sun, 29 Nov 2026 12:06:45 +0000",
-     "title": "你们觉得东三环国贸那块加班厉害吗",
-     "ts": 1795954005
-    },
-    {
-     "author": "shuiwoods",
-     "body": "如题",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/354003",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/354003",
-     "pub_date": "Sun, 29 Nov 2026 05:00:28 +0000",
-     "title": "40岁退休，那是享福了。多少人盼着裁员",
-     "ts": 1795928428
-    },
-    {
-     "author": "shuiumu2",
-     "body": "这种架势咋回事啊？",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/354002",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/354002",
-     "pub_date": "Sun, 29 Nov 2026 04:59:48 +0000",
-     "title": "现在很多夜市集市的摊主都是年轻人了",
-     "ts": 1795928388
-    },
-    {
-     "author": "chery",
-     "body": "现实里恰恰相反\n为什么？",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353993",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353993",
-     "pub_date": "Sun, 29 Nov 2026 03:32:26 +0000",
-     "title": "新闻里一堆发财路子",
-     "ts": 1795923146
-    },
-    {
-     "author": "anatarsia",
-     "body": "为何从来没听说过有人拿它作为法律依据打官司胜诉的？\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353982",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353982",
-     "pub_date": "Sun, 29 Nov 2026 01:40:09 +0000",
-     "title": "可以把这个发给老板吗？",
-     "ts": 1795916409
-    },
-    {
-     "author": "baicainiumao",
-     "body": "今年还能年入100是不是很不错了\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353963",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353963",
-     "pub_date": "Sat, 28 Nov 2026 15:27:05 +0000",
-     "title": "人生如梦，快50的老登",
-     "ts": 1795879625
-    },
-    {
-     "author": "woodbed",
-     "body": "java的，ai的，c++，分布式的等等，一搜一大堆，薪资都在50k往上，还有很多知名外企民企，为啥都是就业行情不好呢/",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353958",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353958",
-     "pub_date": "Sat, 28 Nov 2026 14:30:56 +0000",
-     "title": "我看BOSS直聘上的程序员职位一大堆啊",
-     "ts": 1795876256
-    },
-    {
-     "author": "kevinjoseph",
-     "body": "楼层大多办公室没人",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353941",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353941",
-     "pub_date": "Sat, 28 Nov 2026 10:06:11 +0000",
-     "title": "感觉北京写字楼空置好多啊？",
-     "ts": 1795860371
-    },
-    {
-     "author": "lugc",
-     "body": "刚从亦庄总部路过，大楼里灯火通明的\n--发自 ismth(丝滑版)",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353932",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353932",
-     "pub_date": "Sat, 28 Nov 2026 09:17:52 +0000",
-     "title": "京东加班的人挺多",
-     "ts": 1795857472
-    },
-    {
-     "author": "shuiumu2",
-     "body": "年底裁员多",
-     "guid": "http://www.newsmth.net/nForum/article/WorkingLife/353928",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/353928",
-     "pub_date": "Sat, 28 Nov 2026 08:47:32 +0000",
-     "title": "高通中国裁员了",
-     "ts": 1795855652
     }
    ],
-   "last_modified": "Thu, 03 Dec 2026 15:50:28 GMT"
+   "last_modified": "Fri, 04 Dec 2026 09:30:14 GMT"
   }
  }
 }
