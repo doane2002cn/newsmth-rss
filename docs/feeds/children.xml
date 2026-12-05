@@ -5,9 +5,16 @@
     <link>https://www.newsmth.net/nForum/board/Children</link>
     <description>孩子（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:53:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:47:19 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/children.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>孩子初三了，还很佛系咋办哦</title>
+      <link>https://www.newsmth.net/nForum/article/Children/932753529</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932753529</guid>
+      <author>high</author>
+      <pubDate>Sat, 05 Dec 2026 06:46:34 +0000</pubDate>
+    </item>
     <item>
       <title>今年北京市一老一小最晚什么时候扣费</title>
       <link>https://www.newsmth.net/nForum/article/Children/932753517</link>
@@ -397,14 +404,6 @@
       <author>W3285L</author>
       <pubDate>Thu, 17 Sep 2026 13:37:15 +0000</pubDate>
       <description><![CDATA[求助大家！]]></description>
-    </item>
-    <item>
-      <title>离焦读写台，大家有用过的吗？</title>
-      <link>https://www.newsmth.net/nForum/article/Children/932752552</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932752552</guid>
-      <author>DeadE</author>
-      <pubDate>Wed, 16 Sep 2026 05:48:21 +0000</pubDate>
-      <description><![CDATA[看到这个广告，感觉很有道理的样子]]></description>
     </item>
   </channel>
 </rss>

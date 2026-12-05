@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:53:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:47:19 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>等雪来～～～</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250681</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250681</guid>
+      <author>Yonoyan</author>
+      <pubDate>Sat, 05 Dec 2026 03:41:45 +0000</pubDate>
+      <description><![CDATA[气象博主说明天能到积雪的程度。浅浅期待下咯：）]]></description>
+    </item>
     <item>
       <title>版面积分变更记录</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250677</link>
@@ -399,14 +407,6 @@
       <author>newluna81</author>
       <pubDate>Wed, 04 Nov 2026 10:57:17 +0000</pubDate>
       <description><![CDATA[早上六点半开始撸铁，精神焕发]]></description>
-    </item>
-    <item>
-      <title>喜欢晴天</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250394</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250394</guid>
-      <author>newluna81</author>
-      <pubDate>Wed, 04 Nov 2026 09:13:27 +0000</pubDate>
-      <description><![CDATA[可以晒太阳]]></description>
     </item>
   </channel>
 </rss>
