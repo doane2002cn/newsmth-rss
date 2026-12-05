@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Memory</link>
     <description>似水流年（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:47:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:20:44 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/memory.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>入冬腌菜打卡</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/194625</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194625</guid>
+      <author>yuunn</author>
+      <pubDate>Sat, 05 Dec 2026 11:57:26 +0000</pubDate>
+      <description><![CDATA[一根萝卜、几头大蒜。<br/>萝卜明天开吃，糖蒜过段时间才能吃。<br/>年纪大了，爱好也带上了老年味，惨。]]></description>
+    </item>
     <item>
       <title>进步不多</title>
       <link>https://www.newsmth.net/nForum/article/Memory/194624</link>
@@ -396,14 +404,6 @@
       <author>yulin2</author>
       <pubDate>Thu, 26 Nov 2026 10:08:16 +0000</pubDate>
       <description><![CDATA[这张让我想起某个人<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>自从我在三峡买了50斤橙子以后</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/193853</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/193853</guid>
-      <author>springnier</author>
-      <pubDate>Thu, 26 Nov 2026 09:22:57 +0000</pubDate>
-      <description><![CDATA[天天在家榨汁喝 一杯成本五块 橙子加苹果 味道更好哦  我现在都舍不得喝38一杯的橙汁了<br/>- 来自 水木社区APP v3.5.7]]></description>
     </item>
   </channel>
 </rss>
