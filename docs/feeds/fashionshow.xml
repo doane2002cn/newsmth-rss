@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:20:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:15:53 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>最好看的</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/565917</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/565917</guid>
+      <author>whh726</author>
+      <pubDate>Sun, 06 Dec 2026 00:43:59 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>斑马泳装</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/565914</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/565914</guid>
+      <author>caimi</author>
+      <pubDate>Sat, 05 Dec 2026 23:10:19 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>打滴滴遇到的女司机</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/565903</link>
@@ -384,20 +400,6 @@
       <author>whh726</author>
       <pubDate>Thu, 03 Dec 2026 16:06:18 +0000</pubDate>
       <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>背影【美美哒！】</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/565574</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/565574</guid>
-      <author>lele20260212</author>
-      <pubDate>Thu, 03 Dec 2026 15:58:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>职场丽人【美美哒！】</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/565571</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/565571</guid>
-      <author>lele20260212</author>
-      <pubDate>Thu, 03 Dec 2026 15:56:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
