@@ -5,16 +5,24 @@
     <link>https://www.newsmth.net/nForum/mainpage</link>
     <description>精彩贴图（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 02:15:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:44:37 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/pictures.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[汽车世界] 这个被砸的冤吗？</title>
-      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945353311</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/AutoWorld/1945353311</guid>
-      <author>汽车世界</author>
-      <pubDate>Sat, 05 Dec 2026 02:53:19 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/AutoWorld_1945353311.jpg?v=" alt="" /><br/>这个被砸的冤吗？]]></description>
+      <title>[股市] 今年以来，中国股市涨幅领先全球</title>
+      <link>https://www.newsmth.net/nForum/article/Stock/11664121</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Stock/11664121</guid>
+      <author>股市</author>
+      <pubDate>Sun, 06 Dec 2026 11:44:37 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Stock_11664121.jpg?v=" alt="" /><br/>今年以来，中国股市涨幅领先全球]]></description>
+    </item>
+    <item>
+      <title>[地理] 现在还有同情莓国黑人的么？一个都没有了吧</title>
+      <link>https://www.newsmth.net/nForum/article/Geography/701719</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Geography/701719</guid>
+      <author>地理</author>
+      <pubDate>Sun, 06 Dec 2026 11:44:37 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Geography_701719.jpg?v=" alt="" /><br/>现在还有同情莓国黑人的么？一个都没有了吧]]></description>
     </item>
     <item>
       <title>[二手房交流] 提醒: 北京 11月 二手房成交价 环比下跌-1.4%</title>
@@ -25,12 +33,20 @@
       <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/OurEstate_3542097.jpg?v=" alt="" /><br/>提醒: 北京 11月 二手房成交价 环比下跌-1.4%]]></description>
     </item>
     <item>
-      <title>[家庭生活] 80年前的女人，颜值和时尚都超过现在的女人啊</title>
-      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767797650</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FamilyLife/1767797650</guid>
-      <author>家庭生活</author>
+      <title>[服饰搭配] 打滴滴遇到的女司机</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/565903</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/565903</guid>
+      <author>服饰搭配</author>
       <pubDate>Sun, 06 Dec 2026 02:15:53 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/FamilyLife_1767797650.jpg?v=" alt="" /><br/>80年前的女人，颜值和时尚都超过现在的女人啊]]></description>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/FashionShow_565903.jpg?v=" alt="" /><br/>打滴滴遇到的女司机]]></description>
+    </item>
+    <item>
+      <title>[离婚] 瞎聊</title>
+      <link>https://www.newsmth.net/nForum/article/Divorce/2232113</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Divorce/2232113</guid>
+      <author>离婚</author>
+      <pubDate>Sun, 06 Dec 2026 11:44:37 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Divorce_2232113.jpg?v=" alt="" /><br/>瞎聊]]></description>
     </item>
     <item>
       <title>[航空航天] 都是宽体客机，伊尔86与麦道DC-10差别太大了</title>
@@ -41,36 +57,20 @@
       <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Aero_567116.jpg?v=" alt="" /><br/>都是宽体客机，伊尔86与麦道DC-10差别太大了]]></description>
     </item>
     <item>
-      <title>[服饰搭配] 打滴滴遇到的女司机</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/565903</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/565903</guid>
-      <author>服饰搭配</author>
-      <pubDate>Sun, 06 Dec 2026 02:15:53 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/FashionShow_565903.jpg?v=" alt="" /><br/>打滴滴遇到的女司机]]></description>
+      <title>[高考·大学] 付校长还有希望当选中科院院士吗？</title>
+      <link>https://www.newsmth.net/nForum/article/GaoKao/686398</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/GaoKao/686398</guid>
+      <author>高考·大学</author>
+      <pubDate>Sun, 06 Dec 2026 11:44:37 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/GaoKao_686398.jpg?v=" alt="" /><br/>付校长还有希望当选中科院院士吗？]]></description>
     </item>
     <item>
-      <title>[读书心得] 丁丁历险记，谁还有印象？</title>
-      <link>https://www.newsmth.net/nForum/article/Reader/752498</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Reader/752498</guid>
-      <author>读书心得</author>
-      <pubDate>Sun, 06 Dec 2026 02:15:53 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Reader_752498.jpg?v=" alt="" /><br/>丁丁历险记，谁还有印象？]]></description>
-    </item>
-    <item>
-      <title>[我爱吃，我想吃] 天津美食 玉泉饭店</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783488</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1783488</guid>
-      <author>我爱吃，我想吃</author>
-      <pubDate>Sun, 06 Dec 2026 02:15:53 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Food_1783488.jpg?v=" alt="" /><br/>天津美食 玉泉饭店]]></description>
-    </item>
-    <item>
-      <title>[数码相机] 以色列之行随拍</title>
-      <link>https://www.newsmth.net/nForum/article/DC/476368</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DC/476368</guid>
-      <author>数码相机</author>
-      <pubDate>Sun, 06 Dec 2026 02:15:53 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/DC_476368.jpg?v=" alt="" /><br/>以色列之行随拍]]></description>
+      <title>[鹊桥·征男友女友] 83年女性认真征婚</title>
+      <link>https://www.newsmth.net/nForum/article/PieLove/2957977</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/PieLove/2957977</guid>
+      <author>鹊桥·征男友女友</author>
+      <pubDate>Sun, 06 Dec 2026 11:44:37 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/PieLove_2957977.jpg?v=" alt="" /><br/>83年女性认真征婚]]></description>
     </item>
   </channel>
 </rss>
