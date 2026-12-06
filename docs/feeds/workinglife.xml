@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:44:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:21:57 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>这种单位怎么能进去？</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/355492</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355492</guid>
+      <author>Opzz</author>
+      <pubDate>Sun, 06 Dec 2026 13:40:39 +0000</pubDate>
+      <description><![CDATA[2025年，北京圆明园事业编制598人，实有在岗689人，离退休 1120 人。<br/>经营收入：4438万元<br/>财政拨款：2.96亿元<br/>年度支出：3.4亿元<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
     <item>
       <title>感觉下大雪图书馆会没几个人</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/355466</link>
@@ -396,14 +404,6 @@
       <author>Crusade</author>
       <pubDate>Wed, 02 Dec 2026 06:39:02 +0000</pubDate>
       <description><![CDATA[剩下20%配合AI，给fable5.2打下手，兼背锅<br/>已经可以动手了，之所以不动手是因为claude封中锅号，并且token价格还有点贵<br/>最迟2027年夏，国产模型能追上fable5.2，到时候把价格打下来token自由]]></description>
-    </item>
-    <item>
-      <title>上海地铁涨价麻生一片。估计帝都也快要涨价了吧。提振消费。</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/354603</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/354603</guid>
-      <author>iloveanfield</author>
-      <pubDate>Wed, 02 Dec 2026 02:11:35 +0000</pubDate>
-      <description><![CDATA[～～～]]></description>
     </item>
   </channel>
 </rss>
