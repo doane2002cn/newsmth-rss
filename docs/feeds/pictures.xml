@@ -5,7 +5,7 @@
     <link>https://www.newsmth.net/nForum/mainpage</link>
     <description>精彩贴图（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:27:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:06:14 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/pictures.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -25,14 +25,6 @@
       <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/FashionShow_565931.jpg?v=" alt="" /><br/>换衣间]]></description>
     </item>
     <item>
-      <title>[股市] 指责美联储利率过高，呼吁大幅降息</title>
-      <link>https://www.newsmth.net/nForum/article/Stock/11664470</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Stock/11664470</guid>
-      <author>股市</author>
-      <pubDate>Mon, 07 Dec 2026 02:27:44 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Stock_11664470.jpg?v=" alt="" /><br/>指责美联储利率过高，呼吁大幅降息]]></description>
-    </item>
-    <item>
       <title>[汽车世界] 半夜出来充电，人很多啊</title>
       <link>https://www.newsmth.net/nForum/article/AutoWorld/1945354501</link>
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/AutoWorld/1945354501</guid>
@@ -41,12 +33,28 @@
       <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/AutoWorld_1945354501.jpg?v=" alt="" /><br/>半夜出来充电，人很多啊]]></description>
     </item>
     <item>
-      <title>[青年教师] 颜宁最新回应：太委屈； AI 审查论文不符合学术规范</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043141</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1043141</guid>
-      <author>青年教师</author>
-      <pubDate>Mon, 07 Dec 2026 02:27:44 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/QingJiao_1043141.jpg?v=" alt="" /><br/>颜宁最新回应：太委屈； AI 审查论文不符合学术规范]]></description>
+      <title>[电脑市场] 实现了一定程度上的本地Token自由</title>
+      <link>https://www.newsmth.net/nForum/article/CompMarket/544357440</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/CompMarket/544357440</guid>
+      <author>电脑市场</author>
+      <pubDate>Mon, 07 Dec 2026 13:06:14 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/CompMarket_544357440.jpg?v=" alt="" /><br/>实现了一定程度上的本地Token自由]]></description>
+    </item>
+    <item>
+      <title>[似水流年] 最顶级的中餐都在这里</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/194646</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Memory/194646</guid>
+      <author>似水流年</author>
+      <pubDate>Mon, 07 Dec 2026 13:06:14 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Memory_194646.jpg?v=" alt="" /><br/>最顶级的中餐都在这里]]></description>
+    </item>
+    <item>
+      <title>[股市] 形势不是小好，是大好</title>
+      <link>https://www.newsmth.net/nForum/article/Stock/11665273</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Stock/11665273</guid>
+      <author>股市</author>
+      <pubDate>Mon, 07 Dec 2026 13:06:14 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Stock_11665273.jpg?v=" alt="" /><br/>形势不是小好，是大好]]></description>
     </item>
     <item>
       <title>[地理] 现在还有同情莓国黑人的么？一个都没有了吧</title>
@@ -63,14 +71,6 @@
       <author>幽默全方位</author>
       <pubDate>Sun, 06 Dec 2026 20:21:57 +0000</pubDate>
       <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/MMJoke_1634857618.jpg?v=" alt="" /><br/>不带这么幽默的吧]]></description>
-    </item>
-    <item>
-      <title>[似水流年] 电台</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/194478</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Memory/194478</guid>
-      <author>似水流年</author>
-      <pubDate>Mon, 07 Dec 2026 02:27:44 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Memory_194478.jpg?v=" alt="" /><br/>电台]]></description>
     </item>
   </channel>
 </rss>

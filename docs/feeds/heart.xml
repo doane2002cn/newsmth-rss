@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:27:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:06:14 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>邂逅</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250699</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250699</guid>
+      <author>WLL8905</author>
+      <pubDate>Mon, 07 Dec 2026 04:56:59 +0000</pubDate>
+      <description><![CDATA[雪<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
     <item>
       <title>寒潮来了</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250696</link>
@@ -399,14 +407,6 @@
       <author>teetea</author>
       <pubDate>Fri, 06 Nov 2026 13:07:49 +0000</pubDate>
       <description><![CDATA[稍微温一点就能光腿光脚也不觉得冷了，至此家里俩油汀+一个小太阳又烧了500度电。<br/>燥候暴雪！]]></description>
-    </item>
-    <item>
-      <title>撸铁归来</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250402</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250402</guid>
-      <author>newluna81</author>
-      <pubDate>Thu, 05 Nov 2026 23:30:03 +0000</pubDate>
-      <description><![CDATA[神清气爽]]></description>
     </item>
   </channel>
 </rss>
