@@ -5,31 +5,24 @@
     <link>https://www.newsmth.net/nForum/topten</link>
     <description>今日十大热门话题（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:21:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:27:44 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/topten.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>指责美联储利率过高，呼吁大幅降息</title>
-      <link>https://www.newsmth.net/nForum/article/Stock/11664470</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Stock/11664470</guid>
-      <author>babo007</author>
-      <pubDate>Sun, 06 Dec 2026 17:53:47 +0000</pubDate>
+      <title>电影《万箭穿心》，造成悲剧的原因？</title>
+      <link>https://www.newsmth.net/nForum/article/Divorce/2232071</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Divorce/2232071</guid>
+      <author>lele20260212</author>
+      <pubDate>Sun, 06 Dec 2026 18:59:53 +0000</pubDate>
+      <description><![CDATA[女主（颜丙燕），<br/>最后丈夫没了，<br/>儿子也不爱她，<br/>结局真似万箭穿心！<br/>反思，造成这个结局的，<br/>是谁的原因呢？<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
-      <title>我在东雅图，200万刀房子才1万出头房产税</title>
-      <link>https://www.newsmth.net/nForum/article/Geography/701691</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Geography/701691</guid>
-      <author>wayy</author>
-      <pubDate>Sun, 06 Dec 2026 11:01:48 +0000</pubDate>
-      <description><![CDATA[十大那个房子才46万刀，也差不多1万刀房产税。就我所知，房产税这么狠的也就德州，芝加哥、还有新泽西一些地方吧。<br/>我在动雅图的房子，市场价大概200万刀，<br/>county收房产税的评估价通常会打折，我的评估价按照1.5m算的，房产税大概1.2万刀多一些。<br/>十大那个赶紧换地儿吧，这税率也太狠了。]]></description>
-    </item>
-    <item>
-      <title>有人开始搞Rust的痛点了</title>
-      <link>https://www.newsmth.net/nForum/article/Programming/229794</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Programming/229794</guid>
-      <author>z16166</author>
-      <pubDate>Sun, 06 Dec 2026 19:10:49 +0000</pubDate>
-      <description><![CDATA[两个痛点：编译速度、编译缓存。<br/>不过离成熟还早。<br/>介绍 Forge v0.1.0  ?<br/>一个可直接替换的 Cargo 替代和 Rust 编译器后端，100% 用 Rust 编写，0 MB 的 LLVM。<br/>→ 42× 在 git 工作树（共享缓存）上实现更快的构建<br/>→ 3.1× 冷构建时 CPU 减少，二进制文件缩小 20–52%<br/>→内置了 18+ 个交叉编译目标，不支持 Docker/GCC<br/>→ 编译版 rustc（72s，89 MB 对比 232 MB）<br/>开源（MIT / Apache-2.0）。现在还早，欢迎 ? 反馈]]></description>
+      <title>看了某抖的评论，沈海高速死这么多人完全是两个烂司机邢事犯罪</title>
+      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767798673</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FamilyLife/1767798673</guid>
+      <author>bdi</author>
+      <pubDate>Mon, 07 Dec 2026 01:38:47 +0000</pubDate>
+      <description><![CDATA[首先是肇事者货车司机，起火后，卸了车头自行逃跑，把这个起火的车厢扔在隧道里面<br/>第2个是这个大巴车司机。总共隧道里有50多辆车，其他车辆都没有伤亡。来一辆大巴车，司机组织撤离，没有人受伤。<br/>大巴车司机去这个网上说，先是不让人下车。<br/>看到烟大了，司机会先和这个售票员开门逃跑，可能门关上（照片上是关上的），结果把这些人关在车里面活活熏死。死的26个人都是这个山东牌照的大巴车里面的乘客。<br/>是草台班子啊，应该需要严刑峻法了，把这两个司机都要枪毙。]]></description>
     </item>
     <item>
       <title>来看看北京稍微体面的养老费用</title>
@@ -40,36 +33,28 @@
       <description><![CDATA[--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
-      <title>朋友故意划化别人车门被立案怎么办</title>
-      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767797720</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FamilyLife/1767797720</guid>
-      <author>hbtkls</author>
-      <pubDate>Sat, 05 Dec 2026 19:10:51 +0000</pubDate>
-      <description><![CDATA[有懂法律的大神吗，非常着急！<br/>朋友由于抢车位争执故意划伤别人的车门，维修费用400元。对方报警行政立案了，录完口供后民警告知对方不同意调解，直接走流程拟行政拘留3天。如果真的正式处罚了，朋友的工作肯定是丢了，后面的人生就不好走了。<br/>请大神们给下意见，按治安管理条例，400元的财产纠纷，够得上3天行政拘留处罚吗？要怎么处理才有机会避免行政拘留，感谢您的指教，谢谢！]]></description>
+      <title>买来开了两天，不得不说330li真是好车开起来真舒服</title>
+      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945354507</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoWorld/1945354507</guid>
+      <author>wang99168</author>
+      <pubDate>Mon, 07 Dec 2026 01:38:04 +0000</pubDate>
+      <description><![CDATA[动力随叫随到，城市里随便一轻踩油门速度就上100了，开起来很稳，隔音也不错，100以下都非常安静，音响哈曼卡顿的效果不错。关键是便宜，落地23万多，还要啥自行车，性价比太高了。]]></description>
     </item>
     <item>
-      <title>半夜出来充电，人很多啊</title>
-      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945354501</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoWorld/1945354501</guid>
-      <author>quany</author>
-      <pubDate>Sun, 06 Dec 2026 19:00:37 +0000</pubDate>
-      <description><![CDATA[改一句唐诗：乱山残雪夜，孤烛异乡人。<br/>做此《雪夜充电图》。<br/>发自「今日水木 on 英伟达高端显卡」]]></description>
+      <title>我在东雅图，200万刀房子才1万出头房产税</title>
+      <link>https://www.newsmth.net/nForum/article/Geography/701691</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Geography/701691</guid>
+      <author>wayy</author>
+      <pubDate>Sun, 06 Dec 2026 11:01:48 +0000</pubDate>
+      <description><![CDATA[十大那个房子才46万刀，也差不多1万刀房产税。就我所知，房产税这么狠的也就德州，芝加哥、还有新泽西一些地方吧。<br/>我在动雅图的房子，市场价大概200万刀，<br/>county收房产税的评估价通常会打折，我的评估价按照1.5m算的，房产税大概1.2万刀多一些。<br/>十大那个赶紧换地儿吧，这税率也太狠了。]]></description>
     </item>
     <item>
-      <title>电影《万箭穿心》，造成悲剧的原因？</title>
-      <link>https://www.newsmth.net/nForum/article/Divorce/2232071</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Divorce/2232071</guid>
+      <title>丁丁历险记，谁还有印象？</title>
+      <link>https://www.newsmth.net/nForum/article/Reader/752498</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Reader/752498</guid>
       <author>lele20260212</author>
-      <pubDate>Sun, 06 Dec 2026 18:59:53 +0000</pubDate>
-      <description><![CDATA[女主（颜丙燕），<br/>最后丈夫没了，<br/>儿子也不爱她，<br/>结局真似万箭穿心！<br/>反思，造成这个结局的，<br/>是谁的原因呢？<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>在 AI 的加持下，复古软件大爆发啊！</title>
-      <link>https://www.newsmth.net/nForum/article/DOS/37026</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DOS/37026</guid>
-      <author>hgoldfish</author>
-      <pubDate>Sun, 06 Dec 2026 16:27:50 +0000</pubDate>
-      <description><![CDATA[互联网上掀起了一股破解、重写远古软件的阵风。<br/>我们这群老古董的春天来了！<br/>AI 好东西！]]></description>
+      <pubDate>Mon, 07 Dec 2026 01:39:24 +0000</pubDate>
+      <description><![CDATA[（见图）]]></description>
     </item>
     <item>
       <title>用AI审稿已经不可阻挡，只是使用程度的差异</title>
@@ -80,11 +65,27 @@
       <description><![CDATA[最近跟很多同行交流，他们反映审稿还是很耽误时间，期刊找了又不好意思拒审，于是干脆用AI辅助。<br/>感觉这个事情已经逐渐推广，不可阻挡。<br/>有的审稿人可能自己先读一下论文，有一个大致的判断，让AI再补充几个细节性的问题，节省点脑力，这是把AI作为一个辅助工具，倒是无可厚非。听说还有些审稿人主要依靠AI审稿，而且审稿意见出现很多低级错误，引起作者申诉。<br/>如果长期这样下去，可以畅想未来的学术研究会是啥样，这个世界会是啥样？反正我是不知道。]]></description>
     </item>
     <item>
-      <title>不带这么幽默的吧</title>
-      <link>https://www.newsmth.net/nForum/article/MMJoke/1634857618</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/MMJoke/1634857618</guid>
+      <title>换衣间</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/565931</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/565931</guid>
+      <author>whh726</author>
+      <pubDate>Mon, 07 Dec 2026 01:38:44 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>指责美联储利率过高，呼吁大幅降息</title>
+      <link>https://www.newsmth.net/nForum/article/Stock/11664470</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Stock/11664470</guid>
+      <author>babo007</author>
+      <pubDate>Sun, 06 Dec 2026 17:53:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>芒格女婿找他要钱买房</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/194715</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194715</guid>
       <author>DDOO</author>
-      <pubDate>Sun, 06 Dec 2026 18:08:29 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 00:48:55 +0000</pubDate>
+      <description><![CDATA[到了20世纪90年代，芒格的身家已达数亿美元。但他依然住在几十年前自己建造的那栋洛杉矶住宅里。<br/>一个周日的晚饭后，女婿提出想和他私下谈谈。原来，他在帕萨迪纳（Pasadena）看中了一栋价值240万美元的房子。<br/>当时他手头有40万美元，便请求芒格补齐剩下的200万美元。他说：“大家对我们这个家族是有一定期望的（得维持相应的体面）。”<br/>芒格听了10分钟，没有直接拒绝，只是说会考虑一下。<br/>三天后，女婿收到一个信封。里面没有支票，只有一张卡片，上面是芒格亲笔写下的五行字：<br/>“多赚钱。少花钱。把省下的钱拿去投资。别做蠢事。20年后给我打电话。”<br/>据说，女婿最终改买了一栋价值60万美元的房子。<br/>二十年后，他真的打了电话。他说，那张卡片至今仍贴在他家的冰箱上。<br/>芒格拒绝借钱并借此给予教训的做法是对的吗？还是说，作为亿万富翁，理应帮助家人买房呢？]]></description>
     </item>
   </channel>
 </rss>

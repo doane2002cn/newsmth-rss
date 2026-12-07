@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:21:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:27:44 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>寒潮来了</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250696</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250696</guid>
+      <author>Yxchai</author>
+      <pubDate>Mon, 07 Dec 2026 00:07:04 +0000</pubDate>
+      <description><![CDATA[一天要降温20℃+，北方来雪了，南方要喝西北风。]]></description>
+    </item>
     <item>
       <title>下雪了</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250695</link>
@@ -399,14 +407,6 @@
       <author>newluna81</author>
       <pubDate>Thu, 05 Nov 2026 23:30:03 +0000</pubDate>
       <description><![CDATA[神清气爽]]></description>
-    </item>
-    <item>
-      <title>发愿</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250399</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250399</guid>
-      <author>newluna81</author>
-      <pubDate>Thu, 05 Nov 2026 05:48:16 +0000</pubDate>
-      <description><![CDATA[这个月不买零食]]></description>
     </item>
   </channel>
 </rss>

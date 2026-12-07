@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:21:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:27:44 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>有IT大牛吗？代码生产率抬升了10倍，代码需求量是什么情况？</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/355557</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355557</guid>
+      <author>aiworking</author>
+      <pubDate>Mon, 07 Dec 2026 02:20:57 +0000</pubDate>
+      <description><![CDATA[目前有AI加持，代码的生产效率提升了至少10倍不止，那请问全社会对代码的需求量增加了多少倍？如果生产率提升和需求量不同步，社会会发生什么？]]></description>
+    </item>
+    <item>
+      <title>今天地铁人太多了。</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/355514</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355514</guid>
+      <author>iloveanfield</author>
+      <pubDate>Mon, 07 Dec 2026 00:44:00 +0000</pubDate>
+      <description><![CDATA[～～～]]></description>
+    </item>
     <item>
       <title>这种单位怎么能进去？</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/355492</link>
@@ -388,22 +404,6 @@
       <author>wyf9198</author>
       <pubDate>Wed, 02 Dec 2026 08:30:09 +0000</pubDate>
       <description><![CDATA[央企排名第10位<br/>https://mp.weixin.qq.com/s/SpVvlBDLUaeQByCdY8KxZQ<br/>--发自 水木拾光(iOS)]]></description>
-    </item>
-    <item>
-      <title>越来越反感上班了</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/354677</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/354677</guid>
-      <author>yulinger</author>
-      <pubDate>Wed, 02 Dec 2026 07:49:38 +0000</pubDate>
-      <description><![CDATA[现在很反感上班，很想离职，钱肯定不够一直躺，而且也40了，估计躺后再找工作也难，但真的很反感上班，也反感和同事，领导打交道。一点工作压力都不想承受了。]]></description>
-    </item>
-    <item>
-      <title>claude code+fable5.2已经可以裁掉80%的码农了</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/354663</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/354663</guid>
-      <author>Crusade</author>
-      <pubDate>Wed, 02 Dec 2026 06:39:02 +0000</pubDate>
-      <description><![CDATA[剩下20%配合AI，给fable5.2打下手，兼背锅<br/>已经可以动手了，之所以不动手是因为claude封中锅号，并且token价格还有点贵<br/>最迟2027年夏，国产模型能追上fable5.2，到时候把价格打下来token自由]]></description>
     </item>
   </channel>
 </rss>
