@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:06:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:16:07 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>湿度12%</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250705</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250705</guid>
+      <author>wuduan2</author>
+      <pubDate>Tue, 08 Dec 2026 00:06:02 +0000</pubDate>
+      <description><![CDATA[又到了干燥的季节]]></description>
+    </item>
     <item>
       <title>邂逅</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250699</link>
@@ -399,14 +407,6 @@
       <author>newluna81</author>
       <pubDate>Fri, 06 Nov 2026 22:15:48 +0000</pubDate>
       <description><![CDATA[进入冬天了，大家注意保暖]]></description>
-    </item>
-    <item>
-      <title>还是得暖气</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250409</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250409</guid>
-      <author>teetea</author>
-      <pubDate>Fri, 06 Nov 2026 13:07:49 +0000</pubDate>
-      <description><![CDATA[稍微温一点就能光腿光脚也不觉得冷了，至此家里俩油汀+一个小太阳又烧了500度电。<br/>燥候暴雪！]]></description>
     </item>
   </channel>
 </rss>
