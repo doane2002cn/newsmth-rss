@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Children</link>
     <description>孩子（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:16:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:07:24 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/children.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>孩子身高管理相关问题（包括生长激素）</title>
+      <link>https://www.newsmth.net/nForum/article/Children/932753581</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932753581</guid>
+      <author>dreamr</author>
+      <pubDate>Tue, 08 Dec 2026 09:28:39 +0000</pubDate>
+      <description><![CDATA[最近突然对这个话题感兴趣，特意抽时间深入研究，希望对版友有帮助。<br/>【孩子遗传靶身高计算方式】<br/>男孩：（父亲身高 + 母亲身高）/ 2 + 6.5<br/>女孩：（父亲身高 + 母亲身高）/ 2 - 6.5<br/>这只是一个比较粗略的估算方式，实际上也会受到父母上一代的影响；简单说，假设两个孩子A和B父母平均身高一样，但是A的爷爷奶奶外公外婆平均身高显著高于B，则A成年期望身高也会高于B。<br/>【矮小症的定义】<br/>孩子身高 &lt; 同年龄同性别儿童平均身高第3百分位（P3）；<br/>矮小症对应成年身高为：男 &lt; 159cm，女 &lt; 149cm；<br/>男生成年身高160cm，女生成年身高150cm，虽然在世俗标准中属于矮个，但是在医学上都在正常范围之内。<br/>注意：达不到矮小症标准的孩子，如果采用生长激素治疗，医保报销很难审核通过！这方面各地的标准存在差异。<br/>【什么情况下需要带孩子挂内分泌号】<br/>1. 绝对身高达到矮小症标准。<br/>2. 相对生长速度明显减慢：<br/>- ＜3 岁：年增长＜7 cm<br/>- 3 岁～青春期前：年增长＜5 cm<br/>- 青春期：年增长＜6 cm<br/>3. 生长曲线持续向下跨百分位线（连续掉档）。<br/>4. 生长曲线对应成年身高明显低于遗传靶身高。<br/>【生长迟缓可能的原因】<br/>1.遗传：家族性矮小、体质性青春期延迟（晚长）、基因疾病（特纳综合征、软骨发育不全等）；<br/>2.内分泌：生长激素缺乏/抵抗、甲减、性早熟、胰岛素抵抗等；<br/>3.营养不良：包括基础营养、矿物质、维生素、蛋白等摄入不足，也由消化道疾病引起；<br/>4.其它：睡眠不足、长期压力过大，各种慢性疾病；<br/>【身高生长链路】<br/>如下任何一个环节出问题都可能引起生长迟缓：<br/>下丘脑 -&gt; 垂体 -&gt; 生长激素(GH) -&gt; 肝脏生成IGF-1(生长因子) -&gt; 软骨板增殖 -&gt; 长高<br/>真正核心的指标是IGF-1，它的高低会直接影响生长速度，而生长激素GH 只是间接影响。<br/>如果把长高比作盖房子，那么GH 可以看成包工头，IGF-1 才是真正一线干活的建筑工人，各种营养物质相当于建筑材料。<br/>【生长激素治疗】<br/>生长激素不是神药，存在一些严格禁用的情形，如骨骺已经闭合、有肿瘤史、胰岛素抵抗&amp;糖尿病，以及其它严重疾病；<br/>排除疾病因素之外，内分泌医生往往会优先推荐采用补充营养、改善睡眠、纵向运动等绿色增高方式。<br/>三甲医院的医生通常非常保守，达到或接近矮小标准也是必要条件之一。<br/>私立医院的部分医生比较激进，排除多数慢性疾病之后，只要家长有增高意愿便会推荐打针。<br/>在这一步家长需要有自己的判断，不可不听，也不可全听。<br/>【生长激素激发试验】<br/>该试验阳性，多数地区是医保报销的必要条件，但试验本身误差并不小：<br/>- 假阳性（假阳性结果）：孩子本身垂体 GH 分泌正常，但激发试验峰值偏低，容易被误判为 GHD。<br/>- 假阴性（假阴性结果）：孩子确实存在 GH 轴缺陷（比如脉冲分泌不足、部分缺…]]></description>
+    </item>
     <item>
       <title>有些小孩确实吃软不吃硬。</title>
       <link>https://www.newsmth.net/nForum/article/Children/932753554</link>
@@ -396,14 +404,6 @@
       <author>deliver</author>
       <pubDate>Tue, 22 Sep 2026 15:20:12 +0000</pubDate>
       <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>由于 luomiaoyin 在 Children 版的 未经许可的版面商业行为 行为，<br/>被暂时取消在本版的发文权力 14 天。<br/>版主:Le<br/>Tue Sep 22 23:20:12 2026]]></description>
-    </item>
-    <item>
-      <title>娃小学数学得良，是学的一般还是差？</title>
-      <link>https://www.newsmth.net/nForum/article/Children/932752591</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932752591</guid>
-      <author>liaotianxia</author>
-      <pubDate>Mon, 21 Sep 2026 16:30:09 +0000</pubDate>
-      <description><![CDATA[一年级，没经验。现在老师是不是不好意思写不及格。大部分优秀，剩下的是良？]]></description>
     </item>
   </channel>
 </rss>
