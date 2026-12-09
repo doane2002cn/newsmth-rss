@@ -5,56 +5,766 @@
     <link>https://www.newsmth.net/nForum/topten</link>
     <description>全部板块合并流（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:34:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:37:38 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/all.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[离婚] 说一个有钱的坏处吧？</title>
-      <link>https://www.newsmth.net/nForum/article/Divorce/2232853</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Divorce/2232853</guid>
-      <author>离婚</author>
-      <pubDate>Wed, 09 Dec 2026 05:34:21 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Divorce_2232853.jpg?v=" alt="" /><br/>说一个有钱的坏处吧？]]></description>
+      <title>[编程技术] shopify的店铺渲染器从Ruby重构为Rust</title>
+      <link>https://www.newsmth.net/nForum/article/Programming/229876</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Programming/229876</guid>
+      <author>编程技术</author>
+      <pubDate>Wed, 09 Dec 2026 20:37:38 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/Programming_229876.jpg?v=" alt="" /><br/>shopify的店铺渲染器从Ruby重构为Rust]]></description>
     </item>
     <item>
-      <title>[服饰搭配] 同事约健身</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566292</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/566292</guid>
-      <author>服饰搭配</author>
-      <pubDate>Wed, 09 Dec 2026 05:34:21 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/FashionShow_566292.jpg?v=" alt="" /><br/>同事约健身]]></description>
-    </item>
-    <item>
-      <title>[家庭生活] 喜讯，地铁22号线施行人证合一方便乘客</title>
-      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767802813</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FamilyLife/1767802813</guid>
-      <author>家庭生活</author>
-      <pubDate>Wed, 09 Dec 2026 05:34:21 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/FamilyLife_1767802813.jpg?v=" alt="" /><br/>喜讯，地铁22号线施行人证合一方便乘客]]></description>
-    </item>
-    <item>
-      <title>[儿童教育] 真有人这样鸡娃吗？</title>
-      <link>https://www.newsmth.net/nForum/article/ChildEducation/2601716</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ChildEducation/2601716</guid>
-      <author>儿童教育</author>
-      <pubDate>Wed, 09 Dec 2026 05:34:21 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/ChildEducation_2601716.jpg?v=" alt="" /><br/>真有人这样鸡娃吗？]]></description>
-    </item>
-    <item>
-      <title>[二手房交流] 幸福里润园要破发？</title>
-      <link>https://www.newsmth.net/nForum/article/OurEstate/3018625</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/OurEstate/3018625</guid>
+      <title>[二手房交流] 又过去半年，有需要了解小区成交价格，回帖，我来回复</title>
+      <link>https://www.newsmth.net/nForum/article/OurEstate/3518670</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/OurEstate/3518670</guid>
       <author>二手房交流</author>
-      <pubDate>Wed, 09 Dec 2026 05:34:21 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/OurEstate_3018625.jpg?v=" alt="" /><br/>幸福里润园要破发？]]></description>
+      <pubDate>Wed, 09 Dec 2026 20:37:38 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/OurEstate_3518670.jpg?v=" alt="" /><br/>又过去半年，有需要了解小区成交价格，回帖，我来回复]]></description>
     </item>
     <item>
-      <title>[三体宇宙] 和GPT聊了一会，发现AI快要逆天了</title>
-      <link>https://www.newsmth.net/nForum/article/ThreeBody/2887</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ThreeBody/2887</guid>
-      <author>三体宇宙</author>
-      <pubDate>Wed, 09 Dec 2026 05:34:21 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/ThreeBody_2887.jpg?v=" alt="" /><br/>和GPT聊了一会，发现AI快要逆天了]]></description>
+      <title>[二手电脑市场] 出台式机一台</title>
+      <link>https://www.newsmth.net/nForum/article/SecondComputer/2323116</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/SecondComputer/2323116</guid>
+      <author>二手电脑市场</author>
+      <pubDate>Wed, 09 Dec 2026 20:37:38 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/SecondComputer_2323116.jpg?v=" alt="" /><br/>出台式机一台]]></description>
+    </item>
+    <item>
+      <title>[租房售房信息] 【房东直租】新龙城主卧1900南，次卧1750西，随时，精装，干净</title>
+      <link>https://www.newsmth.net/nForum/article/HouseRent/942419</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/HouseRent/942419</guid>
+      <author>租房售房信息</author>
+      <pubDate>Wed, 09 Dec 2026 20:37:38 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/HouseRent_942419.jpg?v=" alt="" /><br/>【房东直租】新龙城主卧1900南，次卧1750西，随时，精装，干净]]></description>
+    </item>
+    <item>
+      <title>[篮球] 这打个毛</title>
+      <link>https://www.newsmth.net/nForum/article/BasketballForum/5011245</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/BasketballForum/5011245</guid>
+      <author>篮球</author>
+      <pubDate>Wed, 09 Dec 2026 20:37:38 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/BasketballForum_5011245.jpg?v=" alt="" /><br/>这打个毛]]></description>
+    </item>
+    <item>
+      <title>[团购] [团购]12.9-12.15 黄益静眼镜行~~儿童/近视/老花团购</title>
+      <link>https://www.newsmth.net/nForum/article/ADAgent_TG/1347469</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ADAgent_TG/1347469</guid>
+      <author>团购</author>
+      <pubDate>Wed, 09 Dec 2026 20:37:38 +0000</pubDate>
+      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/ADAgent_TG_1347469.jpg?v=" alt="" /><br/>[团购]12.9-12.15 黄益静眼镜行~~儿童/近视/老花团购]]></description>
+    </item>
+    <item>
+      <title>[Food] 大家杀过的最大的动物是什么？</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190388</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190388</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 19:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>我自己：一只三斤重的珍宝蟹，它死之前还钳了我手指一下，都紫了。然后我把他砸晕，然后在锅里蒸熟了。感觉太残暴了。]]></description>
+    </item>
+    <item>
+      <title>[CompMarket] 打卡打卡</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190387</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190387</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 19:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>栽植]]></description>
+    </item>
+    <item>
+      <title>[QingJiao] 中国科学技术大学教授张忠在外学术交流期间，突发疾</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190386</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190386</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 19:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】]]></description>
+    </item>
+    <item>
+      <title>懂王怼人是有一套</title>
+      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767804008</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FamilyLife/1767804008</guid>
+      <author>Opzz</author>
+      <pubDate>Wed, 09 Dec 2026 19:29:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>厨师案引出国内人被保护得太好</title>
+      <link>https://www.newsmth.net/nForum/article/Geography/703198</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Geography/703198</guid>
+      <author>quany</author>
+      <pubDate>Wed, 09 Dec 2026 19:28:34 +0000</pubDate>
+      <description><![CDATA[不禁想起那首歌，“党啊妈妈”。<br/>发自「今日水木 on 英伟达高端显卡」]]></description>
+    </item>
+    <item>
+      <title>大家杀过的最大的动物是什么？</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1783683</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783683</guid>
+      <author>coolsailor</author>
+      <pubDate>Wed, 09 Dec 2026 19:26:40 +0000</pubDate>
+      <description><![CDATA[我自己：一只三斤重的珍宝蟹，它死之前还钳了我手指一下，都紫了。然后我把他砸晕，然后在锅里蒸熟了。感觉太残暴了。]]></description>
+    </item>
+    <item>
+      <title>正在西双版纳旅游</title>
+      <link>https://www.newsmth.net/nForum/article/Travel/1109912</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Travel/1109912</guid>
+      <author>eeeooo</author>
+      <pubDate>Wed, 09 Dec 2026 19:22:36 +0000</pubDate>
+      <description><![CDATA[这里的住宿物价都不贵，六个人住了个四个房间的别墅，才一天200块钱。气候宜人，风光迤逦，美食众多。景区到处是穿傣族服饰拍照的女生。不得不说傣族的服饰真是漂亮，凸显女性身材。]]></description>
+    </item>
+    <item>
+      <title>如果汽油和电成本一样。</title>
+      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945356635</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoWorld/1945356635</guid>
+      <author>RouNing</author>
+      <pubDate>Wed, 09 Dec 2026 19:21:08 +0000</pubDate>
+      <description><![CDATA[大家还买电车吗<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>打卡打卡</title>
+      <link>https://www.newsmth.net/nForum/article/CompMarket/544357516</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/CompMarket/544357516</guid>
+      <author>malik</author>
+      <pubDate>Wed, 09 Dec 2026 19:16:43 +0000</pubDate>
+      <description><![CDATA[栽植]]></description>
+    </item>
+    <item>
+      <title>贵在真实的大妈自拍</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/566523</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566523</guid>
+      <author>fatcat</author>
+      <pubDate>Wed, 09 Dec 2026 18:57:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>又过去半年，有需要了解小区成交价格，回帖，我来回复</title>
+      <link>https://www.newsmth.net/nForum/article/OurEstate/3518670</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/OurEstate/3518670</guid>
+      <author>HLWJSJ</author>
+      <pubDate>Wed, 09 Dec 2026 18:50:48 +0000</pubDate>
+      <description><![CDATA[上次发了不合适的广告废铁，被斑竹封了20天<br/>今天发现之前的北京二手房成交价的帖子也被斑竹不小心删除<br/>我想，这些数据是很有用的，或者可以在板面长期留存，毕竟几百万的交易，还是要多做功课<br/>有想了解北京 小区二手房成交价，可以回复帖子，我来帖成交价<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>[CouponsLife] 9号配件真是贵的离谱</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190385</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190385</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 18:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>下雪车摔了，左后视镜底做座的螺丝口滑丝了，去原来买车店的换个后视镜。<br/>店员要230元，说这个底座是和刹车控制、油管等连在一起的，换则全换。<br/>这特么的是啥设计啊。]]></description>
+    </item>
+    <item>
+      <title>[ADAgent_TG] [团购]12.9-12.15 黄益静眼镜行~~儿童/近视/老花</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190384</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190384</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 18:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>本期活动看点~<br/>A、星趣控2.0、新乐学3.0超长延保15个月，联合光度超过50度免费更换新镜<br/>B、在团购价基础上配镜送镜架~<br/>整单大于500元，送普通板材镜架一副，整单大于1000元，送纯钛镜架一副。<br/>不变的承诺:<br/>本店提供免费调试且一个月内试戴服务，有任何问题或不适一个月内可免费退换货。<br/>售后更有保障。向所有团员保证活动产品均为正品，假一赔十<br/>本期活动主要看点：<br/>本期重点<br/>1.特惠：<br/>乔治派1.74苦薄非球面抗辐射树脂防蓝光镜片(HOYA)  原价3580/副 团购价900/副<br/>特惠价：900元买一送一~到手两副！<br/>2.品牌大促依视路/禁司全系列骨折价<br/>详情见后蔡司报价<br/>3.特价活动:购买新乐学/星趣控镜片赠送价值398元的李白或番茄镜架<br/>配镜店内可免费提供长期视功能检查，涨度数免费换新的保险服务。<br/>依视路星趣控膜洁镜片:     特惠价1500元/付(送韩国番茄或李白)<br/>豪雅新乐学PRO镜片:        特惠价1500元/付(送韩国番茄或李白)<br/>尼康控优点镜片：          特惠价1700元/付(送韩国番茄或李白)<br/>3，跟帖有礼<br/>凡是参团成员，到店体验后发表配镜感受、及店铺真实反馈贴，(无论好坏)均可返现20<br/>前30名跟帖的版友获赠价值百元精美太阳镜一副，获赠版友凭id直接到店领取。<br/>前100名跟帖版友到店配镜直减30元！到店凭id直接享受。]]></description>
+    </item>
+    <item>
+      <title>[OurEstate] 又过去半年，有需要了解小区成交价格，回帖，我来</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190383</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190383</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 18:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>上次发了不合适的广告废铁，被斑竹封了20天<br/>今天发现之前的北京二手房成交价的帖子也被斑竹不小心删除<br/>我想，这些数据是很有用的，或者可以在板面长期留存，毕竟几百万的交易，还是要多做功课<br/>有想了解北京 小区二手房成交价，可以回复帖子，我来帖成交价<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>[QingJiao] 颜宁当年为什么回普林斯顿？</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190382</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190382</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 17:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>因为她还没有尝到院士的滋味<br/>现在让她回去，还有没有可能？]]></description>
+    </item>
+    <item>
+      <title>[SecondComputer] 出台式机一台</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190381</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190381</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 17:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>黑色主机，i7-4770S，Q87 ITX工控机主板，有5个SATA硬盘接口，带双Intel千兆网卡，VGA+DVI+HDMI，2个串口，6个USB。4G+4G镁光DDR3笔记本内存,240G Intel固态硬盘。猫头鹰NH-L9i超薄散热。爱国者机箱尺寸44x19x37,长城500W电源，有原装挡板配个电源线，没有显示器。<br/>520元自提。离得近或顺路可送。<br/>[upload=6][/upload]]]></description>
+    </item>
+    <item>
+      <title>[Travel] 正在西双版纳旅游</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190380</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190380</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 17:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>这里的住宿物价都不贵，六个人住了个四个房间的别墅，才一天200块钱。气候宜人，风光迤逦，美食众多。景区到处是穿傣族服饰拍照的女生。不得不说傣族的服饰真是漂亮，凸显女性身材。]]></description>
+    </item>
+    <item>
+      <title>[Aero] 现在中国最优秀的理工科不是去华为就是去军工</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190379</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190379</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 17:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】]]></description>
+    </item>
+    <item>
+      <title>[AutoWorld] 求推荐纯电SUV</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190378</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190378</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 17:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>长宽尺寸最好在5*1.9米以内，最大不能超过5.1*1.95米。比亚迪或者宁德时代电池。价格落地40以内。]]></description>
+    </item>
+    <item>
+      <title>[Geography] 厨师案引出国内人被保护得太好</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190377</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190377</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 17:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>不禁想起那首歌，“党啊妈妈”。<br/>发自「今日水木 on 英伟达高端显卡」]]></description>
+    </item>
+    <item>
+      <title>shopify的店铺渲染器从Ruby重构为Rust</title>
+      <link>https://www.newsmth.net/nForum/article/Programming/229876</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Programming/229876</guid>
+      <author>z16166</author>
+      <pubDate>Wed, 09 Dec 2026 16:49:03 +0000</pubDate>
+      <description><![CDATA[shopify dot engineering /rust]]></description>
+    </item>
+    <item>
+      <title>[FashionShow] 贵在真实的大妈自拍</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190376</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190376</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】]]></description>
+    </item>
+    <item>
+      <title>[HouseRent] 【房东直租】新龙城主卧1900南，次卧1750西，随时</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190375</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190375</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>求一间一人，厅有单男，无中介费，有人打扫很干净，包看上。联系一八六01067四八六]]></description>
+    </item>
+    <item>
+      <title>[AutoWorld] 如果汽油和电成本一样。</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190374</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190374</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>大家还买电车吗<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>[QingJiao] 窦主任是不是明年高升？纠结要不要再陪窦主任申一次</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190373</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190373</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>窦主任的要求太高，有独立通讯的行业顶刊也没什么信心。同事今年发了末位通讯的大子刊，明年应该有戏拿到第1个面上。]]></description>
+    </item>
+    <item>
+      <title>[OurEstate] 重复下几个观点</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190372</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190372</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>房价远没到底，各位不要有任何幻想，之前的帖子不见了，几个观点重复一下：<br/>1.整体还有50%左右的泡沫，但泡沫去除并不意味着价格到底，因为房子已属于消费品，会因不断老旧而掉价。<br/>2.目前仍处于快速下行期，今年局部缓跌的区域，大概率明后年会补跌。<br/>3.二线以下城市二手房均价最终都会回落到几千块/平，以三五千为主。<br/>4.2018年后上市（尤其边缘地段八九万/平以上）的楼盘至少要在开盘价基础上除以3，总价越高折扣越大。<br/>5.往后大多数（包括一线大量）房子卖不出去，很多地方几万/套无人问津。<br/>6.现有存量商品房价格不会有反转的可能性。]]></description>
+    </item>
+    <item>
+      <title>[Stock] 爱柯迪要连续拉升</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190371</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190371</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>原因不讲!]]></description>
+    </item>
+    <item>
+      <title>[Aero] 南天门计划到底是真是假</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190370</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190370</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>看着玄乎，但又不断有新东西冒出来<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>[FamilyLife] 懂王怼人是有一套</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190369</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190369</guid>
+      <author>deliver</author>
+      <pubDate>Wed, 09 Dec 2026 16:41:00 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】]]></description>
+    </item>
+    <item>
+      <title>中国科学技术大学教授张忠在外学术交流期间，突发疾病不幸逝世</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044562</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044562</guid>
+      <author>babu2015</author>
+      <pubDate>Wed, 09 Dec 2026 16:07:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>笑起来真甜</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/566522</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566522</guid>
+      <author>IAMAI</author>
+      <pubDate>Wed, 09 Dec 2026 15:44:20 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>问问那谁，老七，孩子咋来的</title>
+      <link>https://www.newsmth.net/nForum/article/Age/20420761</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Age/20420761</guid>
+      <author>iPANS</author>
+      <pubDate>Wed, 09 Dec 2026 15:37:35 +0000</pubDate>
+      <description><![CDATA[是真有吗，怎么做到的]]></description>
+    </item>
+    <item>
+      <title>比特币蹭蹭涨，本中这一轮要赚他30倍</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615746</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615746</guid>
+      <author>dashudashu</author>
+      <pubDate>Wed, 09 Dec 2026 15:24:30 +0000</pubDate>
+      <description><![CDATA[睡觉。。睡醒了继续打工搬砖。。福生无量天尊]]></description>
+    </item>
+    <item>
+      <title>人生</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615740</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615740</guid>
+      <author>xiaofeizai</author>
+      <pubDate>Wed, 09 Dec 2026 15:17:25 +0000</pubDate>
+      <description><![CDATA[最近的顿悟，人生不是追求成功，而是来体验开心与快乐的。<br/>所有的苦恼都不值得歌颂。<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>竞争</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1311133</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1311133</guid>
+      <author>shuhanmoon</author>
+      <pubDate>Wed, 09 Dec 2026 15:03:49 +0000</pubDate>
+      <description><![CDATA[两个身家基本相同的人<br/>一个人一直没有结婚<br/>同时有几个女朋友<br/>我见过的是两个<br/>对他百依百顺<br/>孩子一往他身上爬<br/>就急忙抱过来<br/>生怕孩子让他心烦<br/>另外一个就一个老婆<br/>和他们夫妻吃一顿饭<br/>这个老婆不停的指使老公干活<br/>干得慢了<br/>还满脸的不耐烦]]></description>
+    </item>
+    <item>
+      <title>本中有两个吹牛逼的地方，一个是这里 ，一个是本中的投资群</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615723</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615723</guid>
+      <author>dashudashu</author>
+      <pubDate>Wed, 09 Dec 2026 14:49:44 +0000</pubDate>
+      <description><![CDATA[本中在群里说：虽然群里的方法是天下第一流的实战战法，但是亏赚不管。。本中炫技吹牛逼为主。。福生无量天尊[憨笑]]]></description>
+    </item>
+    <item>
+      <title>生人勿近</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615701</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615701</guid>
+      <author>zhaodaliang</author>
+      <pubDate>Wed, 09 Dec 2026 14:08:37 +0000</pubDate>
+      <description><![CDATA[强壮，眼神犀利，表情生人勿近。<br/>可以避免很多麻烦。<br/>快要有麻烦的时候，尝试微笑，sorry。<br/>麻烦还是不肯放过你的话，就把ta干趴下。<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>据说微博要裁员了</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356266</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356266</guid>
+      <author>Opzz</author>
+      <pubDate>Wed, 09 Dec 2026 14:08:36 +0000</pubDate>
+      <description><![CDATA[裁员三分之二，保留1000人。<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
+    <item>
+      <title>有没有地老 结婚生孩子晚的，四十多五十多被裁员孩子才上小学</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356261</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356261</guid>
+      <author>nose</author>
+      <pubDate>Wed, 09 Dec 2026 13:52:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>地中地老们，出国是不是要办护照呀</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615690</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615690</guid>
+      <author>dashudashu</author>
+      <pubDate>Wed, 09 Dec 2026 13:45:57 +0000</pubDate>
+      <description><![CDATA[护照到哪里去办呀。。拿身份证去办吗？。。你们说说。。福生无量天尊]]></description>
+    </item>
+    <item>
+      <title>有点想念空姐了</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615673</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615673</guid>
+      <author>xiaofeizai</author>
+      <pubDate>Wed, 09 Dec 2026 13:35:08 +0000</pubDate>
+      <description><![CDATA[那年，空姐买了数十个马甲，轮番轰炸40版，逼得版主把发帖门槛改为1000分，即便如此也是无法阻止空姐的马甲……<br/>那时候，大王跳得最欢，不断为空姐辩护，希望我们善待空姐……<br/>时关荏苒……<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>跟大学那些哥们儿的情谊，也慢慢淡了</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/195009</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/195009</guid>
+      <author>cliffal</author>
+      <pubDate>Wed, 09 Dec 2026 13:20:20 +0000</pubDate>
+      <description><![CDATA[大学刚毕业的时候，大家有空就约着喝酒打球，见了面有说不完的话。<br/>有几个哥们儿大学的时候对我有很多帮助，我其实一直心存感激。<br/>后来我调动工作，从天津来北京，偶尔回天津，还是会约着见面吃饭。<br/>后来大家都成家了，工作交集也不多，于是联系逐渐少了。<br/>这些年元旦春节一般会打电话聊聊。不过后来共同话题慢慢少了，情谊似乎有点淡了。<br/>人到了这个年龄，经历过很多事情，同学情谊逐渐远去，也许这就是人生吧。]]></description>
+    </item>
+    <item>
+      <title>我总偷偷看小姨子的抖音号发的自拍</title>
+      <link>https://www.newsmth.net/nForum/article/Love/6342733</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Love/6342733</guid>
+      <author>Spiritsw</author>
+      <pubDate>Wed, 09 Dec 2026 13:07:00 +0000</pubDate>
+      <description><![CDATA[她会察觉吗]]></description>
+    </item>
+    <item>
+      <title>面膜</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615655</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615655</guid>
+      <author>Missing7</author>
+      <pubDate>Wed, 09 Dec 2026 13:03:10 +0000</pubDate>
+      <description><![CDATA[忘记多久没敷面膜了，刚才敷了一张黑色的，娃看了咯咯笑。。。<br/>敷完滋润多了，话说那种一张张的面膜敷了还要洗脸吗？本中一般就是拍拍，不洗~]]></description>
+    </item>
+    <item>
+      <title>本中下个月就能出国了，外国好玩不</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615654</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615654</guid>
+      <author>dashudashu</author>
+      <pubDate>Wed, 09 Dec 2026 13:00:08 +0000</pubDate>
+      <description><![CDATA[出去会不会被黑人打呀。。你们说说。。福生无量天尊]]></description>
+    </item>
+    <item>
+      <title>好久没被人感谢了 ，今天又被人感谢了</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615652</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615652</guid>
+      <author>dashudashu</author>
+      <pubDate>Wed, 09 Dec 2026 12:50:39 +0000</pubDate>
+      <description><![CDATA[本中投资群有个大妈 说买了560780，赚了好几万了。。福生无量天尊]]></description>
+    </item>
+    <item>
+      <title>Barbarossa是彻底伤心不来了吗？</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615651</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615651</guid>
+      <author>livingdead</author>
+      <pubDate>Wed, 09 Dec 2026 12:50:32 +0000</pubDate>
+      <description><![CDATA[账号还是0积分，发信也不回]]></description>
+    </item>
+    <item>
+      <title>大自然赐予人类</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615650</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615650</guid>
+      <author>shawn2024</author>
+      <pubDate>Wed, 09 Dec 2026 12:43:07 +0000</pubDate>
+      <description><![CDATA[最发达的娱乐系统，不设发q期，人类却用这个当作讨价还价的筹码。<br/>- 来自 水木说]]></description>
+    </item>
+    <item>
+      <title>公平与合理</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615649</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615649</guid>
+      <author>gegeblue</author>
+      <pubDate>Wed, 09 Dec 2026 12:41:35 +0000</pubDate>
+      <description><![CDATA[儿子的裤子不喜欢，他就给我穿了。我的羽绒服他很喜欢，他就拿走穿了。我觉得这很不公平，凭啥都是他先挑，挑剩的都给我。但是我又觉得这很合理，当年我爸就都是把好的给我，剩下的才是他的。<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>旧诗</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615648</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615648</guid>
+      <author>zhaodaliang</author>
+      <pubDate>Wed, 09 Dec 2026 12:39:44 +0000</pubDate>
+      <description><![CDATA[20120317<br/>黑夜哗啦啦抖个不停<br/>星星罩住头顶像冰雹的网<br/>灯火险些被风吹灭<br/>嘶笑砰地冲开瓶塞<br/>温柔化开在奶油的锅里<br/>乞讨的小子困得死去活来<br/>香烟穿着高叉的旗袍唱着呜咽的歌<br/>被堵塞的马桶轰鸣着卷走了<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>地质大学水资源学院招聘有啥问题</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044537</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044537</guid>
+      <author>wwwwzzzqqq</author>
+      <pubDate>Wed, 09 Dec 2026 12:21:06 +0000</pubDate>
+      <description><![CDATA[刚才看到有图片反馈<br/>--发自 水木拾光(android)]]></description>
+    </item>
+    <item>
+      <title>听听你们的故事也挺好</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/195005</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/195005</guid>
+      <author>snailLee</author>
+      <pubDate>Wed, 09 Dec 2026 11:55:40 +0000</pubDate>
+      <description><![CDATA[感受不同人的生活，彼此不用认识。<br/>每个人都是独一无二的经历。<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>张一鸣确实是天才</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356249</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356249</guid>
+      <author>fafe</author>
+      <pubDate>Wed, 09 Dec 2026 11:55:32 +0000</pubDate>
+      <description><![CDATA[他早在15年的时候，就说了一句话<br/>develop a company as a product<br/>高屋建瓴<br/>然后具体实施的时候，就可以和编程的思路一样了。<br/>他的具体思路是: context over control<br/>上下文是要充足的，不要依赖于人的影响力<br/>怪不得字节变得这么大，组织架构这么复杂，还战斗力这么强。<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>冬月</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615591</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615591</guid>
+      <author>antaplus</author>
+      <pubDate>Wed, 09 Dec 2026 11:39:30 +0000</pubDate>
+      <description><![CDATA[离过年还剩下俩月<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>这个版负面言论太多了，心态极为不好，蹉跎人生，一晃而过，福</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044523</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044523</guid>
+      <author>popcorners</author>
+      <pubDate>Wed, 09 Dec 2026 11:34:10 +0000</pubDate>
+      <description><![CDATA[福生无量天尊。]]></description>
+    </item>
+    <item>
+      <title>体制内还说公干这个词吗</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356242</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356242</guid>
+      <author>adminsb</author>
+      <pubDate>Wed, 09 Dec 2026 11:27:26 +0000</pubDate>
+      <description><![CDATA[以前单位里有个P大小语种的姐姐，本青属于海外业务，她属于总部机关，特别喜欢跟本青去欧洲出差，本青每次回国走的时候她都跟着去出差几天，说是指导本青的工作，一年指导好几次<br/>她出差不说出差，说公干，干还是重4声，搞得本青每次出差都多带几个人，生怕出点啥事<br/>机关的人就是不一样，总能跟她们学习到一些新知识<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
+    <item>
+      <title>一个帽子吃着5个老师的俸禄，可称为五千岁</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044519</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044519</guid>
+      <author>babu2015</author>
+      <pubDate>Wed, 09 Dec 2026 11:27:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>哭了</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615545</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615545</guid>
+      <author>xiaofeizai</author>
+      <pubDate>Wed, 09 Dec 2026 11:24:22 +0000</pubDate>
+      <description><![CDATA[寂寞<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>真的很丑</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615531</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615531</guid>
+      <author>gegeblue</author>
+      <pubDate>Wed, 09 Dec 2026 11:20:00 +0000</pubDate>
+      <description><![CDATA[儿子说他有个同学长得很丑，<br/>媳妇说：再丑能有你爸丑吗？<br/>我争辩：当年你不还夸我“天庭饱满地阁方圆”吗？<br/>媳妇说：我那意思是你长得像猪八戒。<br/>真的很伤心，当年即使我长得丑，媳妇也会可劲夸我，生怕我伤心。现在一开口，就怕我不伤心，真的是伤透了心。<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>悟了</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615522</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615522</guid>
+      <author>xaiobaicai</author>
+      <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
+      <description><![CDATA[趁年轻啥都还能吃，就把该吃的都吃一遍吧，我妈最近牙疼的厉害，很多好吃的东西只能不吃了。<br/>发自「今日水木 on iPhone 12 mini」]]></description>
+    </item>
+    <item>
+      <title>我与前夫的教育思维之差异</title>
+      <link>https://www.newsmth.net/nForum/article/Liyidaiwa/21924</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Liyidaiwa/21924</guid>
+      <author>fuyzql</author>
+      <pubDate>Wed, 09 Dec 2026 11:14:52 +0000</pubDate>
+      <description><![CDATA[儿子读完了第一册<br/>说需要被奖励<br/>我其实不愿意给任何奖励<br/>在我的理念里<br/>因为喜欢阅读，才热爱阅读<br/>在前夫的理念里<br/>给儿子一个kpi目标，完成了，给儿子丢一块糖果（被我称为奶头乐）<br/>而我儿子一直活在两种截然不同的思维体系的互相拉扯中<br/>这边妈妈说：没有任何奖励，喜欢，你就读它，不喜欢，你就放弃，不要为了任何功利物质去做自己不愿意做的事情，要享受增加知识、阅历带来的快乐<br/>那边爸爸说：干完这事给你玩会儿<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
+    <item>
+      <title>农村出来的地中，名下大部分都有地吧</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615504</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615504</guid>
+      <author>dashudashu</author>
+      <pubDate>Wed, 09 Dec 2026 11:10:17 +0000</pubDate>
+      <description><![CDATA[30年一分地，地还在我们名下。。你们说呢。。福生无量天尊]]></description>
+    </item>
+    <item>
+      <title>烦了</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615491</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615491</guid>
+      <author>shuang99</author>
+      <pubDate>Wed, 09 Dec 2026 11:05:35 +0000</pubDate>
+      <description><![CDATA[间歇性日子没意思烦躁感袭来<br/>吃东西怕胖<br/>不吃也烦<br/>娱乐项目也觉得无聊<br/>天气又冷<br/>唯一的安慰是今晚的红薯有点甜<br/>大家会不会这样？]]></description>
+    </item>
+    <item>
+      <title>冷了</title>
+      <link>https://www.newsmth.net/nForum/article/Bull/3615474</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3615474</guid>
+      <author>zhaodaliang</author>
+      <pubDate>Wed, 09 Dec 2026 10:59:13 +0000</pubDate>
+      <description><![CDATA[把呢子大衣收起来了，<br/>明天穿羽绒服<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>窦主任是不是明年高升？纠结要不要再陪窦主任申一次面上</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044512</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044512</guid>
+      <author>pkupctner</author>
+      <pubDate>Wed, 09 Dec 2026 10:55:19 +0000</pubDate>
+      <description><![CDATA[窦主任的要求太高，有独立通讯的行业顶刊也没什么信心。同事今年发了末位通讯的大子刊，明年应该有戏拿到第1个面上。]]></description>
+    </item>
+    <item>
+      <title>颜宁《自然》论文最多也就是科学态度不够严谨而已，谈不上做假</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044501</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044501</guid>
+      <author>javax</author>
+      <pubDate>Wed, 09 Dec 2026 10:29:10 +0000</pubDate>
+      <description><![CDATA[隔行如隔山，不了解这篇论文的研究目的是什么，附带的电生理实验原始数据的对本论文的实际用途，以及是否必需两组数据，所以直接问的AI。 根据它的回答，<br/>1）这篇论文的研究目的是什么？<br/>这篇论文的研究目的，是揭示三种...毒素，如何..结合并激活人体关键的钠离子通道Nav1.6...<br/>2) 所被质疑的电生理实验原始数据是什么内容，主要用于什么目的?<br/>源数据附件（Source Data），具体内容为膜片钳电生理实验的记录数值，用于绘制论文中展示毒素对钠通道 Nav1.6 电流影响的图表。<br/>这些电生理数据的主要目的，是功能验证，从功能层面验证。。。结合模式与调控机制是否真实有效。<br/>3）为什么要两组数据？如果只用一组数据行不行？<br/>根据目前公开的信息，这两组高度相似的数据，分别对应论文的主图（Main Figure） 和扩展数据图（Extended Data Figure）。<br/>之所以会有“两组数据”，并非实验设计上必须做两次独立的重复，而是论文中主图和扩展数据图在呈现同一套实验数据时，上传了不同的数据版本。如果当初只上传一套正确、经过统一处理的数据，确实可以避免这次关于“数据雷同”的质疑。<br/>就这篇论文的研究而言，颜宁的解释合理，没有大问题。<br/>1）测量获得原始数据集A，<br/>2）测量肯定存在误差，可以经过合理的数据处理方式，剔除部分明显的错误数据点，从而得到数据集B，<br/>这篇论文的主图（Main Figure） 和扩展数据图（Extended Data Figure）一个基于A做的，一个基于B做的，就这么点事。<br/>具体的数据处理方式，应该是他们业内都比较清楚、常用的。 比如因为是电子元器件接收到的数据，所以不存在单点的数据突变：如果一个点的数值和它周围4个点的平均值偏差较大，那这个点就是坏数据，可以剔除或者用周围点平均值来代替。本登30年前的课题激光测量三维物体，就是这么干的。]]></description>
+    </item>
+    <item>
+      <title>高校根本不重视科研吧</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044494</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044494</guid>
+      <author>whk</author>
+      <pubDate>Wed, 09 Dec 2026 09:49:24 +0000</pubDate>
+      <description><![CDATA[杂事一堆，还要交房租水电费，管理费。干啥都要交费，科研经费靠教授赚，国家是不支持高校科研吗？高校经费只是用来教学盖房子吗？基本不支持科研？]]></description>
+    </item>
+    <item>
+      <title>红色大衣</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/566503</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566503</guid>
+      <author>QiongAiCuo</author>
+      <pubDate>Wed, 09 Dec 2026 09:43:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>给各级帽子使劲砸钱</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044474</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044474</guid>
+      <author>luojq01</author>
+      <pubDate>Wed, 09 Dec 2026 09:13:37 +0000</pubDate>
+      <description><![CDATA[没帽子的全部躺平了]]></description>
+    </item>
+    <item>
+      <title>七家美国科技巨头中中国高校校友人数排名</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044452</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044452</guid>
+      <author>babu2015</author>
+      <pubDate>Wed, 09 Dec 2026 08:27:19 +0000</pubDate>
+      <description><![CDATA[Meta、Amazon、Google、Apple、Microsoft、NVIDIA、Tesla，这七家美国科技巨头，聚集了全球大量科技人才。<br/>中国哪些高校培养的毕业生，在这七家公司的校友人数最多？<br/>根据 LinkedIn 数据整理的22所中国高校统计，上海交通大学以 4326人 排名第一，清华大学以 4263人 位居第二，两校只相差63人。<br/>北京大学、浙江大学、复旦大学分列第三至第五。<br/>比较有意思的是，北京邮电大学以1933人排名第六，仅比中国科学技术大学多1人，超过华中科技大学、南京大学、同济大学等一批知名高校。]]></description>
+    </item>
+    <item>
+      <title>码农进入基层 (转载)</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356215</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356215</guid>
+      <author>chery</author>
+      <pubDate>Wed, 09 Dec 2026 08:26:35 +0000</pubDate>
+      <description><![CDATA[【 以下文字转载自 OurEstate 讨论区 】<br/>条件: 北京户口， 40岁以下。<br/>待遇税后6000 7000<br/>工作内容: 能想到的社区的活<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>要不要辞职</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356200</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356200</guid>
+      <author>lurenjia1234</author>
+      <pubDate>Wed, 09 Dec 2026 07:54:25 +0000</pubDate>
+      <description><![CDATA[一线城市，不到40岁，孩子上小学，私企年薪税前50+,工作不忙，但是责任比较重，心理压力比较大，晚上睡不好觉，等不到被裁员，辞职应该也不会找工作了，看看发现些兴趣爱好。<br/>家庭资产1300，另一半工资高一些，但是也不稳定，随时可能被裁员。<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>晚餐已经吃完了</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250731</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250731</guid>
+      <author>newluna81</author>
+      <pubDate>Wed, 09 Dec 2026 07:34:47 +0000</pubDate>
+      <description><![CDATA[山药裤带面，炒花菜，烤花生米<br/>好吃极了，面汤好好喝]]></description>
+    </item>
+    <item>
+      <title>讲婚外情的电视电影感觉都是一个样子</title>
+      <link>https://www.newsmth.net/nForum/article/Love/6342720</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Love/6342720</guid>
+      <author>Iamaluckypig</author>
+      <pubDate>Wed, 09 Dec 2026 07:34:18 +0000</pubDate>
+      <description><![CDATA[最近看了个老韩剧，蓝雾，男主角四十六岁的大叔，不帅，演技是真好，那眼神，表情<br/>但是感觉全世界的婚外情都看着让人揪心，爱而不能，最让人上头。]]></description>
+    </item>
+    <item>
+      <title>码农半生追忆（2）——大学篇</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/194994</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194994</guid>
+      <author>buybuyttq</author>
+      <pubDate>Wed, 09 Dec 2026 07:33:40 +0000</pubDate>
+      <description><![CDATA[三个月前写了第一篇：<br/>ShiYe一年多小记，以及半生追忆<br/>www.newsmth.net/nForum/#!article/Memory/184957<br/>拖了三个月的原因：<br/>水母似乎不欢迎ShiYe题材，一年多前在职版上写了送外卖的事，当时就被很多人嘲讽说“编的不错”<br/>半生追忆第一篇发布后，同样也收到了不少怀疑的、挖苦的回复和私信，<br/>而且管理方似乎也是这个态度，<br/>文章写完后，经过一晚上的热烈回复，本来第二天一早就上了十大，<br/>然而，10点还在十大榜上，到10点05分就突然从十大上消失了（其他9个都没变）<br/>更让我惊惧的是，有人还定位到了我的居住地，故意向我透露，颇有警告的意味。<br/>原以为水木是个无人问津的过气中老年BBS，想不到还有这么多耳目盯着，<br/>我感觉自己似乎被系统标注成了某个不安定因素，惶恐之下就停笔了。<br/>三个月过去了，家里出了挺多事，回想一下，我现在都这样了，还有什么可害怕的呢？<br/>被标注、被定位了又如何？我自问没做什么违法犯罪亏心的事，鬼要来敲门就来吧<br/>所以决定把第二篇发出来，先声明几点：<br/>1、我并非顶级的码农（原因下面会说），所以我个人的情况不能代表整个码农行业。<br/>2、所写的仅代表我个人，与国家无关，与大环境无关，与行业无关。国家目前还每月给我发失业金，对此我真心的感激并拥护。<br/>总之，所有文字，都不过是一个失败的中年男人的喃喃自语，不必联想和代入，如果感觉冒犯了您，这里先说句抱歉。]]></description>
+    </item>
+    <item>
+      <title>新女友</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/566462</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566462</guid>
+      <author>silimi</author>
+      <pubDate>Wed, 09 Dec 2026 07:14:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>nieng是经典的小学生错误拼音，去看看小孩的作业就知道了</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044410</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044410</guid>
+      <author>lost24</author>
+      <pubDate>Wed, 09 Dec 2026 07:06:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>为什么本站没有羊牛肉的“团购”？</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1783675</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783675</guid>
+      <author>chunzai</author>
+      <pubDate>Wed, 09 Dec 2026 06:59:43 +0000</pubDate>
+      <description><![CDATA[如题]]></description>
+    </item>
+    <item>
+      <title>我们能支持基于兴趣的科研吗</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044393</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044393</guid>
+      <author>mrkingqiot</author>
+      <pubDate>Wed, 09 Dec 2026 06:47:13 +0000</pubDate>
+      <description><![CDATA[我看我熟悉领域做出好工作的人，还是对科研有兴趣，而不是将其作为谋生的手段。<br/>当然，他们也不需要担心谋生，科研岗位本身也能提供他们安身立命的条件。<br/>但国内好像不太行哦，一份普通的科研工作，怎么支持买房与婚姻？同学间贫富差异这么大，很难出于兴趣考虑科研]]></description>
+    </item>
+    <item>
+      <title>大爷买菜</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/566444</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566444</guid>
+      <author>rwgcz</author>
+      <pubDate>Wed, 09 Dec 2026 06:44:36 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>林肯用将， (转载)</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044389</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044389</guid>
+      <author>benenyou</author>
+      <pubDate>Wed, 09 Dec 2026 06:42:14 +0000</pubDate>
+      <description><![CDATA[【 以下文字转载自 Universal 讨论区 】<br/>林肯用将。<br/>如果因为一个不大的错误，折损一员大将，那再多大将都不够折损的！]]></description>
+    </item>
+    <item>
+      <title>颜宁有一点我几十年想不通，她没男人吗？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044384</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044384</guid>
+      <author>Vexxx</author>
+      <pubDate>Wed, 09 Dec 2026 06:32:34 +0000</pubDate>
+      <description><![CDATA[颜宁没结婚，而且，她名气这么大，狗仔队却没拍到她的任何绯闻，之前有香港狗仔猜测她是同志，结果蹲守了几个月，发现她甚至连女性伴侣都没有。颜宁怎么回事？男的女的她都不吃？]]></description>
+    </item>
+    <item>
+      <title>巴菲特的葬礼只有四个人</title>
+      <link>https://www.newsmth.net/nForum/article/Tooooold/526653</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/526653</guid>
+      <author>Ason</author>
+      <pubDate>Wed, 09 Dec 2026 06:28:49 +0000</pubDate>
+      <description><![CDATA[这才是合理的，国内那种大办特办没有任何意义]]></description>
+    </item>
+    <item>
+      <title>北航博士失业，本科当公务员，所以要适应烂人烂事烂地。。。。</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044378</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044378</guid>
+      <author>Vexxx</author>
+      <pubDate>Wed, 09 Dec 2026 06:22:54 +0000</pubDate>
+      <description><![CDATA[又看到几个北航博士失业。因为专业比较基础，航空航天类专业在地方烂校没位置，国家可以给碗饭去西部沙漠他们不愿意，留校被竞争下了，所以只好失业。<br/>相反，北航本科生学习也挺好，但不爱科研，考公到地方航空管理局，还有北航本科生毕业后参军几年，然后分配到大城市的机场公安处，都是年薪二三十万。而且入了体制，只要安心待在体制内，将来小孩毕业了极大可能接班。<br/>所以，人生第一课，适应烂人烂事烂地，让自己更烂才能混下去。]]></description>
+    </item>
+    <item>
+      <title>羊蝎子自己炖，能炖成羊蝎店那样好吃跟烂糊吗</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1783673</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783673</guid>
+      <author>phoenixhills</author>
+      <pubDate>Wed, 09 Dec 2026 06:19:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>springer nautre回应颜宁院士论文数据问题争议 (转载)</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044370</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044370</guid>
+      <author>siluhuayu</author>
+      <pubDate>Wed, 09 Dec 2026 06:11:37 +0000</pubDate>
+      <description><![CDATA[【 以下文字转载自 Universal 讨论区 】<br/>发自「今日水木 on ADA-AL00」]]></description>
+    </item>
+    <item>
+      <title>马上四年了，全面落实过小日子的目标</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/356184</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/356184</guid>
+      <author>franksh</author>
+      <pubDate>Wed, 09 Dec 2026 06:02:49 +0000</pubDate>
+      <description><![CDATA[不再好高骛远，不再心存幻想，认清现实，回归本质。]]></description>
+    </item>
+    <item>
+      <title>其实主要是投入巨大 产出微小</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044357</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044357</guid>
+      <author>FDA</author>
+      <pubDate>Wed, 09 Dec 2026 06:02:46 +0000</pubDate>
+      <description><![CDATA[别的都不是事<br/>原先吹的挺好<br/>一卡脖子<br/>发现喘不过气来<br/>尤其是微电子<br/>真要能解决问题 怎么贪都没事！<br/>说产出微小可能都是说多了 应该是产出 &lt; 投入<br/>改开40年家底都够呛]]></description>
+    </item>
+    <item>
+      <title>学术圈没有学术委员会自查自纠那只能靠外部力量了</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044351</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044351</guid>
+      <author>telangpujing</author>
+      <pubDate>Wed, 09 Dec 2026 05:54:15 +0000</pubDate>
+      <description><![CDATA[看来任何系统都要有自我纠错能力，不然走不远]]></description>
+    </item>
+    <item>
+      <title>我的衡量标准就一条：你有没做出比同档次美国人更牛逼的成果？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1044348</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044348</guid>
+      <author>popcorners</author>
+      <pubDate>Wed, 09 Dec 2026 05:50:50 +0000</pubDate>
     </item>
     <item>
       <title>现在个税范围越来越广了</title>
@@ -105,44 +815,12 @@
       <description><![CDATA[我用了以后会不会男性荷尔蒙下降的更快了。<br/>- 来自 水木社区APP v3.5.7]]></description>
     </item>
     <item>
-      <title>83年离异有娃女征婚</title>
-      <link>https://www.newsmth.net/nForum/article/PieLove/2958481</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/PieLove/2958481</guid>
-      <author>twu</author>
-      <pubDate>Wed, 09 Dec 2026 04:37:07 +0000</pubDate>
-      <description><![CDATA[关键词：83年离异女生｜真诚寻觅合适伴侣<br/>有一个小娃，寒暑假负责陪伴她～<br/>正文：<br/>本人83年，武汉独生女，155cm/45kg，离异，性格温暖坦诚、直率善良，有理性的科学思维，懂得把握边界感。<br/>属于非典型武汉土著，娃娃脸、大眼睛高鼻梁，身形纤细，小蛮腰；身材小短板提前坦诚说明。二十多年前旧伤，左腿抬腿略有异样，外观不仔细看不易察觉。不够格残疾。如果对此介意，不必继续往下看，直接划走就好，互不耽误。<br/>爱好键盘乐器，业余双十级，闲来自娱弹奏，很享受独处，内心自洽，心态年轻。<br/>学历：985理工本科，省重点初高中出身，当年高考失利服从调剂，就读非志愿专业。曾入选年级八千人前三十的英语基地班进修两年，之后从事口译、笔译、文字编辑等英语相关工作，十年前转为自由职业。比起繁杂人际，我更偏爱和事物打交道。也参与过国内外志愿义工、口译与演奏相关活动。<br/>日常坚持健身，热爱音乐。<br/>希望遇见：法律上单身、性取向正常，不抽烟，有耐心、有担当的成熟男士。出生年份80-86年，身高170cm以上，偏好微胖体态（是匀称微胖，不是肥胖）。<br/>有眼缘的朋友，可以发邮件至：110980265@qq.com，来信麻烦附上近期照片和简短自我介绍。<br/>非诚勿扰，杀猪盘请勿打扰。<br/>微信视频号是BABYDUCK0129，其中弹奏的音乐比如肖邦的，理查德克莱德曼的，敬请欣赏并提出宝贵意见，谢谢～<br/>贴了我的语音个人独白，如下所示。<br/>我的照片贴在一楼了，按时间顺序，除了第一张是3岁外，其余生活照是41岁-43岁时拍的，即从上个世纪3岁到202608.虽不一定是绝对美女，但至少是真实的。都是素颜照片。本人不爱化妆。觉得除了登台演出需要化妆外，普通人没必要折腾。<br/>附件(595KB) 个人独白-chelsea.mp3(在新窗口打开)]]></description>
-    </item>
-    <item>
-      <title>颜宁完犊子了！第八篇论文被扒出来图片误用</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043775</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043775</guid>
-      <author>amaoadiao</author>
-      <pubDate>Wed, 09 Dec 2026 04:35:57 +0000</pubDate>
-      <description><![CDATA[自己作死，犯了众怒。<br/>现在被一篇一篇用 AI 查。<br/>谁受得了？ 谁经得起 AI 考验？<br/>颜宁现在恨死 AI 了吧，自己搞的结构生物学被 AI 挤兑从美国跑回来，现在论文也被 AI 扬了。<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>说一个有钱的坏处吧？</title>
-      <link>https://www.newsmth.net/nForum/article/Divorce/2232853</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Divorce/2232853</guid>
-      <author>wanwankiki</author>
-      <pubDate>Wed, 09 Dec 2026 04:34:15 +0000</pubDate>
-      <description><![CDATA[谁来说一个有钱的坏处？<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
       <title>万象被国师攻陷了</title>
       <link>https://www.newsmth.net/nForum/article/Bull/3614916</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614916</guid>
       <author>xiaofeizai</author>
       <pubDate>Wed, 09 Dec 2026 04:13:57 +0000</pubDate>
       <description><![CDATA[40版很安全，因为没有国师的土壤<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>想问空军一个问题，古往今来，买的起商品房的是多数还是少数？</title>
-      <link>https://www.newsmth.net/nForum/article/OurEstate/3543868</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/OurEstate/3543868</guid>
-      <author>ltylty113</author>
-      <pubDate>Wed, 09 Dec 2026 04:10:45 +0000</pubDate>
-      <description><![CDATA[商品房从来都是奢侈品，就算在十八线小城市，穷人也买不起当地的商品房。更别提北京的商品房，价格跌了说明大家都没钱了，也是多数人买不起。<br/>解决居住问题不需要买商品房，租房、租保障房都可以实现。<br/>至于说要小孩上名校问题，那更是奢侈品，有啥好说的，租房也能上学。]]></description>
     </item>
     <item>
       <title>现在北京市各个区法院原则上支持违法解除继续履行？</title>
@@ -691,52 +1369,6 @@
       <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>大约是2011年我从我租住的110街公寓往中央公园方向去散步，走了几分钟被一个半大小黑孩拦住了，找我要几个change.我身上只有二十块的大票子，舍不得给他，就说没带钱。小黑孩立马怒了，说Are u kidding me?一副要动手的样子。当时害怕极了，想着搞不好要有什么不测的事情。我大声呼救，最后旁边经过的几个白人学生把小黑孩赶跑了。之后我基本上对黑人有强烈的阴影，感觉完全不能用人的常理去思考他们。所以曼哈顿125街以后的地方还有queens之类的地方都是能不去就不去，印象中就办社保卡去了一次160多街的样子。]]></description>
     </item>
     <item>
-      <title>给被害人捐款第一和第二都是韩国人</title>
-      <link>https://www.newsmth.net/nForum/article/Geography/702366</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Geography/702366</guid>
-      <author>carcharias</author>
-      <pubDate>Tue, 08 Dec 2026 17:39:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>小黑孩的恐怖我深有体会</title>
-      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767802669</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FamilyLife/1767802669</guid>
-      <author>xxspt</author>
-      <pubDate>Tue, 08 Dec 2026 17:31:50 +0000</pubDate>
-      <description><![CDATA[大约是2011年我从我租住的110街公寓往中央公园方向去散步，走了几分钟被一个半大小黑孩拦住了，找我要几个change.我身上只有二十块的大票子，舍不得给他，就说没带钱。小黑孩立马怒了，说Are u kidding me?一副要动手的样子。当时害怕极了，想着搞不好要有什么不测的事情。我大声呼救，最后旁边经过的几个白人学生把小黑孩赶跑了。之后我基本上对黑人有强烈的阴影，感觉完全不能用人的常理去思考他们。所以曼哈顿125街以后的地方还有queens之类的地方都是能不去就不去，印象中就办社保卡去了一次160多街的样子。]]></description>
-    </item>
-    <item>
-      <title>现阶段电车的一个重大缺陷</title>
-      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945352932</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/AutoWorld/1945352932</guid>
-      <author>movediy</author>
-      <pubDate>Tue, 08 Dec 2026 17:10:27 +0000</pubDate>
-      <description><![CDATA[功能高度绑定中控车机。一旦车机卡顿、系统老化，很多基础操作都会跟着受牵连。有些车离谱到调节外后视镜、打开手套箱、切换空调内外循环，都要在屏幕里点来点去，这不扯淡吗]]></description>
-    </item>
-    <item>
-      <title>[团购]12.9-12.15 黄益静眼镜行~~儿童/近视/老花团购</title>
-      <link>https://www.newsmth.net/nForum/article/ADAgent%5FTG/1347469</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ADAgent%5FTG/1347469</guid>
-      <author>babyy</author>
-      <pubDate>Tue, 08 Dec 2026 17:03:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>整顿微短剧了，刚看到播主转述平台不让做重生题材视频了</title>
-      <link>https://www.newsmth.net/nForum/article/NetNovel/511977</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/NetNovel/511977</guid>
-      <author>haniba</author>
-      <pubDate>Tue, 08 Dec 2026 16:52:58 +0000</pubDate>
-      <description><![CDATA[要等12月7号之后等后续通知]]></description>
-    </item>
-    <item>
-      <title>同事约健身</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566292</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566292</guid>
-      <author>inikang</author>
-      <pubDate>Tue, 08 Dec 2026 16:51:28 +0000</pubDate>
-      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
       <title>[NetNovel] 整顿微短剧了，刚看到播主转述平台不让做重生题材视</title>
       <link>https://www.newsmth.net/nForum/article/ShiDa/190340</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/ShiDa/190340</guid>
@@ -959,633 +1591,6 @@
       <author>kixunkao</author>
       <pubDate>Tue, 08 Dec 2026 14:18:49 +0000</pubDate>
       <description><![CDATA[酿下了华人厨师遇害的苦果。<br/>1.25 复制打开抖音，看看【千里不留行的作品】厨师  https://v.douyin.com/2dobM2rqhH0/ qeB:/ 10/31 :2pm R@x.FU]]></description>
-    </item>
-    <item>
-      <title>车水马龙的街道，我独自一人【美美哒！】</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566346</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566346</guid>
-      <author>lele20260212</author>
-      <pubDate>Tue, 08 Dec 2026 14:10:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>万象已经变成特快第二了</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614601</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614601</guid>
-      <author>xiaofeizai</author>
-      <pubDate>Tue, 08 Dec 2026 14:03:12 +0000</pubDate>
-      <description><![CDATA[版务禁了个寂寞<br/>水木的国师怎么那么喜欢讨论时事？<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>夏天的记忆【美美哒！】</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566341</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566341</guid>
-      <author>lele20260212</author>
-      <pubDate>Tue, 08 Dec 2026 13:54:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>今天洗剪吹花了35</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614589</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614589</guid>
-      <author>Missing7</author>
-      <pubDate>Tue, 08 Dec 2026 13:27:04 +0000</pubDate>
-      <description><![CDATA[洗头服务很好，还带按摩肩颈头部，耐丝~]]></description>
-    </item>
-    <item>
-      <title>男人不想结婚却想要孩子</title>
-      <link>https://www.newsmth.net/nForum/article/Age/20420701</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Age/20420701</guid>
-      <author>Missing7</author>
-      <pubDate>Tue, 08 Dec 2026 13:21:01 +0000</pubDate>
-      <description><![CDATA[为什么？那孩子谁来扶养？抚养费怎么出。。。<br/>不想结婚主要是怕女的图财吗？可婚前财产不也是你的吗？怕出彩礼钱还有五金啥的？<br/>纯粹是好奇！]]></description>
-    </item>
-    <item>
-      <title>买了十斤草莓柿子</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614580</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614580</guid>
-      <author>ptlicuzn</author>
-      <pubDate>Tue, 08 Dec 2026 13:20:32 +0000</pubDate>
-      <description><![CDATA[正在吃，味道纯正，太好吃了<br/>是一个中年男人在路边摆摊卖，我让他帮我挑一些，他还挺实诚，看越挑越多<br/>就开始拣绿的，告诉我先吃红的，再吃绿的，十天八天没事<br/>这东西假的太多了]]></description>
-    </item>
-    <item>
-      <title>饶议可能会向11g告状</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1044004</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044004</guid>
-      <author>wkill</author>
-      <pubDate>Tue, 08 Dec 2026 13:18:03 +0000</pubDate>
-      <description><![CDATA[你的女弟子把师叔给封杀了，成何体统！]]></description>
-    </item>
-    <item>
-      <title>在等娃睡沉一点给他剪指甲</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614574</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614574</guid>
-      <author>Missing7</author>
-      <pubDate>Tue, 08 Dec 2026 13:10:34 +0000</pubDate>
-      <description><![CDATA[每次给他剪指甲都很难，拿一下他的手，还没开始剪，他就条件反射缩回来，不剪的话，指甲很长，很容易不小心摔倒碰到整个指甲盖掀掉出血，前阵子就是有个小指头指甲盖全没了，哭的稀里哗啦，留学。。。]]></description>
-    </item>
-    <item>
-      <title>家里养花挺需要时间的</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614573</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614573</guid>
-      <author>antaplus</author>
-      <pubDate>Tue, 08 Dec 2026 13:09:36 +0000</pubDate>
-      <description><![CDATA[我花盆里的大蒜都快干死了。。刚想起来浇水<br/>我小叔家里一院子花<br/>我小叔一个惨退休老头<br/>每天要摆弄一个小时才去上班<br/>我爸羡慕得很，但是他没有小院子<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>绕算哪根葱，有种你获诺奖呀</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1044000</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1044000</guid>
-      <author>nongda</author>
-      <pubDate>Tue, 08 Dec 2026 13:09:36 +0000</pubDate>
-      <description><![CDATA[质疑这，质疑那，哪次也没实锤，年纪不大，自己多做研究得了。]]></description>
-    </item>
-    <item>
-      <title>饶议本来认为颜宁和其他图片误用院士不一样</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043988</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043988</guid>
-      <author>wkill</author>
-      <pubDate>Tue, 08 Dec 2026 12:56:04 +0000</pubDate>
-      <description><![CDATA[没想到颜大姐更不讲武德！]]></description>
-    </item>
-    <item>
-      <title>巨震！中帝收割全世界</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614541</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614541</guid>
-      <author>xiaofeizai</author>
-      <pubDate>Tue, 08 Dec 2026 12:20:37 +0000</pubDate>
-      <description><![CDATA[各位老六<br/>中帝今年贸易顺差超一万亿美元。<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>有些人不会一次沟通把事情说清楚</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/355977</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355977</guid>
-      <author>slowaction</author>
-      <pubDate>Tue, 08 Dec 2026 12:14:30 +0000</pubDate>
-      <description><![CDATA[对方：你前面给的数据有问题<br/>我：什么数据？什么问题？<br/>对方：就你上次给的数据<br/>我根本不知道他说的是什么<br/>我好几天没回复，他也没继续找我]]></description>
-    </item>
-    <item>
-      <title>腾讯怎么这么多单身富婆总监呢</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566327</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566327</guid>
-      <author>adminsb</author>
-      <pubDate>Tue, 08 Dec 2026 12:09:27 +0000</pubDate>
-      <description><![CDATA[家版把我block7d，那边发不了贴<br/>各位图友好自为之吧<br/>--发自 水木拾光(iOS)]]></description>
-    </item>
-    <item>
-      <title>哪部分羊肉最好吃</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783659</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783659</guid>
-      <author>P66</author>
-      <pubDate>Tue, 08 Dec 2026 11:57:11 +0000</pubDate>
-      <description><![CDATA[羊蝎子羊杂羊手把肉<br/>羊鞭]]></description>
-    </item>
-    <item>
-      <title>一个人待着</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566325</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566325</guid>
-      <author>PhoneMan</author>
-      <pubDate>Tue, 08 Dec 2026 11:53:33 +0000</pubDate>
-      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>之前的一个婚礼</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1311118</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1311118</guid>
-      <author>shuhanmoon</author>
-      <pubDate>Tue, 08 Dec 2026 11:39:22 +0000</pubDate>
-      <description><![CDATA[疫情之前<br/>我的一个研究生结婚<br/>我去做证婚人<br/>婚礼上有个环节<br/>主持人问新郎新娘<br/>你以后的任务是<br/>新郎：赚钱养老婆孩子<br/>新娘：生孩子<br/>这应该是个基本套路<br/>现场的时候<br/>新郎说赚钱养老婆孩子<br/>大家都鼓掌<br/>新娘喊生孩子的时候<br/>新娘父母在我旁边<br/>明显愣了一下不高兴<br/>回去的车上<br/>新娘父亲一直唉声叹气<br/>咋这么说<br/>培养这么多年<br/>就知道个这]]></description>
-    </item>
-    <item>
-      <title>北大科研还是符合国际规则的</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043968</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043968</guid>
-      <author>niumiu</author>
-      <pubDate>Tue, 08 Dec 2026 11:36:42 +0000</pubDate>
-      <description><![CDATA[我记得多年前其他名校还允许综述可以复制黏贴的时候，北大已经不允许了]]></description>
-    </item>
-    <item>
-      <title>我记得华盛顿还是哪里的重力加速度就是9.5左右</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043967</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043967</guid>
-      <author>niumiu</author>
-      <pubDate>Tue, 08 Dec 2026 11:35:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>丽丽为啥总贬低女性</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614489</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614489</guid>
-      <author>Missing7</author>
-      <pubDate>Tue, 08 Dec 2026 11:28:04 +0000</pubDate>
-      <description><![CDATA[又去美帝深造过，咋还活在封建社会，思想上！]]></description>
-    </item>
-    <item>
-      <title>抖音刷到</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614482</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614482</guid>
-      <author>Missing7</author>
-      <pubDate>Tue, 08 Dec 2026 11:20:54 +0000</pubDate>
-      <description><![CDATA[男生一家去女生一家送东西订婚，我说咋走路那个男的背影好像我表哥，结果再看，是他儿子订亲，哈哈~<br/>再细看，这个抖音账号是我表嫂的，我压根没她电话微信啥的！]]></description>
-    </item>
-    <item>
-      <title>为啥就盯着一个不放，如果查其他人，人人都会有数据错误吧。</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043959</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043959</guid>
-      <author>popcorners</author>
-      <pubDate>Tue, 08 Dec 2026 11:13:42 +0000</pubDate>
-      <description><![CDATA[成龙大哥当年说了，犯了人人都犯的错误。]]></description>
-    </item>
-    <item>
-      <title>各个学科都一样</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043958</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043958</guid>
-      <author>telangpujing</author>
-      <pubDate>Tue, 08 Dec 2026 11:13:29 +0000</pubDate>
-      <description><![CDATA[90%的人工智能论文都是垃圾]]></description>
-    </item>
-    <item>
-      <title>目前最顶级ai能否判断颜老师是否作弊？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043956</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043956</guid>
-      <author>ximei</author>
-      <pubDate>Tue, 08 Dec 2026 11:12:29 +0000</pubDate>
-      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>11g的论文经不经查呢</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043955</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043955</guid>
-      <author>cxxc</author>
-      <pubDate>Tue, 08 Dec 2026 11:10:23 +0000</pubDate>
-      <description><![CDATA[星星之火可以燎原啊]]></description>
-    </item>
-    <item>
-      <title>nature这样搞会没朋友的</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043948</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043948</guid>
-      <author>vehicle9</author>
-      <pubDate>Tue, 08 Dec 2026 10:55:47 +0000</pubDate>
-      <description><![CDATA[你看science和cell，让人查不出假<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>美女也凶狠</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614443</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614443</guid>
-      <author>gegeblue</author>
-      <pubDate>Tue, 08 Dec 2026 10:27:21 +0000</pubDate>
-      <description><![CDATA[刚才地铁上和一个美女因为抢座发生了争执，真没想到一个看起来温柔端庄的大美女，抢起座来会这么凶狠。她有可能也没想到，一个斯文羸弱的眼镜男，会会为了一个座位斯文扫地吧。<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>巴巴罗萨还能复活吗？</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614441</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614441</guid>
-      <author>meiyou2015</author>
-      <pubDate>Tue, 08 Dec 2026 10:19:55 +0000</pubDate>
-      <description><![CDATA[被oye砍了后凶多吉少，分都是小事，有概率新人化]]></description>
-    </item>
-    <item>
-      <title>jiu被取消在Motorbike版的发文权限</title>
-      <link>https://www.newsmth.net/nForum/article/Motorbike/269504</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Motorbike/269504</guid>
-      <author>deliver</author>
-      <pubDate>Tue, 08 Dec 2026 10:12:23 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>由于 jiu 在 Motorbike 版的 灌水 行为，<br/>被暂时取消在本版的发文权力 1 天。<br/>核心驻版用户:Phaistos<br/>Tue Dec  8 18:12:23 2026]]></description>
-    </item>
-    <item>
-      <title>人可以做到不挑吗？</title>
-      <link>https://www.newsmth.net/nForum/article/Love/6342690</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Love/6342690</guid>
-      <author>yu6018</author>
-      <pubDate>Tue, 08 Dec 2026 10:07:09 +0000</pubDate>
-      <description><![CDATA[比如，找男女朋友，啥人都可以？有没有这种人？]]></description>
-    </item>
-    <item>
-      <title>有不想结婚的女生吗</title>
-      <link>https://www.newsmth.net/nForum/article/Age/20420688</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Age/20420688</guid>
-      <author>yu6018</author>
-      <pubDate>Tue, 08 Dec 2026 10:02:40 +0000</pubDate>
-      <description><![CDATA[我是男的，不结婚，有吗？]]></description>
-    </item>
-    <item>
-      <title>王虹坐公交照片(图)</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043929</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043929</guid>
-      <author>popcorners</author>
-      <pubDate>Tue, 08 Dec 2026 09:55:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>粑粑沙罪不至死</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614424</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614424</guid>
-      <author>antaplus</author>
-      <pubDate>Tue, 08 Dec 2026 09:54:45 +0000</pubDate>
-      <description><![CDATA[关键在于能号召一些人<br/>还有一些忠粉<br/>这样确实不好<br/>影响全水木从思想统一<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>比较是座山</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/355944</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355944</guid>
-      <author>yulinger</author>
-      <pubDate>Tue, 08 Dec 2026 09:37:46 +0000</pubDate>
-      <description><![CDATA[年逾40，工作也有16年了，上周大学同学聚会，回来感慨至今。<br/>大学同学10个人，毕业于某985。毕业后7个人在京，3个回老家省会或者地级市。<br/>在京的7人，进入高校2人，A升教授，B走行政序列，职级很高。C毕业去了央企，目前处级，D在某研究院，也副处了。E进了某央企（jg家属关系），较多时间照顾家里。F去了外企，这十几年外企待遇福利很好。离开外企后去了目前风口行业的创业公司，但人员素质很高，创始人也比较wlb，不卷。G毕业选择去了互联网行业，发展不顺，目前还是基层小主管，互联网这几年越来越不稳。<br/>回老家的3人，2人体制内公务员，H比较受重用，发展不错。I所在岗位极其清闲自在，照顾家庭，富贵闲人。J在地级市的国家电网，已经是中层干部。<br/>十几年前大家起点家境都差不多。只是选择道路不同，目前境遇也不同。]]></description>
-    </item>
-    <item>
-      <title>今晚吃啥</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3614408</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3614408</guid>
-      <author>Missing7</author>
-      <pubDate>Tue, 08 Dec 2026 09:28:46 +0000</pubDate>
-      <description><![CDATA[酸菜鱼＋炸小鱼干＋猪红肠＋清炒小青菜＋白粥＋蒸红薯<br/>实在太热了]]></description>
-    </item>
-    <item>
-      <title>孩子身高管理相关问题（包括生长激素）</title>
-      <link>https://www.newsmth.net/nForum/article/Children/932753581</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932753581</guid>
-      <author>dreamr</author>
-      <pubDate>Tue, 08 Dec 2026 09:28:39 +0000</pubDate>
-      <description><![CDATA[最近突然对这个话题感兴趣，特意抽时间深入研究，希望对版友有帮助。<br/>【孩子遗传靶身高计算方式】<br/>男孩：（父亲身高 + 母亲身高）/ 2 + 6.5<br/>女孩：（父亲身高 + 母亲身高）/ 2 - 6.5<br/>这只是一个比较粗略的估算方式，实际上也会受到父母上一代的影响；简单说，假设两个孩子A和B父母平均身高一样，但是A的爷爷奶奶外公外婆平均身高显著高于B，则A成年期望身高也会高于B。<br/>【矮小症的定义】<br/>孩子身高 &lt; 同年龄同性别儿童平均身高第3百分位（P3）；<br/>矮小症对应成年身高为：男 &lt; 159cm，女 &lt; 149cm；<br/>男生成年身高160cm，女生成年身高150cm，虽然在世俗标准中属于矮个，但是在医学上都在正常范围之内。<br/>注意：达不到矮小症标准的孩子，如果采用生长激素治疗，医保报销很难审核通过！这方面各地的标准存在差异。<br/>【什么情况下需要带孩子挂内分泌号】<br/>1. 绝对身高达到矮小症标准。<br/>2. 相对生长速度明显减慢：<br/>- ＜3 岁：年增长＜7 cm<br/>- 3 岁～青春期前：年增长＜5 cm<br/>- 青春期：年增长＜6 cm<br/>3. 生长曲线持续向下跨百分位线（连续掉档）。<br/>4. 生长曲线对应成年身高明显低于遗传靶身高。<br/>【生长迟缓可能的原因】<br/>1.遗传：家族性矮小、体质性青春期延迟（晚长）、基因疾病（特纳综合征、软骨发育不全等）；<br/>2.内分泌：生长激素缺乏/抵抗、甲减、性早熟、胰岛素抵抗等；<br/>3.营养不良：包括基础营养、矿物质、维生素、蛋白等摄入不足，也由消化道疾病引起；<br/>4.其它：睡眠不足、长期压力过大，各种慢性疾病；<br/>【身高生长链路】<br/>如下任何一个环节出问题都可能引起生长迟缓：<br/>下丘脑 -&gt; 垂体 -&gt; 生长激素(GH) -&gt; 肝脏生成IGF-1(生长因子) -&gt; 软骨板增殖 -&gt; 长高<br/>真正核心的指标是IGF-1，它的高低会直接影响生长速度，而生长激素GH 只是间接影响。<br/>如果把长高比作盖房子，那么GH 可以看成包工头，IGF-1 才是真正一线干活的建筑工人，各种营养物质相当于建筑材料。<br/>【生长激素治疗】<br/>生长激素不是神药，存在一些严格禁用的情形，如骨骺已经闭合、有肿瘤史、胰岛素抵抗&amp;糖尿病，以及其它严重疾病；<br/>排除疾病因素之外，内分泌医生往往会优先推荐采用补充营养、改善睡眠、纵向运动等绿色增高方式。<br/>三甲医院的医生通常非常保守，达到或接近矮小标准也是必要条件之一。<br/>私立医院的部分医生比较激进，排除多数慢性疾病之后，只要家长有增高意愿便会推荐打针。<br/>在这一步家长需要有自己的判断，不可不听，也不可全听。<br/>【生长激素激发试验】<br/>该试验阳性，多数地区是医保报销的必要条件，但试验本身误差并不小：<br/>- 假阳性（假阳性结果）：孩子本身垂体 GH 分泌正常，但激发试验峰值偏低，容易被误判为 GHD。<br/>- 假阴性（假阴性结果）：孩子确实存在 GH 轴缺陷（比如脉冲分泌不足、部分缺…]]></description>
-    </item>
-    <item>
-      <title>最近30年，套取科研经费的老师的比例大概有多少？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043913</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043913</guid>
-      <author>wonuvy</author>
-      <pubDate>Tue, 08 Dec 2026 09:25:47 +0000</pubDate>
-      <description><![CDATA[90%有吗？]]></description>
-    </item>
-    <item>
-      <title>不能光喷最善良的一个，避免彻底黑化了，走向另一边，正中下怀</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043904</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043904</guid>
-      <author>popcorners</author>
-      <pubDate>Tue, 08 Dec 2026 09:17:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>我艹，现在还有人在喷颜妹子？？？你们是不是失忆了？？？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043899</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043899</guid>
-      <author>javax</author>
-      <pubDate>Tue, 08 Dec 2026 09:13:59 +0000</pubDate>
-      <description><![CDATA[后人写史，绝对是要比对施的评价高]]></description>
-    </item>
-    <item>
-      <title>吴彦祖台词：我挣够3000万就收手。</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043891</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043891</guid>
-      <author>popcorners</author>
-      <pubDate>Tue, 08 Dec 2026 09:04:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>张一鸣看起来挺木讷的一个人，怎么搞娱乐这么厉害？</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/355927</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355927</guid>
-      <author>fafe</author>
-      <pubDate>Tue, 08 Dec 2026 08:49:01 +0000</pubDate>
-      <description><![CDATA[其他的就不说了<br/>当年的内涵段子也很成功啊，也是他一手孵化出来的<br/>他是不是闷骚型啊？<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>终于能到海边走走</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/194937</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194937</guid>
-      <author>yulin2</author>
-      <pubDate>Tue, 08 Dec 2026 08:04:36 +0000</pubDate>
-      <description><![CDATA[惊涛拍岸<br/>狂涛怒涛也可以<br/>有十几只海鸥倒是挺活跃<br/>在浪里穿梭<br/>有一只喜欢高空盘旋<br/>有一个挺有型的爸爸，带着一个六七岁的男孩，在看浪；一会儿他俩又在风里玩闹起来<br/>天气预报显示1℃，5级北风<br/>我戴着前男友送的凝夜紫兔毛围领<br/>还挺暖和的<br/>走到尽头，又有三四只海鸥在半空来回滑翔，看上去还挺悠游的<br/>因为风大，不能听歌或者听故事<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>小红书上看到华为的薪酬制度要改革了</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/355895</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355895</guid>
-      <author>Opzz</author>
-      <pubDate>Tue, 08 Dec 2026 07:45:12 +0000</pubDate>
-      <description><![CDATA[说是向一线员工倾斜，降低esop虚拟股的分红率，有内部人士给介绍一下]]></description>
-    </item>
-    <item>
-      <title>郫县豆瓣哪家好?</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783650</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783650</guid>
-      <author>xxfog</author>
-      <pubDate>Tue, 08 Dec 2026 07:43:15 +0000</pubDate>
-      <description><![CDATA[rt]]></description>
-    </item>
-    <item>
-      <title>豆包对YN的回答：针对这个问题我无法为你提供相应解答。</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043858</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043858</guid>
-      <author>feiyiyi</author>
-      <pubDate>Tue, 08 Dec 2026 07:40:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>上面明显不让讨论，换话题吧</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043856</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043856</guid>
-      <author>feiyiyi</author>
-      <pubDate>Tue, 08 Dec 2026 07:36:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>我也发几张吧</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566276</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566276</guid>
-      <author>kimkilyer</author>
-      <pubDate>Tue, 08 Dec 2026 07:20:30 +0000</pubDate>
-      <description><![CDATA[嗯，我不认识的，真实的图]]></description>
-    </item>
-    <item>
-      <title>饶议科学被封了！！！看来院士的地位真的不能撼动。</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043848</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043848</guid>
-      <author>Vexxx</author>
-      <pubDate>Tue, 08 Dec 2026 07:18:59 +0000</pubDate>
-      <description><![CDATA[目前暂时还是要维持学术界的稳定，刑不能上院士，否则影响国际观瞻。]]></description>
-    </item>
-    <item>
-      <title>送别~</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/194935</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194935</guid>
-      <author>bearbear</author>
-      <pubDate>Tue, 08 Dec 2026 07:11:14 +0000</pubDate>
-      <description><![CDATA[雪后空气清冽 阳光照着很暖<br/>一晃12年 那天也是这样<br/>暖洋洋的清冽冬日<br/>病房在新楼5层 阳光满屋<br/>坐着小马扎在妈妈床边<br/>一直在耍贫取乐<br/>主治医生找我出去<br/>关上门在走廊走远几步<br/>小声和我说 办出院吧 再治疗下去。。。<br/>等回病房 妈妈已经坐了起来<br/>说太阳可真好 咱回家吧  有一个多月了吧<br/>到家妈妈一直半靠在床上 看着院子说<br/>还是家里敞亮阿 再也不去医院了<br/>母女俩说说笑笑<br/>问她想吃啥 她说想大麻花了 都闻到芝麻香味了<br/>打车去了超市门脸 买了一袋子<br/>依偎在她身边 掰着吃了一大根<br/>又嘱咐我打开她的栗红大木箱<br/>说她想穿那件茄花色毛衣<br/>我翻了翻 神秘的大木箱就是一些日常衣物<br/>我打趣她 你也没啥压箱宝贝传给我<br/>她说 有阿 我的白大褂你穿着正合适<br/>你姥姥姥爷走的时候我穿过<br/>还有你哥的一件<br/>怔了一下 想起妈妈其实是有传家宝的<br/>小时候的玩具就是那种蓝绿粉红的凤冠霞帔<br/>还有叮叮当当的各种银元铜钱<br/>玩着玩着都就不见了<br/>4点半多 天刚刚擦黑<br/>妈妈说着说着 说话慢了<br/>我握着她的手 喊妈<br/>眼睛半睁着 没有声音了<br/>给她合上眼睛 看见她的眼泪滑了下来<br/>只有一滴<br/>生于1950.5.23<br/>终于2014.12.5<br/>少年时流行过 李春波的小芳<br/>两条辫子粗又长<br/>妈妈有张黑白上彩的老照片<br/>白皙粉红的脸庞两条麻花辫拢在胸前<br/>妈妈名字里也有芳]]></description>
-    </item>
-    <item>
-      <title>逛古城</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566267</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566267</guid>
-      <author>gxfu</author>
-      <pubDate>Tue, 08 Dec 2026 07:03:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>西双版纳</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566259</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566259</guid>
-      <author>gxfu</author>
-      <pubDate>Tue, 08 Dec 2026 06:43:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>喜欢这身材吗</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/566258</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/566258</guid>
-      <author>gxfu</author>
-      <pubDate>Tue, 08 Dec 2026 06:38:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>每次看天气预报app都顺便把老家的看看</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/194923</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194923</guid>
-      <author>malern88</author>
-      <pubDate>Tue, 08 Dec 2026 04:50:17 +0000</pubDate>
-      <description><![CDATA[不知道你们有没有这个习惯，看完没有刮风下雨下雪的心理就很踏实，一旦有下雨下雪的都给爸妈打个电话，嘱咐他们提前买点菜次出门。]]></description>
-    </item>
-    <item>
-      <title>信董宇辉和武志红，我时刻有点担心，这样的队友</title>
-      <link>https://www.newsmth.net/nForum/article/Love/6342682</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Love/6342682</guid>
-      <author>renshen666</author>
-      <pubDate>Tue, 08 Dec 2026 04:29:50 +0000</pubDate>
-      <description><![CDATA[如题<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>还有四年，</title>
-      <link>https://www.newsmth.net/nForum/article/Tooooold/526593</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/526593</guid>
-      <author>benenyou</author>
-      <pubDate>Tue, 08 Dec 2026 04:22:12 +0000</pubDate>
-      <description><![CDATA[还有四年退休。退休就有时间陪你们玩了。<br/>不过水木真是越来越不好玩了！也没有其它好玩的去处。]]></description>
-    </item>
-    <item>
-      <title>高频词</title>
-      <link>https://www.newsmth.net/nForum/article/Tooooold/526590</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/526590</guid>
-      <author>fushia</author>
-      <pubDate>Tue, 08 Dec 2026 04:21:33 +0000</pubDate>
-      <description><![CDATA[为什么有的人会经常提一些他们以前提到过的东西呢？比如五代机、deepdream、吃撑了、三只脚的蛤蟆……<br/>如果这些反复出现的词语算作是一个人的高频词，那这些高频词的背后，又都是什么呢？是私人史诗，还是困境叙事？是压抑释放，还是温柔怀旧？<br/>这一套或两套由高频词组成的编码系统因什么而形成呢？<br/>如今ai也可以帮我们统计高频词了。<br/>为了给ai留一些分析记录，不妨在互联网上多嘴几句，如果有一阶段连续的灌水或书写，有一天，你回头看时，会统计出自己精神轨迹的变化路线图。<br/>我希望我的是一个迷宫的地图。<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>[鹊桥·征男友女友] 42离未育 女征男</title>
-      <link>https://www.newsmth.net/nForum/article/PieLove/2958450</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/PieLove/2958450</guid>
-      <author>鹊桥·征男友女友</author>
-      <pubDate>Tue, 08 Dec 2026 04:16:07 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/PieLove_2958450.jpg?v=" alt="" /><br/>42离未育 女征男]]></description>
-    </item>
-    <item>
-      <title>[汽车世界] 计划购入E300L了</title>
-      <link>https://www.newsmth.net/nForum/article/AutoWorld/1945355368</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/AutoWorld/1945355368</guid>
-      <author>汽车世界</author>
-      <pubDate>Tue, 08 Dec 2026 04:16:07 +0000</pubDate>
-      <description><![CDATA[<img src="https://static.mysmth.net/nForum/img/hotpic/AutoWorld_1945355368.jpg?v=" alt="" /><br/>计划购入E300L了]]></description>
-    </item>
-    <item>
-      <title>跟富二代聊天</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3613842</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3613842</guid>
-      <author>antaplus</author>
-      <pubDate>Tue, 08 Dec 2026 04:12:04 +0000</pubDate>
-      <description><![CDATA[初中同学<br/>体制内<br/>他爸以前有几个幼儿园<br/>后来被公家收购了<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>为啥造假的论文能发在ns上，审稿人眼瞎？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043739</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043739</guid>
-      <author>abcdman</author>
-      <pubDate>Tue, 08 Dec 2026 04:11:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>人还是最好少搞点团团伙伙</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3613824</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3613824</guid>
-      <author>antaplus</author>
-      <pubDate>Tue, 08 Dec 2026 04:05:08 +0000</pubDate>
-      <description><![CDATA[来点五湖四海<br/>少整些什么同门老乡之类的小圈子<br/>籍籍无名算逑<br/>如果有一天翻车 那才算是出大事了<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>老登段永平语言码农药丸</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/355833</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355833</guid>
-      <author>Crusade</author>
-      <pubDate>Tue, 08 Dec 2026 03:58:26 +0000</pubDate>
-      <description><![CDATA[12月7日，段永平在回复一位自称“半年没写代码了”的网友时表示：“现在还写什么代码啊？Claude已经写了99%的代码了，码农的工作大概是没了啊。”]]></description>
-    </item>
-    <item>
-      <title>粑粑此次被封禁严重程度堪比郑爽赵薇黄海波</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3613802</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3613802</guid>
-      <author>antaplus</author>
-      <pubDate>Tue, 08 Dec 2026 03:56:23 +0000</pubDate>
-      <description><![CDATA[全网<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>鲁迅幸好不做科研啊，血管都乱画</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043721</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043721</guid>
-      <author>huhxy</author>
-      <pubDate>Tue, 08 Dec 2026 03:51:37 +0000</pubDate>
-      <description><![CDATA[被藤野批评，还觉得不以为然，因为他画的更好看，而且，真的位置在哪里，他一清二楚。<br/>这不就是美化数据、图片被抓然后狡辩吗？]]></description>
-    </item>
-    <item>
-      <title>好渴望有个孩子</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3613778</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3613778</guid>
-      <author>xiaofeizai</author>
-      <pubDate>Tue, 08 Dec 2026 03:48:30 +0000</pubDate>
-      <description><![CDATA[在抖音就爱刷小孩子的视屏。孩子好可爱。<br/>为自己而活，真的没意思。<br/>为孩子而活，才有动力。<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>贵版版宠被清零了啊</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3613756</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3613756</guid>
-      <author>chzhang7901</author>
-      <pubDate>Tue, 08 Dec 2026 03:43:08 +0000</pubDate>
-      <description><![CDATA[粑粑同志永垂不起<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>也不知道饶老师这几天心情怎么样</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043709</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043709</guid>
-      <author>lanhuijiayou</author>
-      <pubDate>Tue, 08 Dec 2026 03:37:04 +0000</pubDate>
-      <description><![CDATA[会不会气炸了？以后说话更隐晦才行。]]></description>
-    </item>
-    <item>
-      <title>估计这次还是雷声大雨点小</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043701</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043701</guid>
-      <author>mmcdxx</author>
-      <pubDate>Tue, 08 Dec 2026 03:27:19 +0000</pubDate>
-      <description><![CDATA[科研造假的追究，跟医疗反腐一样，最后不了了之。]]></description>
-    </item>
-    <item>
-      <title>比较健康的外卖</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783628</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783628</guid>
-      <author>lioncat7</author>
-      <pubDate>Tue, 08 Dec 2026 03:12:54 +0000</pubDate>
-      <description><![CDATA[最近很喜欢点涮羊肉 送过来很热 感觉也没啥科技与狠活 也不怕衣服上沾染味道]]></description>
-    </item>
-    <item>
-      <title>餐饮业不行了？学校周边的餐馆针对本校师生8折到85折优惠</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043684</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043684</guid>
-      <author>babu2015</author>
-      <pubDate>Tue, 08 Dec 2026 03:07:17 +0000</pubDate>
-      <description><![CDATA[出示校园卡]]></description>
-    </item>
-    <item>
-      <title>抢</title>
-      <link>https://www.newsmth.net/nForum/article/Bull/3613713</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Bull/3613713</guid>
-      <author>zhaodaliang</author>
-      <pubDate>Tue, 08 Dec 2026 03:02:24 +0000</pubDate>
-      <description><![CDATA[个小整]]></description>
-    </item>
-    <item>
-      <title>找老公结果找了个儿子，我的前班花人生毁了</title>
-      <link>https://www.newsmth.net/nForum/article/Love/6342680</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Love/6342680</guid>
-      <author>renshen666</author>
-      <pubDate>Tue, 08 Dec 2026 02:57:59 +0000</pubDate>
-      <description><![CDATA[高中时候的女神，快 40 了还没找到男朋友。最近相处了个男朋友，吃她的、喝她的、住她的，还要承担别人的开支，人家说她就是养了个儿子。<br/>问她为什么不早点分手，她说，她以为他能赚钱。<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>当年颜老师和阎老师的事情是真的吗？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043661</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043661</guid>
-      <author>LucaToni</author>
-      <pubDate>Tue, 08 Dec 2026 02:49:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>误测出重力加速度是9.5咋办</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043660</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043660</guid>
-      <author>amaoadiao</author>
-      <pubDate>Tue, 08 Dec 2026 02:48:54 +0000</pubDate>
-      <description><![CDATA[假如，在做一篇文章时，其中有一个数据是要测重力加速度。我自己测出来多次取均值是 9.5，但实际上大家都知道是 9.8。<br/>如果我报 9.5 就会给别人造成误导，所以就把那些垃圾点去掉，改成 9.8<br/>这个合不合理呢？<br/>颜宁其实做的就是这个，也谈不上多恶劣，这跟那种无中生有的造假，并不是一回事<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>要不要阻止老公辞职？</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/355798</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/355798</guid>
-      <author>fantast01</author>
-      <pubDate>Tue, 08 Dec 2026 02:43:01 +0000</pubDate>
-      <description><![CDATA[48周岁，央企研究院正高三级，技术专家，这几年工作环境越来越恶劣，他心态不好，说干得不爽，但是好歹钱并没有太少他的，待遇在我们二线城市算可以的。他非要今年年底拿了年终奖后就辞职。<br/>孩子还在读私立初中，成绩还不错，应该不考虑国外大学。我工作稳定，无房贷。这种情况要不要阻止他辞职？<br/>家庭存款没有多少，但只要老公不乱花，也够管到老。他从年轻的时候就心态一直不好，容易失眠。<br/>没有同事关系问题，没有裁员压力，就是单纯嫌事情多，管的很多事情是他不懂或者不想管的，他觉得责任大。]]></description>
-    </item>
-    <item>
-      <title>受贿数额特别巨大，水利部原党组成员、副部长田学斌被公诉</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043655</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043655</guid>
-      <author>HLWJSJ</author>
-      <pubDate>Tue, 08 Dec 2026 02:39:49 +0000</pubDate>
-      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>买了一个华为电视</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/194907</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Memory/194907</guid>
-      <author>fuyzql</author>
-      <pubDate>Tue, 08 Dec 2026 02:35:27 +0000</pubDate>
-      <description><![CDATA[43英寸<br/>才1800元rmb<br/>个人非常喜欢华为啊<br/>他让大家都过上了性价比极高的生活<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>正经科学家谁追星啊？不都忙着申经费发论文呢吗？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043649</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043649</guid>
-      <author>kbswkj</author>
-      <pubDate>Tue, 08 Dec 2026 02:26:45 +0000</pubDate>
-      <description><![CDATA[八婆既视感的科学家还真没见过几个，看她以往发言也好像病得不轻，别说科学家的样子，感觉都不像正经博士<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>彦女士的回应堪比西贝贾国龙</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043646</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043646</guid>
-      <author>kbswkj</author>
-      <pubDate>Tue, 08 Dec 2026 02:20:33 +0000</pubDate>
-      <description><![CDATA[彦女士估计最后也要步西贝后尘……树倒猢狲散<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>看了下，YN的数据处理肯定算学术不端了</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1043645</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1043645</guid>
-      <author>FiftyCent</author>
-      <pubDate>Tue, 08 Dec 2026 02:20:18 +0000</pubDate>
-      <description><![CDATA[但是，这种程度的学术不端，在当下的科研体系下，应该算清流了。]]></description>
     </item>
   </channel>
 </rss>
