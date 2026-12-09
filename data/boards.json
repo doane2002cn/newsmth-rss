@@ -311,6 +311,7 @@
   "SecondBook": "二手图书市场",
   "SecondComputer": "二手电脑市场",
   "SecondDigi": "二手数码产品",
+  "SecondMarket": "二手市场主版",
   "Shaanxi": "三秦大地·陕西",
   "Shandong": "齐鲁大地·山东",
   "Shanghai": "上海滩",
@@ -384,5 +385,5 @@
   "Zhejiang": "诗画之江·浙江",
   "ZuFang": "中介租房"
  },
- "generated": "2026-12-04T09:35:35+00:00"
+ "generated": "2026-12-09T05:31:45+00:00"
 }
