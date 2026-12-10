@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Children</link>
     <description>孩子（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:37:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:25:55 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/children.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>北京的初中生都是几点睡觉？</title>
+      <link>https://www.newsmth.net/nForum/article/Children/932753587</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932753587</guid>
+      <author>ph0632</author>
+      <pubDate>Thu, 10 Dec 2026 07:54:43 +0000</pubDate>
+      <description><![CDATA[自己家的晚上10点30睡，今天和同事聊天，一个11点，一个1点，感觉自家的孩子还有空间，大家都几点让孩子睡觉？]]></description>
+    </item>
     <item>
       <title>孩子身高管理相关问题（包括生长激素）</title>
       <link>https://www.newsmth.net/nForum/article/Children/932753581</link>
@@ -396,14 +404,6 @@
       <author>binling</author>
       <pubDate>Thu, 24 Sep 2026 05:11:40 +0000</pubDate>
       <description><![CDATA[带娃看动物还有别的什么选择吗？简单看看]]></description>
-    </item>
-    <item>
-      <title>luomiaoyin被取消在Children版的发文权限</title>
-      <link>https://www.newsmth.net/nForum/article/Children/932752630</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932752630</guid>
-      <author>deliver</author>
-      <pubDate>Tue, 22 Sep 2026 15:20:12 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>由于 luomiaoyin 在 Children 版的 未经许可的版面商业行为 行为，<br/>被暂时取消在本版的发文权力 14 天。<br/>版主:Le<br/>Tue Sep 22 23:20:12 2026]]></description>
     </item>
   </channel>
 </rss>
