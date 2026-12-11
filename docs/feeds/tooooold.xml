@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Tooooold</link>
     <description>五十知天命（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:16:58 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/tooooold.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如何夸人</title>
+      <link>https://www.newsmth.net/nForum/article/Tooooold/526745</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/526745</guid>
+      <author>hongyan2022</author>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+      <description><![CDATA[“好基因”]]></description>
+    </item>
     <item>
       <title>很多老人家里都有老人味儿</title>
       <link>https://www.newsmth.net/nForum/article/Tooooold/526678</link>
@@ -395,14 +403,6 @@
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/525091</guid>
       <author>tianxiemm</author>
       <pubDate>Sun, 08 Nov 2026 09:01:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>悄悄问下</title>
-      <link>https://www.newsmth.net/nForum/article/Tooooold/525072</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/525072</guid>
-      <author>xheliu</author>
-      <pubDate>Sat, 07 Nov 2026 08:51:53 +0000</pubDate>
-      <description><![CDATA[特快是上不了吗？我这干脆进不去了。<br/>还是本人被踢出来了。<br/>良民一个，感觉不至于被拖出来了。<br/>吼吼。]]></description>
     </item>
   </channel>
 </rss>
