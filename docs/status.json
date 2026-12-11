@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 17:25:55 +0800",
+  "generated": "2026-12-11 13:47:15 +0800",
   "banned": false,
   "sources": [
     {
@@ -168,7 +168,7 @@
       "key": "motss",
       "name": "自由左岸",
       "count": 25,
-      "status": "更新 +20"
+      "status": "304 未变化"
     },
     {
       "key": "older",
@@ -228,13 +228,13 @@
       "key": "wine",
       "name": "葡萄酒",
       "count": 25,
-      "status": "更新 +20"
+      "status": "304 未变化"
     },
     {
       "key": "woodenart",
       "name": "木艺",
       "count": 24,
-      "status": "更新 +20"
+      "status": "304 未变化"
     },
     {
       "key": "workinglife",
