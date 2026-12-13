@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Food</link>
     <description>我爱吃，我想吃（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:41:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:57:10 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/food.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>今天吃外卖</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1783986</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783986</guid>
+      <author>MKV</author>
+      <pubDate>Sun, 13 Dec 2026 05:49:07 +0000</pubDate>
+      <description><![CDATA[原打算堂食，排队人太多，又下雨，改外卖了<br/>觉得可以]]></description>
+    </item>
+    <item>
+      <title>羊肉抓饭</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1783985</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783985</guid>
+      <author>libero</author>
+      <pubDate>Sun, 13 Dec 2026 03:35:50 +0000</pubDate>
+      <description><![CDATA[一点盐和孜然就很美味了]]></description>
+    </item>
     <item>
       <title>北京有哪些好吃的饭馆</title>
       <link>https://www.newsmth.net/nForum/article/Food/1783969</link>
@@ -386,22 +402,6 @@
       <author>sleepless2</author>
       <pubDate>Fri, 27 Nov 2026 07:44:58 +0000</pubDate>
       <description><![CDATA[我在西交读研时候吃到的。后来我回到老家西安石油。发现那里开了一家分店。大家说呢。]]></description>
-    </item>
-    <item>
-      <title>山姆买的花生油</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783011</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783011</guid>
-      <author>TexasPotato</author>
-      <pubDate>Thu, 26 Nov 2026 23:24:36 +0000</pubDate>
-      <description><![CDATA[山姆的花生油下有且只有一个评论，“一点香味都没有，但确实便宜”。昨天我也买了一桶，确实一点香味都没有，豆包说不应该，如果没有香味的话，是因为频繁地接触空气，但我买的是新的呀，不知道别的花生油有没有香味]]></description>
-    </item>
-    <item>
-      <title>普丁：这次吃中国菜真特么吃爽了啊</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1782997</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1782997</guid>
-      <author>ximei</author>
-      <pubDate>Thu, 26 Nov 2026 11:23:12 +0000</pubDate>
-      <description><![CDATA[按惯例，餐食多半有专门团队另行安排，酒店这边只需要保障住宿和西式简餐就行。<br/>结果随行团队主动开口了，原话很简单：“他喜欢中国菜。 ”<br/>他点名的菜有三道：<br/>鲜沙姜焗闽东大黄鱼，沙姜提香不抢鱼鲜；<br/>玫瑰醋汁膏蟹蒸肉饼，酸甜压腻，一层层叠上去；<br/>红烧牛坑腩，炖到软烂，肉香厚。<br/>这三道都是老派的潮粤做法，不花哨，靠火候说话。<br/>真正有意思的在后面。<br/>欧国清提到，酒店还上了卤水猪脚和猪耳朵，“他吃完之后第二天又特意点了”。 反复点的还有大黄鱼和膏蟹蒸肉饼，最后一部分直接打包上了飞机。]]></description>
     </item>
   </channel>
 </rss>
