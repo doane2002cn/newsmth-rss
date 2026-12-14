@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Shuibuzhao</link>
     <description>失眠（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:20:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:52:37 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/shuibuzhao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>天还是没亮啊</title>
+      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59768</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59768</guid>
+      <author>YYW</author>
+      <pubDate>Sun, 13 Dec 2026 21:37:30 +0000</pubDate>
+      <description><![CDATA[躺了很久，躺不住了起来用电脑，感觉又过了很久了，但是还不到6点]]></description>
+    </item>
     <item>
       <title>循环午明天3850带领我大亏党共同富裕</title>
       <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59767</link>
@@ -398,14 +406,6 @@
       <author>Bolitengteng</author>
       <pubDate>Thu, 10 Sep 2026 00:01:30 +0000</pubDate>
       <description><![CDATA[热帖有份！]]></description>
-    </item>
-    <item>
-      <title>失眠，打瘦波</title>
-      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59172</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59172</guid>
-      <author>lao7</author>
-      <pubDate>Tue, 08 Sep 2026 12:34:28 +0000</pubDate>
-      <description><![CDATA[失眠和亏钱是一种信仰]]></description>
     </item>
   </channel>
 </rss>

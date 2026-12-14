@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:20:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:52:37 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>今天天气预报有小雪</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250776</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250776</guid>
+      <author>newluna81</author>
+      <pubDate>Sun, 13 Dec 2026 23:39:07 +0000</pubDate>
+      <description><![CDATA[不知会不会下雪呢]]></description>
+    </item>
     <item>
       <title>黯然销魂西红柿炒鸡蛋</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250775</link>
@@ -398,14 +406,6 @@
       <author>Yonoyan</author>
       <pubDate>Mon, 09 Nov 2026 09:05:39 +0000</pubDate>
       <description><![CDATA[太值得开心了~~~<br/>三年的年卡还有一年，几十节私教课，以为要打水漂了。<br/>现在场馆重新设计了，器材全部换新了，着实是意外惊喜了。]]></description>
-    </item>
-    <item>
-      <title>刚出锅的葱油烧饼！</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250434</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250434</guid>
-      <author>xiaoxingyun8</author>
-      <pubDate>Mon, 09 Nov 2026 09:02:03 +0000</pubDate>
-      <description><![CDATA[可太香了！麦香味！]]></description>
     </item>
   </channel>
 </rss>
