@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Food</link>
     <description>我爱吃，我想吃（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:59:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:54:48 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/food.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>是舌尖上的中国</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784119</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1784119</guid>
+      <author>amaoadiao</author>
+      <pubDate>Wed, 16 Dec 2026 03:21:13 +0000</pubDate>
+      <description><![CDATA[是病死猪肉，是甲醛白菜，是淋巴肉，是瘦肉精，是地沟油，是毒大米，是镉超标，是工业明胶，是苏丹红，是三聚氰胺，是皮革奶，是硫磺熏姜，是僵尸肉，是回收火锅油，是过期食品翻新，是注水牛肉，是工业盐腌菜，是双氧水凤爪，是农药超标，是抗生素超标，是重金属超标，是假有机，是预制菜，是黑作坊，是食品添加剂，是职业打假人，是315晚会，是油罐车混装食用油，是民以食为天，是舌尖上的中国。]]></description>
+    </item>
     <item>
       <title>猪舌和猪肝，哪个更好吃？</title>
       <link>https://www.newsmth.net/nForum/article/Food/1784110</link>
@@ -394,14 +402,6 @@
       <author>deliver</author>
       <pubDate>Tue, 01 Dec 2026 08:08:18 +0000</pubDate>
       <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 107510  ↑7510<br/>[原因]: 本期版面积分考核(202611) 版面积分已达“积分帽”100000]]></description>
-    </item>
-    <item>
-      <title>版面积分变更记录</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783403</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783403</guid>
-      <author>deliver</author>
-      <pubDate>Tue, 01 Dec 2026 08:08:18 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   107976 -&gt; 100000  ↓7976<br/>[原因]: 超帽调整]]></description>
     </item>
   </channel>
 </rss>
