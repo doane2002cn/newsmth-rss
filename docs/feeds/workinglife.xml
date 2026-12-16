@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:58:46 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>昨天看了一个视频，有人就用一句话让chatgpt 6.3 astra做个游戏</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/358162</link>
+      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/358162</guid>
+      <author>meirenai</author>
+      <pubDate>Wed, 16 Dec 2026 23:58:14 +0000</pubDate>
+      <description><![CDATA[AI用了两个半小时做了个完整的游戏，甚至可以直接上steam，用人工一个月估计都搞不定]]></description>
+    </item>
     <item>
       <title>年终总结</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/358144</link>
@@ -17,7 +25,7 @@
       <description><![CDATA[1、今年年初立下的目标，换房、换车、回北京。<br/>2、年过40，近俩年一直工作漂泊，还一度为了谋生去了外地，直到今年上半年才入职了北京一家大型企业，总算又回来了，年薪70，比以前少了很多，而且业务发展也很艰难。<br/>3、21年高点买的900万的房子，今年650出手，一天没住，又添了300多万才换到了三居，家庭储蓄又回到了解放前。房子亏掉的钱至少可以保证我们一家在北京体面的生活五六年，可惜没有偏财命。<br/>4、车本来想换，但牌照还在朋友手里，推到明年吧，早些年买的奔驰也花了近50万，现在大概也就值个七八万了。再换车一定控制在40以内。<br/>5、年初最重要的俩个目标都达成了，现在虽然还有诸多不如意的地方，但回头看，确实轻舟已过万重山。]]></description>
     </item>
     <item>
-      <title>离开体制内去创业公司？12条判断清单</title>
+      <title>【实战心得】离开体制内去创业公司？12条判断清单</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/358129</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/358129</guid>
       <author>dell0356</author>
@@ -389,14 +397,6 @@
       <author>slimcan</author>
       <pubDate>Mon, 14 Dec 2026 00:52:49 +0000</pubDate>
       <description><![CDATA[--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>大龄码农还是死磕考一个证</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/357213</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/357213</guid>
-      <author>jake2028123</author>
-      <pubDate>Sun, 13 Dec 2026 14:31:48 +0000</pubDate>
-      <description><![CDATA[或者评个职称<br/>考一个一建啥的<br/>电气啥的<br/>有了证，可以来土木工程行业央国企养老躺平]]></description>
     </item>
   </channel>
 </rss>
