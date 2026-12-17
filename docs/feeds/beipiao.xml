@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Beipiao</link>
     <description>北漂生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:53:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:42:01 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/beipiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>北漂生活</title>
+      <link>https://www.newsmth.net/nForum/article/Beipiao/126535</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Beipiao/126535</guid>
+      <author>allenwish</author>
+      <pubDate>Thu, 17 Dec 2026 12:59:17 +0000</pubDate>
+      <description><![CDATA[钱小样探出车窗外，大声呼喊着，北京我来了。这个镜头里的呼喊也带给我深深的呼喊，当我真的踏上去北京的飞机，当我在天安门广场留了影，看着五星红旗飘扬在空中，不由的感叹天安门原来这么宽阔，长安街原来这么宽阔，一切]]></description>
+    </item>
     <item>
       <title>北漂的终点</title>
       <link>https://www.newsmth.net/nForum/article/Beipiao/126534</link>
@@ -399,14 +407,6 @@
       <author>deliver</author>
       <pubDate>Mon, 01 Jun 2026 12:21:40 +0000</pubDate>
       <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   101905 -&gt; 100000  ↓1905<br/>[原因]: 超帽调整]]></description>
-    </item>
-    <item>
-      <title>中美对话版上竟然毫无讨论</title>
-      <link>https://www.newsmth.net/nForum/article/Beipiao/126257</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Beipiao/126257</guid>
-      <author>ltuse</author>
-      <pubDate>Thu, 14 May 2026 05:35:58 +0000</pubDate>
-      <description><![CDATA[rt]]></description>
     </item>
   </channel>
 </rss>

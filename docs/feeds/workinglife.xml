@@ -5,9 +5,24 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:53:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:42:01 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>anthropic大佬劝大家多睡觉：明年AI冲击是今年十倍！</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/358311</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/358311</guid>
+      <author>popcorners</author>
+      <pubDate>Thu, 17 Dec 2026 13:16:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>来错地方了吗？没有看到几个总结</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/358310</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/358310</guid>
+      <author>stockjack</author>
+      <pubDate>Thu, 17 Dec 2026 13:11:52 +0000</pubDate>
+      <description><![CDATA[还没有到时候？]]></description>
+    </item>
     <item>
       <title>是不是那些知识贩卖机活的好好的</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/358305</link>
@@ -380,21 +395,6 @@
       <author>iloveanfield</author>
       <pubDate>Wed, 16 Dec 2026 00:42:54 +0000</pubDate>
       <description><![CDATA[～～～当然不能真～动手，吃亏。骂他她？不搭理他她？]]></description>
-    </item>
-    <item>
-      <title>计算机大学老师会失业不</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/357913</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/357913</guid>
-      <author>jake2028123</author>
-      <pubDate>Wed, 16 Dec 2026 00:29:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI干掉程序员之前，先干掉搞数学的了</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/357882</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/WorkingLife/357882</guid>
-      <author>ahcheng</author>
-      <pubDate>Tue, 15 Dec 2026 12:25:27 +0000</pubDate>
-      <description><![CDATA[出手就是王炸，<br/>有哪些学科比数学、物理更难？<br/>珍惜手上的工作吧，<br/>只要被它盯上，分分钟就被替代了。]]></description>
     </item>
   </channel>
 </rss>
