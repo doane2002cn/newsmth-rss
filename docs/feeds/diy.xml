@@ -5,13 +5,21 @@
     <link>https://www.newsmth.net/nForum/board/DIY</link>
     <description>独具匠心（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:58:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:40:43 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/diy.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>老破小卧室门关不上给治好了</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11508</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11508</guid>
+      <author>WilliamF</author>
+      <pubDate>Tue, 15 Dec 2026 05:43:51 +0000</pubDate>
+      <description><![CDATA[估计很老了,门还是装修木工做的,活有点糙,大了点,开始的时候能关上,时间一长就关不<br/>上了.门开到90度,在门扇底下垫上木块,把合页拆了,卸下门.网上买了把木工刨,把门锁<br/>一侧的门扇边刨去5mm,第一次弄两个手大拇指第二节都磨破了皮.合页也锈蚀了,本来想<br/>买个新的也没多少钱,但是测量下来螺丝孔都对不上,只好用砂纸把锈都去了接着用.网上<br/>买了新的木螺丝,装上后门终于可以顺畅关闭了,收工.]]></description>
+    </item>
+    <item>
+      <title>老破小卧室门关不上给治好了</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11508</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11508</guid>
       <author>WilliamF</author>
       <pubDate>Tue, 15 Dec 2026 05:43:51 +0000</pubDate>
       <description><![CDATA[估计很老了,门还是装修木工做的,活有点糙,大了点,开始的时候能关上,时间一长就关不<br/>上了.门开到90度,在门扇底下垫上木块,把合页拆了,卸下门.网上买了把木工刨,把门锁<br/>一侧的门扇边刨去5mm,第一次弄两个手大拇指第二节都磨破了皮.合页也锈蚀了,本来想<br/>买个新的也没多少钱,但是测量下来螺丝孔都对不上,只好用砂纸把锈都去了接着用.网上<br/>买了新的木螺丝,装上后门终于可以顺畅关闭了,收工.]]></description>
@@ -25,9 +33,25 @@
       <description><![CDATA[针对发现的问题做了些改进,所有电路板撞进一个盒子里,加了个恒压横流模块限制功率在120W以内,高压变压器上准备放个热保护开关,防止空载烧线圈,这个电路不能空载,否则初级线圈会高温烧掉.<br/>放电管里面放不下,固定在盒子外面了.]]></description>
     </item>
     <item>
+      <title>地老的等离子活性水制备装置又有进展了</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11474</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11474</guid>
+      <author>MasonBJ</author>
+      <pubDate>Thu, 03 Dec 2026 08:46:57 +0000</pubDate>
+      <description><![CDATA[针对发现的问题做了些改进,所有电路板撞进一个盒子里,加了个恒压横流模块限制功率在120W以内,高压变压器上准备放个热保护开关,防止空载烧线圈,这个电路不能空载,否则初级线圈会高温烧掉.<br/>放电管里面放不下,固定在盒子外面了.]]></description>
+    </item>
+    <item>
       <title>找到本版，遇见真爱一样，求问，自己修美的高压锅容易吗？</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11469</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11469</guid>
+      <author>archer</author>
+      <pubDate>Thu, 03 Dec 2026 07:35:18 +0000</pubDate>
+      <description><![CDATA[当时400多买的，后来坏了，后来就通电都没反应了。<br/>不知道能不能修啊，<br/>其他的都很新，也很喜欢这个锅。]]></description>
+    </item>
+    <item>
+      <title>找到本版，遇见真爱一样，求问，自己修美的高压锅容易吗？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11469</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11469</guid>
       <author>archer</author>
       <pubDate>Thu, 03 Dec 2026 07:35:18 +0000</pubDate>
       <description><![CDATA[当时400多买的，后来坏了，后来就通电都没反应了。<br/>不知道能不能修啊，<br/>其他的都很新，也很喜欢这个锅。]]></description>
@@ -41,6 +65,14 @@
       <description><![CDATA[有个移动音响坏了，就是这个usb脚坏了。]]></description>
     </item>
     <item>
+      <title>求分享下，usb脚的4跟线，如何连接移动电源，直接用？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11461</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11461</guid>
+      <author>archer</author>
+      <pubDate>Thu, 03 Dec 2026 07:09:44 +0000</pubDate>
+      <description><![CDATA[有个移动音响坏了，就是这个usb脚坏了。]]></description>
+    </item>
+    <item>
       <title>求助下，自己换鼠标的微动开关，有什么注意的吗，怎么都不长久</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11460</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11460</guid>
@@ -49,9 +81,25 @@
       <description><![CDATA[网上买的微动开关。<br/>用不了多长时间就坏了。<br/>不清楚是什么地方出问题了。<br/>买的微动开关不行？店家说上千万次啊。]]></description>
     </item>
     <item>
+      <title>求助下，自己换鼠标的微动开关，有什么注意的吗，怎么都不长久</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11460</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11460</guid>
+      <author>archer</author>
+      <pubDate>Thu, 03 Dec 2026 07:07:32 +0000</pubDate>
+      <description><![CDATA[网上买的微动开关。<br/>用不了多长时间就坏了。<br/>不清楚是什么地方出问题了。<br/>买的微动开关不行？店家说上千万次啊。]]></description>
+    </item>
+    <item>
       <title>废物利用，攒了一个便携 op 无线路由器</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11458</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11458</guid>
+      <author>yeguo</author>
+      <pubDate>Wed, 02 Dec 2026 04:46:36 +0000</pubDate>
+      <description><![CDATA[香橙派 r1plus 原来家里的主路由<br/>现在换 2.5g 口了<br/>这个闲置了<br/>但是没有 wifi，从零件堆里面找到一个 mt7601u 的迷你网卡 插在 usb 口上<br/>但是没有驱动 特别是 ap 功能的驱动<br/>用 ai 全自动解决了一下 重新编译了系统和驱动 0 代码 ai 改变生活呀<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>废物利用，攒了一个便携 op 无线路由器</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11458</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11458</guid>
       <author>yeguo</author>
       <pubDate>Wed, 02 Dec 2026 04:46:36 +0000</pubDate>
       <description><![CDATA[香橙派 r1plus 原来家里的主路由<br/>现在换 2.5g 口了<br/>这个闲置了<br/>但是没有 wifi，从零件堆里面找到一个 mt7601u 的迷你网卡 插在 usb 口上<br/>但是没有驱动 特别是 ap 功能的驱动<br/>用 ai 全自动解决了一下 重新编译了系统和驱动 0 代码 ai 改变生活呀<br/>--发自 ismth(丝滑版)]]></description>
@@ -73,9 +121,25 @@
       <description><![CDATA[厨房太小了<br/>废了好大力气<br/>原来空间小 还带回水弯 下水口高 所以下水慢 而且塑料老也化了<br/>为了节省空间 而且让下水更快<br/>选了直角 带单向阀的<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
+      <title>自己把洗菜盆的下水管换了</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11450</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11450</guid>
+      <author>yeguo</author>
+      <pubDate>Mon, 30 Nov 2026 12:38:48 +0000</pubDate>
+      <description><![CDATA[厨房太小了<br/>废了好大力气<br/>原来空间小 还带回水弯 下水口高 所以下水慢 而且塑料老也化了<br/>为了节省空间 而且让下水更快<br/>选了直角 带单向阀的<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
       <title>石墨烯电暖器是智商税吗？</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11434</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11434</guid>
+      <author>Leftbank2026</author>
+      <pubDate>Tue, 24 Nov 2026 02:49:05 +0000</pubDate>
+      <description><![CDATA[耗电量大吗？有宣传的那么省电吗？]]></description>
+    </item>
+    <item>
+      <title>石墨烯电暖器是智商税吗？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11434</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11434</guid>
       <author>Leftbank2026</author>
       <pubDate>Tue, 24 Nov 2026 02:49:05 +0000</pubDate>
       <description><![CDATA[耗电量大吗？有宣传的那么省电吗？]]></description>
@@ -89,9 +153,25 @@
       <description><![CDATA[对于我这种不会用电烙铁的，焊电线变得非常简单，用打火机加热几秒钟中间的锡就化掉了，再加热一下两边的胶环，管子收缩，电线就被老老固定住了，扽都扽不开。推荐给大家<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
+      <title>推荐一个接线神器 热缩焊锡环</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11427</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11427</guid>
+      <author>A1551067</author>
+      <pubDate>Mon, 23 Nov 2026 03:36:17 +0000</pubDate>
+      <description><![CDATA[对于我这种不会用电烙铁的，焊电线变得非常简单，用打火机加热几秒钟中间的锡就化掉了，再加热一下两边的胶环，管子收缩，电线就被老老固定住了，扽都扽不开。推荐给大家<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
       <title>豆浆机有没有办法改成电烧水壶那样底座？</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11402</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11402</guid>
+      <author>natsel</author>
+      <pubDate>Sun, 15 Nov 2026 11:38:32 +0000</pubDate>
+      <description><![CDATA[豆浆机有没有办法改成电烧水壶那样底座？<br/>豆浆机是由插头连接电源线，不像烧水壶是底座供电线，可分离。<br/>想把一个旧烧水壶的底部拆下来，粘到豆浆机底部。<br/>但豆浆旋转时会震动，影响供电触点。。]]></description>
+    </item>
+    <item>
+      <title>豆浆机有没有办法改成电烧水壶那样底座？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11402</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11402</guid>
       <author>natsel</author>
       <pubDate>Sun, 15 Nov 2026 11:38:32 +0000</pubDate>
       <description><![CDATA[豆浆机有没有办法改成电烧水壶那样底座？<br/>豆浆机是由插头连接电源线，不像烧水壶是底座供电线，可分离。<br/>想把一个旧烧水壶的底部拆下来，粘到豆浆机底部。<br/>但豆浆旋转时会震动，影响供电触点。。]]></description>
@@ -105,6 +185,14 @@
       <description><![CDATA[内容见图 发不出<br/>wb:<br/>我只管飞线]]></description>
     </item>
     <item>
+      <title>热蒸发加湿器联网</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11394</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11394</guid>
+      <author>someonesnone</author>
+      <pubDate>Sat, 14 Nov 2026 04:05:03 +0000</pubDate>
+      <description><![CDATA[内容见图 发不出<br/>wb:<br/>我只管飞线]]></description>
+    </item>
+    <item>
       <title>如何自制一个45度角反光镜，让投影机贴樯用</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11389</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11389</guid>
@@ -112,9 +200,24 @@
       <pubDate>Fri, 13 Nov 2026 09:53:37 +0000</pubDate>
     </item>
     <item>
+      <title>如何自制一个45度角反光镜，让投影机贴樯用</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11389</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11389</guid>
+      <author>ZHMZFFL</author>
+      <pubDate>Fri, 13 Nov 2026 09:53:37 +0000</pubDate>
+    </item>
+    <item>
       <title>拉杆箱的杆子收不进去，有什么维修思路？</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11378</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11378</guid>
+      <author>syr</author>
+      <pubDate>Thu, 12 Nov 2026 10:13:27 +0000</pubDate>
+      <description><![CDATA[试了试，搞不定]]></description>
+    </item>
+    <item>
+      <title>拉杆箱的杆子收不进去，有什么维修思路？</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11378</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11378</guid>
       <author>syr</author>
       <pubDate>Thu, 12 Nov 2026 10:13:27 +0000</pubDate>
       <description><![CDATA[试了试，搞不定]]></description>
@@ -128,6 +231,14 @@
       <description><![CDATA[用了二十年的马桶开始有点漏水了，打算先清理一下排水阀。左右根本转不动，两侧也没有卡扣可以撬。]]></description>
     </item>
     <item>
+      <title>马桶排水阀拧不下来怎么办</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11336</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11336</guid>
+      <author>MK4</author>
+      <pubDate>Wed, 11 Nov 2026 15:45:06 +0000</pubDate>
+      <description><![CDATA[用了二十年的马桶开始有点漏水了，打算先清理一下排水阀。左右根本转不动，两侧也没有卡扣可以撬。]]></description>
+    </item>
+    <item>
       <title>给Squier 电吉他更换拾音器</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11327</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11327</guid>
@@ -136,9 +247,25 @@
       <description><![CDATA[Squier 子弹，手感极佳，我把依班娜雅马哈都卖了，只保留了它，但它的声音太尖细，正好有人卖一对Epiphone的双线圈拾音器，更换。为了防止日后又想换回原来的拾音器，在电路上留了两个接头，以后不用焊接，直接插拔就可以了。<br/>现在声音沉稳圆润，非常满意，可能有人觉得是个四不像，即丢失了芬味，又没得到gibson味，但我觉得自己喜欢就够了。<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
+      <title>给Squier 电吉他更换拾音器</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11327</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11327</guid>
+      <author>A1551067</author>
+      <pubDate>Sun, 08 Nov 2026 15:55:46 +0000</pubDate>
+      <description><![CDATA[Squier 子弹，手感极佳，我把依班娜雅马哈都卖了，只保留了它，但它的声音太尖细，正好有人卖一对Epiphone的双线圈拾音器，更换。为了防止日后又想换回原来的拾音器，在电路上留了两个接头，以后不用焊接，直接插拔就可以了。<br/>现在声音沉稳圆润，非常满意，可能有人觉得是个四不像，即丢失了芬味，又没得到gibson味，但我觉得自己喜欢就够了。<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
       <title>手搓70迈M800pro长焦行车记录仪</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11325</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11325</guid>
+      <author>cugbboy</author>
+      <pubDate>Sun, 08 Nov 2026 10:07:28 +0000</pubDate>
+      <description><![CDATA[之前动手改过一台70迈M310的行车记录仪，把原厂广角改成了12mm长焦，但是310记录仪的CMOS是国产小靶面，成像一般，属于100原级应有的水平，因为底座用的大小用的是标准的18mm孔距，而原厂底座是18mm孔距0.35丝，和常见的M12广角镜头0.5的丝不兼容，但是网上随便买一个标准的18mm底座就能解决这个问题。<br/>M800pro是70迈旗舰款行车记录仪，CMOS使用了索尼的IMX678传感器，属于行车记录仪里面第一梯队的传感器，但是这个CMOS是长方形，用公模18mm底座无法全部盖住CMOS，而公模20mm孔距的底座又对不上PCB上的螺孔，导致镜头底座无法固定。原厂使用的是特制底座，孔径18mm，一边16mm长，一边18mm长，螺纹是0.35的，而网上长焦镜头使用的是0.5的丝，所以无法直接拧入原厂底座，搞定底座是最困难的。<br/>于是乎，想到用20孔距的底座改孔距，把原来20mm两个1mm的螺孔改为两个18mm的螺孔，本来想到用钻头，但是太小，不好作业，最简单的办法就是把1mm钻头加热，直接烫开一个1mm的孔，用螺丝刀再扩一下，用纱布打磨光滑，经过几番打磨，基本成型，和原来18mm底座完美对穿。<br/>然后是去掉原来机器上的底座，M800底座是螺丝+密封胶固定，需要用电吹风加热，不难取下来，换上新的底座，换镜头，利用10m远的物体对焦，锁上定焦环，完美搞定。<br/>最后附上一张原厂130°广角镜头和6mm长焦的实拍照片对比，同一个地方，只是不同时间，光线有所不同。]]></description>
+    </item>
+    <item>
+      <title>手搓70迈M800pro长焦行车记录仪</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11325</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11325</guid>
       <author>cugbboy</author>
       <pubDate>Sun, 08 Nov 2026 10:07:28 +0000</pubDate>
       <description><![CDATA[之前动手改过一台70迈M310的行车记录仪，把原厂广角改成了12mm长焦，但是310记录仪的CMOS是国产小靶面，成像一般，属于100原级应有的水平，因为底座用的大小用的是标准的18mm孔距，而原厂底座是18mm孔距0.35丝，和常见的M12广角镜头0.5的丝不兼容，但是网上随便买一个标准的18mm底座就能解决这个问题。<br/>M800pro是70迈旗舰款行车记录仪，CMOS使用了索尼的IMX678传感器，属于行车记录仪里面第一梯队的传感器，但是这个CMOS是长方形，用公模18mm底座无法全部盖住CMOS，而公模20mm孔距的底座又对不上PCB上的螺孔，导致镜头底座无法固定。原厂使用的是特制底座，孔径18mm，一边16mm长，一边18mm长，螺纹是0.35的，而网上长焦镜头使用的是0.5的丝，所以无法直接拧入原厂底座，搞定底座是最困难的。<br/>于是乎，想到用20孔距的底座改孔距，把原来20mm两个1mm的螺孔改为两个18mm的螺孔，本来想到用钻头，但是太小，不好作业，最简单的办法就是把1mm钻头加热，直接烫开一个1mm的孔，用螺丝刀再扩一下，用纱布打磨光滑，经过几番打磨，基本成型，和原来18mm底座完美对穿。<br/>然后是去掉原来机器上的底座，M800底座是螺丝+密封胶固定，需要用电吹风加热，不难取下来，换上新的底座，换镜头，利用10m远的物体对焦，锁上定焦环，完美搞定。<br/>最后附上一张原厂130°广角镜头和6mm长焦的实拍照片对比，同一个地方，只是不同时间，光线有所不同。]]></description>
@@ -160,6 +287,14 @@
       <description><![CDATA[继续我的等离子发生器实验,拿2mm螺杆和打磨用的小锯片做放电装置.<br/>石英玻璃管内径有点大,高压不够高,放正中时不能击穿.没有表能测这电压,估计10000V左右.]]></description>
     </item>
     <item>
+      <title>介质阻挡放电</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11309</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11309</guid>
+      <author>MasonBJ</author>
+      <pubDate>Tue, 03 Nov 2026 14:08:50 +0000</pubDate>
+      <description><![CDATA[继续我的等离子发生器实验,拿2mm螺杆和打磨用的小锯片做放电装置.<br/>石英玻璃管内径有点大,高压不够高,放正中时不能击穿.没有表能测这电压,估计10000V左右.]]></description>
+    </item>
+    <item>
       <title>版面积分变更记录</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11303</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11303</guid>
@@ -176,6 +311,14 @@
       <description><![CDATA[老家重新砌了院墙,需要搭个棚子放工具和杂物,半天工.]]></description>
     </item>
     <item>
+      <title>搭个棚子,做工具间</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11301</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11301</guid>
+      <author>MasonBJ</author>
+      <pubDate>Sat, 31 Oct 2026 13:34:09 +0000</pubDate>
+      <description><![CDATA[老家重新砌了院墙,需要搭个棚子放工具和杂物,半天工.]]></description>
+    </item>
+    <item>
       <title>前阵子刷墙</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11296</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11296</guid>
@@ -184,9 +327,25 @@
       <description><![CDATA[客厅和主卧有两处外墙漏水。先把外边处理了一下，然后刷里边]]></description>
     </item>
     <item>
+      <title>前阵子刷墙</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11296</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11296</guid>
+      <author>upndown</author>
+      <pubDate>Sat, 31 Oct 2026 09:49:32 +0000</pubDate>
+      <description><![CDATA[客厅和主卧有两处外墙漏水。先把外边处理了一下，然后刷里边]]></description>
+    </item>
+    <item>
       <title>改一下CR2032座子</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11293</link>
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11293</guid>
+      <author>someonesnone</author>
+      <pubDate>Thu, 29 Oct 2026 13:25:21 +0000</pubDate>
+      <description><![CDATA[也不知道是犯了啥冲了, 小米的系列设备只要用到2032电池, 到我手上用久了必接触不良,一狠心换电池座<br/>先对比着画出大概裁剪范围<br/>拆出电路板 吹下原来的弹片(果然为了省成本是弹片+外壳固定结构<br/>拿出我的超声波刀,给外壳切口(像泥一样就切开了<br/>原样装回去检测不干涉, 齐活]]></description>
+    </item>
+    <item>
+      <title>改一下CR2032座子</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11293</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11293</guid>
       <author>someonesnone</author>
       <pubDate>Thu, 29 Oct 2026 13:25:21 +0000</pubDate>
       <description><![CDATA[也不知道是犯了啥冲了, 小米的系列设备只要用到2032电池, 到我手上用久了必接触不良,一狠心换电池座<br/>先对比着画出大概裁剪范围<br/>拆出电路板 吹下原来的弹片(果然为了省成本是弹片+外壳固定结构<br/>拿出我的超声波刀,给外壳切口(像泥一样就切开了<br/>原样装回去检测不干涉, 齐活]]></description>
@@ -246,165 +405,6 @@
       <author>digital</author>
       <pubDate>Sun, 18 Oct 2026 13:55:12 +0000</pubDate>
       <description><![CDATA[刚3年的艾美特落地扇，型号是CS35-R20. 当时一起买了两台，今年发现其中一台调速不起作用。<br/>电子调速共7档，发现每档转速都差不多，风速偏小。于是想拆开看看什么原因。<br/>风扇很好拆，记住拆之前一定要先拔下插头。<br/>电机的塑料外壳有4个卡扣，卡在前面板上，挨个撬一下，外壳就可以取下来了。<br/>电机的轴上能明显看到一些油污，感觉润滑油有所损耗，用手拧一下轴，松手就停下来了，而润滑良好的电机，拧一下停下之后还能转几圈，故决定先加油。<br/>加油需要拆开电机，也挺好拆，依次拧开固定前后外壳的螺丝，前后壳和定子就可以分开了，要想完全分离，还要拧掉后下方摇头摆臂上的一颗螺丝，然后就可以完全脱开外壳和定子，用钳子拔掉轴上面固定风扇的销钉，转子也可以取下来。<br/>这种风扇电机一般都是用的含油轴承，压片固定住一圈棉花类的东西用来保存润滑油，只要往上面点几滴润滑油就行了，轴承孔和转子相应位置也可以点两滴，前后轴承都要加油。<br/>这种润滑油一定要用轻质的，用缝纫机油就行。用黄油是万万不行的。我一开始脑袋短路了，往上边抹了些黄油，结果根本转不动，只好喷点WD40全部清理干净之后重新加了些缝纫机油。<br/>加完油之后，就可以装回去，组装电机的时候要注意，除了前后轴承孔要对准，拧前后外壳固定螺丝的时候，不要一次拧紧，要拧一拧，转一转电机的轴，如果比较顺滑，就继续拧紧，如果拧不动，就要调整一下位置，直到转动很顺畅，最后把螺丝全部紧固，再次检查一下就可以了。<br/>上电试了一下调速功能，加完油之后，速度明显快很多，不同档位的速度也能感觉出来了。<br/>艾美特的品控感觉也不咋样，我拆开线束之后，发现有一条线竟然都快断了！明显是生产线上弄的，细铜丝断得只剩下两三根还连着，就这么运转了三年。<br/>最后一张图，电机后盖上边固定了两个电容一个是1.5微法，红色的线直接连着电机绕组，这个应当是运转电容。<br/>另一个大的是3.5微法，这个应当是启动电容，这种电容都很便宜，坏了也好换。]]></description>
-    </item>
-    <item>
-      <title>修了一个戴森V8的副厂电池</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11158</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11158</guid>
-      <author>digital</author>
-      <pubDate>Wed, 14 Oct 2026 13:38:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>自己做一个皮带环</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11154</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11154</guid>
-      <author>yeguo</author>
-      <pubDate>Wed, 14 Oct 2026 07:31:57 +0000</pubDate>
-      <description><![CDATA[从皮料上切了一条，上胶水，锤子砸一下，修边，好了<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>4倍压整流,一通电就火花4溅</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11152</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11152</guid>
-      <author>MasonB</author>
-      <pubDate>Mon, 12 Oct 2026 15:28:36 +0000</pubDate>
-      <description><![CDATA[看着没问题啊,间距够大,好几道弧光,为什么呢<br/>左输入,6KV左右]]></description>
-    </item>
-    <item>
-      <title>结实好用的拆机撬棍推荐一个</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11147</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11147</guid>
-      <author>digital</author>
-      <pubDate>Sat, 10 Oct 2026 22:29:42 +0000</pubDate>
-      <description><![CDATA[什么牌子的好，好像鹿仙子也不少差评。<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>昨天在地库把车门修好了</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11120</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11120</guid>
-      <author>shire</author>
-      <pubDate>Wed, 07 Oct 2026 08:50:23 +0000</pubDate>
-      <description><![CDATA[驾驶位门从里面打不开，拉拉手没有阻力，从缝隙看了一下，判断是拉手的线钩子断了<br/>问了下豆包，从网上10块钱买了个山寨拉线，还有塑料撬棒。<br/>昨天正好没啥事，就去弄车了，卸下四颗螺丝，使劲拽开门内塑料罩下部，再提起拆下塑料壳。拔掉小喇叭插头，升降玻璃插头。<br/>拉线另一头连着锁，根本看不到，只好又把锁的固定螺丝拆下。<br/>这时发现当时为了拆门内罩，摇下了车窗玻璃，门锁拉不出来。<br/>于是，又接上了电瓶，接上了所有连线，还把门锁螺丝都拧好（怕升玻璃的时候碰到松动的门锁弄碎玻璃），再把玻璃升上去。然后再断开电瓶、各种插头，拆门锁。<br/>门锁因为连着另外几根拉线和拉杆，只勉强拽到露出一半，利用我灵巧的几个手指，好不容易拆下拉线。<br/>原装的拉线头是不锈钢的，我买的山寨货看着像是锡或者锌合金的，不过以后再坏再修吧！<br/>接下来最难的就是把拉绳挂上门锁，我灵巧的手指又发挥了作用。后面的就不再赘述了。<br/>不出所料的最后发现又多了一个零件，不知道是固定哪个线束用的，也没有找到固定点。无所谓了。]]></description>
-    </item>
-    <item>
-      <title>节目预告,做一个等离子活性水制备装置</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11116</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11116</guid>
-      <author>MasonB</author>
-      <pubDate>Thu, 01 Oct 2026 11:42:27 +0000</pubDate>
-      <description><![CDATA[今年实验水培红薯失败了,原因是营养液污染,吃的东西不能用药灭菌,只能物理灭菌,网上找到的方法,紫外线灯灭菌或等离子水灭菌,等离子水还能固氮提供营养,自由基等活性物质,促进植物生长,所以选择后者方案.<br/>制备装置就是在气水混合状态下高压放电,已购材料.<br/>ZVS驱动板,高压包,零线排和尖头螺钉做放电装置,气石]]></description>
-    </item>
-    <item>
-      <title>修个电蒸锅</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11109</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11109</guid>
-      <author>MasonB</author>
-      <pubDate>Fri, 25 Sep 2026 05:43:27 +0000</pubDate>
-      <description><![CDATA[回老家，老妈说电蒸锅坏了，检查是一个温度保险丝烧了，240度10A，淘宝0.24元一个，买了几个。]]></description>
-    </item>
-    <item>
-      <title>新玩具PLH06+内阻仪</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11101</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11101</guid>
-      <author>lefanter</author>
-      <pubDate>Tue, 22 Sep 2026 14:41:06 +0000</pubDate>
-      <description><![CDATA[数码之家看到有人提到这个，除了测内阻还可以测部分电容电感，入手一个。<br/>实测和老牌耀锐YR1030比，测出内阻和电压基本一致。电容说明书标的测量范围是20uF-20000uF，和同惠TH2822E对比，读数也基本相同。<br/>100元左右价格买个靠谱内阻仪还附带部分范围电容电感测试功能，相当实惠了。<br/>期待后期能有持续改进吧。<br/>另，这注册的公司名称也有意思，武汉噗噜黑科技有限公司，法人姓名确实和快递单发货人是同一人。]]></description>
-    </item>
-    <item>
-      <title>最近发现 diy最大的敌人是年龄...</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11083</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11083</guid>
-      <author>Aladdin</author>
-      <pubDate>Mon, 21 Sep 2026 06:51:15 +0000</pubDate>
-      <description><![CDATA[前段时间装修<br/>装了一个空调<br/>但是安装师傅没有给空调固定<br/>我就买了4个减震底座<br/>自己安装<br/>空调是在小阳台上<br/>工作空间非常狭小<br/>而且因为已经接了管道 很难移动<br/>折腾我好久才把所有的8个洞打好 装好膨胀螺母<br/>装好以后的两天我都腰酸背疼<br/>现在发现 年龄大了以后<br/>再做这种diy的工作<br/>体力和视力都有点跟不上了...<br/>有点太累了...]]></description>
-    </item>
-    <item>
-      <title>滚筒洗衣机换门锁止开关 (转载)</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11077</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11077</guid>
-      <author>Aladdin</author>
-      <pubDate>Mon, 21 Sep 2026 06:10:36 +0000</pubDate>
-      <description><![CDATA[【 以下文字转载自 DigiHome 讨论区 】<br/>之前修理洗衣机的<br/>写了一个简单的经验<br/>这一类洗衣机都是差不多问题<br/>修理起来很简单<br/>【 在 Aladdin 的大作中提到: 】<br/>: 标  题: 滚筒洗衣机的门关不上是啥问题...<br/>: 发信站: 水木社区 (Thu Sep  3 10:11:28 2026), 站内<br/>:<br/>:<br/>: 一台lg的滚筒洗衣机<br/>:<br/>: 门关上洗衣服会有几声关门的喀塔声<br/>:<br/>: 然后出错显示DE2<br/>:<br/>:<br/>: 这种是啥问题 好修吗<br/>:<br/>:<br/>: --<br/>:<br/>: ※ 来源:·水木社区 mysmth.net·]]></description>
-    </item>
-    <item>
-      <title>[求助]台灯旋臂滑丝了，怎么固定位置呢？</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11072</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11072</guid>
-      <author>moonjiu</author>
-      <pubDate>Mon, 21 Sep 2026 04:47:32 +0000</pubDate>
-      <description><![CDATA[向高手们请教一个问题，问题虽小，但困扰了好久无法解决！<br/>见图中的旋臂台灯，原来旋臂位置可以随意固定高低左右，现在估计是图中这个螺丝（顶丝）坏了，导致旋臂一直是掉下来的状态。图中红圈标记的位置，螺丝上原来应该有一圈塑料螺纹被磨掉了。<br/>为了找这个小小的配套螺丝，我先在淘宝上问了一圈，都说没有；又打台灯厂家，反馈台灯太老，这螺丝配件早就不生产了；又跑了几个建材城，都说没有这款螺丝。<br/>有人建议弄个热熔胶直接把旋臂固定在某个常用的位置不动即可，那还不如直接扔了这个台灯，重新买个台灯也没几个钱。<br/>但这个问题让人很不爽……]]></description>
-    </item>
-    <item>
-      <title>继续修车，换个中轴</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11069</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11069</guid>
-      <author>yeguo</author>
-      <pubDate>Mon, 21 Sep 2026 02:49:58 +0000</pubDate>
-      <description><![CDATA[按照 b 站的教程，把老式滚珠轴承换成了密封式的轴承。<br/>全靠 wd40 和大号扳手<br/>门口大爷要 60，我自己 20 搞定 neco 中轴和几个工具<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>我又给自己挖了个坑，怎么办呢[已解决]</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11036</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11036</guid>
-      <author>digital</author>
-      <pubDate>Sat, 19 Sep 2026 15:36:55 +0000</pubDate>
-      <description><![CDATA[能认出图中是啥吗？<br/>是一个艾美特风扇固定扇叶的压盖，是拧在电机的轴上边，把扇叶压紧就行了。<br/>中间那个螺丝，是固定风扇的框的，我拆风扇的时候，顺手就给扔到压盖中间了，结果它就掉下去了！<br/>因为压盖中间有螺纹，而且螺纹只到一半，所以螺丝掉下去还没法往外拧，这个螺丝的直径跟压盖那个孔的直径几乎一样，所以怎么也抠不出来。<br/>我尝试用开水浇到中孔四周，希望塑料膨胀，然后能把螺丝甩出来，甚至放到蒸锅里面蒸了一下，都没用。<br/>有一个办法是可以的，就是在背面钻孔，把螺丝捅出来，但是这个是破坏性的，有没有什么非破坏性的方法？]]></description>
-    </item>
-    <item>
-      <title>修吸顶LED灯的问题，谁能指点指点？</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11030</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11030</guid>
-      <author>optimism</author>
-      <pubDate>Sat, 19 Sep 2026 01:13:44 +0000</pubDate>
-      <description><![CDATA[请问能在网上买到整个电路板，换上吗？<br/>电容上的字是：22uF  400V]]></description>
-    </item>
-    <item>
-      <title>华为手机改字体 (转载)</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11026</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11026</guid>
-      <author>natsel</author>
-      <pubDate>Wed, 16 Sep 2026 10:19:30 +0000</pubDate>
-      <description><![CDATA[【 以下文字转载自 Android 讨论区 】<br/>真方便，手机是4G，安卓8.0<br/>现在的小米手机只能付款买字体。]]></description>
-    </item>
-    <item>
-      <title>整备一下自行车</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11020</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11020</guid>
-      <author>yeguo</author>
-      <pubDate>Mon, 14 Sep 2026 05:49:34 +0000</pubDate>
-      <description><![CDATA[换了一个车座<br/>加了一个铃铛<br/>更换变速线和线管<br/>基本都是力气活 没什么技术含量<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>维修并小改了定时插座</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11008</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11008</guid>
-      <author>WilliamF</author>
-      <pubDate>Wed, 09 Sep 2026 06:15:41 +0000</pubDate>
-      <description><![CDATA[定时器始终不通电，经检查是降压电容坏了，就是图中红色的那个，换成了安规电容，<br/>安装脚位反而刚好，看来是厂家缩水了，记忆时间用的充电电池也坏了，原来是纽扣状<br/>电池，寿命很短，我换成了剃须刀用的圆柱形充电电池，空间正好能容纳。定时器太小<br/>，如果大一点，考虑加个稳压电路啥的。]]></description>
-    </item>
-    <item>
-      <title>热风枪哪个牌子好</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/10997</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/10997</guid>
-      <author>digital</author>
-      <pubDate>Mon, 07 Sep 2026 02:47:56 +0000</pubDate>
-      <description><![CDATA[给推荐一个]]></description>
-    </item>
-    <item>
-      <title>给G102换微动</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/10996</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/10996</guid>
-      <author>livingdead</author>
-      <pubDate>Fri, 04 Sep 2026 13:38:01 +0000</pubDate>
-      <description><![CDATA[家里的G102总是连击，这么贵的鼠标说啥也要抢救一下。从万能的淘宝买了微动开关，拆下鼠标螺丝，取下电路板。找个东西垫着电路板，用吸锡带挨个去掉开关引脚的焊锡，然后再将新的装上，白点开关换成了红点的，轻松搞定，拧好螺丝，装回电脑，连击消失，大功告成。]]></description>
-    </item>
-    <item>
-      <title>滚筒洗衣机的门关不上是啥问题... (转载)</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/10992</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/10992</guid>
-      <author>Aladdin</author>
-      <pubDate>Thu, 03 Sep 2026 02:11:35 +0000</pubDate>
-      <description><![CDATA[【 以下文字转载自 DigiHome 讨论区 】<br/>一台lg的滚筒洗衣机<br/>门关上洗衣服会有几声关门的喀塔声<br/>然后出错显示DE2<br/>这种是啥问题 好修吗]]></description>
     </item>
   </channel>
 </rss>
