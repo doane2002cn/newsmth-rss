@@ -5,9 +5,127 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:40:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:53:10 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>现在就是一群骗子坐在一起</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046857</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046857</guid>
+      <author>youself</author>
+      <pubDate>Thu, 17 Dec 2026 12:51:24 +0000</pubDate>
+      <description><![CDATA[讨论怎么分钱的事情<br/>跟科学研究其实没啥关系]]></description>
+    </item>
+    <item>
+      <title>TOP2博士毕业到普通211大学任教讲授大一课程C语言设计，屈才吗</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046854</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046854</guid>
+      <author>aiworking</author>
+      <pubDate>Thu, 17 Dec 2026 12:12:38 +0000</pubDate>
+      <description><![CDATA[这个课随便一个小硕都能讲吧？]]></description>
+    </item>
+    <item>
+      <title>清华戴琼海、复旦彭慧胜、中科院李儒新院士团队随机器生成数据</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046853</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046853</guid>
+      <author>xys</author>
+      <pubDate>Thu, 17 Dec 2026 11:59:44 +0000</pubDate>
+      <description><![CDATA[https://blacklight.science/posts/papers-report-rng-data/?utm_source=chatgpt.com<br/>近日，科研诚信公司Blacklight扫描100多万篇论文，发现部分论文使用随机数生成器生成数据，12月10日，公布了首批500篇。包括20篇Nature，128篇Nature communition，47篇PLOS One，等。<br/>Nature Communications 占比高，不是因为它更差，恰恰因为它更透明。它强制作者把图背后的 Source Data 以可批量读取的格式公开。Blacklight 自己说得很直白：出现最多的期刊，就是最容易被扫到的期刊；数据「可向作者索取」或锁在付费墙后面的，根本进不了扫描范围。<br/>越开放，越容易被抓；越不开放，越「安全」。 这是检测偏倚，也是对所有「数据可用」政策的讽刺性辩护。<br/>名单上的物，以及他们的师徒链<br/>先把边界说清楚：下面写的是公开的作者名单、公开可查的学术谱系与团队关系，不是对这些学者行为的指控。 大课题组通讯作者往往不亲手处理某个附件表格。之所以要写这一节，是因为它说明了一件更重要的事——这不是边缘角落里的问题，而是主流科研生产体系内部的问题。<br/>一个关键事实：清单里的 20 篇《Nature》正刊，Blacklight 为每一篇都做了独立的逐图复现报告（20/20），含收稿/接收/发表日期、受影响图号、源文件哈希、对照实验，以及一栏「Why it matters」——逐条列出哪个结论依赖这些数。这是整份名单里证据最完整的一组。<br/>1、三代诺奖级谱系：Schekman → Baker → Baker Lab<br/>《Nature》2026 年「De novo design of quasisymmetric two-component protein cages」的末位通讯是 David Baker，2024 年诺贝尔化学奖得主，OpenAlex h 指数约 200，Rosetta / 蛋白质从头设计之父。<br/>他的学缘是教科书级的：Randy Schekman（2013 年诺贝尔生理学或医学奖）→ Baker（1989 年 UC Berkeley博士）→ UCSF 随 David Agard 做博士后 → 1993 年回华盛顿大学建组 → 培养出 100 余名独立教职的实验室成员，包括同篇共同作者、h 指数 82 的 Frank DiMaio，以及第一作者 Shunzhi Wang。<br/>报告说：图 2d 的 450 个蛋白笼直径测量里，441 个等于 seed 42 生成的整数纳米值；10° 那一组 150/150 完全复现；换个种子、重拟合参数，最好也就 11/150。而摘要里「设计锥角与颗粒尺寸呈明显负相关」这条结论，正是由这三组的中位数和箱体决定的。<br/>2、忆…]]></description>
+    </item>
+    <item>
+      <title>现在的学术论文，数据完全真实的比例。。。。。</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046848</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046848</guid>
+      <author>aiworking</author>
+      <pubDate>Thu, 17 Dec 2026 11:24:57 +0000</pubDate>
+      <description><![CDATA[有0.1%吗？]]></description>
+    </item>
+    <item>
+      <title>以后实验类论文发表前必须经过第三方复现</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046844</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046844</guid>
+      <author>letitbe321</author>
+      <pubDate>Thu, 17 Dec 2026 10:41:22 +0000</pubDate>
+      <description><![CDATA[rt]]></description>
+    </item>
+    <item>
+      <title>实验类论文用小论文模式发表就是容易造假</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046840</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046840</guid>
+      <author>letitbe321</author>
+      <pubDate>Thu, 17 Dec 2026 10:30:13 +0000</pubDate>
+      <description><![CDATA[建议全部用大论文模式，唯一一条，要丝滑可复现。]]></description>
+    </item>
+    <item>
+      <title>目前这种小论文发表模式容易作假</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046839</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046839</guid>
+      <author>letitbe321</author>
+      <pubDate>Thu, 17 Dec 2026 10:26:17 +0000</pubDate>
+      <description><![CDATA[以后建议全部大论文模式，要求把试验心头到位，事无巨细，全部详细写出，必然让人能无痛复现。不可复现的，或者参数不全的导致不可复现的，全部不允许正式发表。]]></description>
+    </item>
+    <item>
+      <title>自然期刊有多少论文是真的?</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046834</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046834</guid>
+      <author>letitbe321</author>
+      <pubDate>Thu, 17 Dec 2026 09:58:40 +0000</pubDate>
+      <description><![CDATA[是不是全是假的]]></description>
+    </item>
+    <item>
+      <title>复旦“90后”超帅青年博导高悦联手彭慧胜院士，最新Nature！</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046829</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046829</guid>
+      <author>schiwann</author>
+      <pubDate>Thu, 17 Dec 2026 09:24:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>现在还有人在基金委大放厥词 雾霾的科学问题么？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046825</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046825</guid>
+      <author>HLWJSJ</author>
+      <pubDate>Thu, 17 Dec 2026 08:49:41 +0000</pubDate>
+      <description><![CDATA[再说科学问题 河北人们一巴掌呼过去。]]></description>
+    </item>
+    <item>
+      <title>快了，再过一年，openai成果将翻10倍。养老金现在也不敢涨了。</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046815</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046815</guid>
+      <author>popcorners</author>
+      <pubDate>Thu, 17 Dec 2026 08:21:58 +0000</pubDate>
+      <description><![CDATA[无人能幸免百年之大便局。]]></description>
+    </item>
+    <item>
+      <title>水论文的时代结束了吧</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046795</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046795</guid>
+      <author>Crusade</author>
+      <pubDate>Thu, 17 Dec 2026 06:49:57 +0000</pubDate>
+      <description><![CDATA[再水论文，AI捣鼓捣鼓发大水能把你淹死<br/>以沦为为科研产出的评价标准时代已经结束]]></description>
+    </item>
+    <item>
+      <title>其实编假数据的都有公式吧</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046790</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046790</guid>
+      <author>Simu1ink</author>
+      <pubDate>Thu, 17 Dec 2026 06:27:23 +0000</pubDate>
+      <description><![CDATA[好像真随机数都不敢编]]></description>
+    </item>
+    <item>
+      <title>GPT-6.3满分通关ARC-AGI-3！同日攻克丘成桐四极小球面猜想</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046783</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046783</guid>
+      <author>HLWJSJ</author>
+      <pubDate>Thu, 17 Dec 2026 06:20:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>其实还是大官起作用，科研离不开指导思想</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1046779</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1046779</guid>
+      <author>carbon</author>
+      <pubDate>Thu, 17 Dec 2026 06:09:08 +0000</pubDate>
+      <description><![CDATA[当年在一干人等忽悠下成立了工程院，<br/>然后发现工程院里都是高官，只得打补丁，<br/>一面级别官员不得当选，一面放弃工程院士，转而支持科学院士参与决策。<br/>这些科学院士哪里动什么郭嘉政策大橘什么的，只知道灌水，这其实不是坏事，<br/>是不追求生前利得，就是光灌水看看死了以后有没有用，<br/>结果被郭嘉赶鸭子上架，来指导郭嘉政策，他们哪里懂，只知道要更多钱灌更多的水。<br/>反正灌水也害不了郭嘉，利处没有多大，但是害处其实也有限。<br/>只是害了一些老实的年轻人，不过过了20年，年轻人也懂了，不能说被害了，<br/>只能说自己找的。<br/>至于郭嘉要求变其实也很简单，取消科学院士作为郭嘉智囊团，恢复他们灌水得本来地位，<br/>没钱了自然就不作妖了。<br/>其次吸收官员进入工程院，反咋现在大央企也是院士做头目，头目成院士，像中核中油中x，都院士总经理一体化。玩过的钱也不是这些院士见得过得，但我最后这个建议，那就得有个大官相信了。]]></description>
+    </item>
     <item>
       <title>复旦的打一针就好的锂电池文章，有共同作者表示没见过做实验</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1046768</link>
@@ -283,121 +401,6 @@
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046522</guid>
       <author>popcorners</author>
       <pubDate>Wed, 16 Dec 2026 03:46:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>青椒的眼界还是太狭窄了。</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046520</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046520</guid>
-      <author>schiwann</author>
-      <pubDate>Wed, 16 Dec 2026 03:42:36 +0000</pubDate>
-      <description><![CDATA[光看着几篇论文造假。<br/>你以为他们只是在自己的圈子里骗点经费自娱自乐吗？那是你太low了。<br/>立项的名义那叫战略需求，发了顶刊那叫国际领先，怎么可能就这么算了？<br/>依托单位是一流高校一流学科全国重点实验室国家实验室，团队有院士有杰青有长江什么四小青都是打杂的，项目是国家重点研发计划领军人才计划基金委重大研究计划的重点重大项目，成果发在国际顶刊上还有若干国际顶级科学家评论背书，给你机会给你面子，你说你投不投？<br/>当然投啊，找几个知名投资什么红杉高瓴启明鼎晖弘毅云锋，再拉上**创投**发展**国投，投！投资人也不傻，这项目国家战略需求前沿领先高大上，几年就能上市，±得给条件啊，税收，地皮，基建，融资，等等，本钱早就赚回来了，就看什么时候退出兑现收益了。<br/>±呢，政绩好看啊，引进**团队，某某投某某机构投资的**企业，再搞几个院士工作站，亮瞎眼，科创委园区管委会等等面子上也好看啊！过几年我就升官发财去了，后面发展不好不是我的问题。<br/>项目团队那真牛逼了，不但发了顶刊，培养了人才，还落地转化了！大家一起包装包装报各种大奖，发钱的颁奖的拿项目的皆大欢喜！<br/>到这里还不算闭环，得奔着上市啊！找几家咨询机构给辅导辅导包装包装，国内国外拼凑几条管线，上市！只要上市了，那就真的成功了。这往后的故事股民们就熟悉了，他们真出钱啊！没他们这链条闭不了环。<br/>就算上市就破发，那起码也能融它多少亿回来。除了回报投资人创始人等等，也会投点钱养点人搞研发啊！实在不行了还可以引进授权之类的啊！失败了，那是科研创新的自然规律；如果侥幸成了一个两个，那一定得大吹特吹，卖不卖的出去赚不赚钱无所谓，赚的本来就是投资人的钱，不靠终端市场啊！]]></description>
-    </item>
-    <item>
-      <title>其实科研造假骗经费入罪就解决问题</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046505</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046505</guid>
-      <author>lwq</author>
-      <pubDate>Wed, 16 Dec 2026 03:15:01 +0000</pubDate>
-      <description><![CDATA[只要造假，用学校经费、用基金支持，又造假，以诈骗罪调查<br/>而不是现在的罚酒三杯，马上解决问题]]></description>
-    </item>
-    <item>
-      <title>觉得科研一点会有成果就是不科学态度</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046495</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046495</guid>
-      <author>niumiu</author>
-      <pubDate>Wed, 16 Dec 2026 03:06:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>试验型论文的确容易发表，而且无脑烧钱就行</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046472</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046472</guid>
-      <author>letitbe321</author>
-      <pubDate>Wed, 16 Dec 2026 02:42:55 +0000</pubDate>
-      <description><![CDATA[rt]]></description>
-    </item>
-    <item>
-      <title>有的中文期刊是的确沙币</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046470</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046470</guid>
-      <author>letitbe321</author>
-      <pubDate>Wed, 16 Dec 2026 02:41:01 +0000</pubDate>
-      <description><![CDATA[一群混子，也不负责，审稿拖了一年，而且意见全是增加讨论的内容。]]></description>
-    </item>
-    <item>
-      <title>新型研究机构能去么？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046469</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046469</guid>
-      <author>iam9527</author>
-      <pubDate>Wed, 16 Dec 2026 02:37:17 +0000</pubDate>
-      <description><![CDATA[院士后花园？]]></description>
-    </item>
-    <item>
-      <title>突然不想干活了</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046467</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046467</guid>
-      <author>Nerzhul</author>
-      <pubDate>Wed, 16 Dec 2026 02:19:09 +0000</pubDate>
-      <description><![CDATA[想想自己费老大劲才搞个几分的文章<br/>人家纯编数据就能搞几十分的。。。<br/>这还只是纯编造数据的，还没包括筛选数据的。。。]]></description>
-    </item>
-    <item>
-      <title>给今年毕业的博士生推荐一个隐藏的好去处</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046465</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046465</guid>
-      <author>appleyesir</author>
-      <pubDate>Wed, 16 Dec 2026 02:15:15 +0000</pubDate>
-      <description><![CDATA[广安理工学院，今年5月刚设立的公办二本。<br/>挨着重庆，距离西渝高铁广安东站5公里，乘高铁20分钟可到重庆主城区。<br/>现在挺好进的。]]></description>
-    </item>
-    <item>
-      <title>颜宁姐也算是倒了霉了</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046460</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046460</guid>
-      <author>amaoadiao</author>
-      <pubDate>Wed, 16 Dec 2026 01:59:30 +0000</pubDate>
-      <description><![CDATA[要说什么造假，颜宁姐其实是最轻的，而且是被合作者连累了，颜宁姐本人并没有这么干。跟那些主动造假甚至搞的人比起来，颜宁真是个白莲花。<br/>甚至都不要说中国的怎么怎么样了，那欧美的还不是一样的。2019 年的诺贝尔奖得主塞门扎，50 多篇都是造假的，13 篇已经撤稿了，不也屁事儿没有？为什么都只盯着我们颜宁姐？我们颜宁姐还没得诺贝尔奖呢<br/>可是就是因为她名气大、被炒作了，所以也是一个网络暴力的受害者，真正的都逍遥法外了。]]></description>
-    </item>
-    <item>
-      <title>国防科大00后垂直起降液体火箭 (图)</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046455</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046455</guid>
-      <author>popcorners</author>
-      <pubDate>Wed, 16 Dec 2026 01:28:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>未来3年，向发展中国家提供100个科创人才交流项目</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046444</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046444</guid>
-      <author>babu2015</author>
-      <pubDate>Wed, 16 Dec 2026 00:55:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>有人收到过智利国家科学技术发展基金申请评审邮件吗？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046421</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046421</guid>
-      <author>babu2015</author>
-      <pubDate>Tue, 15 Dec 2026 22:37:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>严查科技部，基金委和教育部的大项目和大帽子</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046394</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046394</guid>
-      <author>luojq01</author>
-      <pubDate>Tue, 15 Dec 2026 14:13:40 +0000</pubDate>
-      <description><![CDATA[AI出来了，编论文的水平超出想象。原来那些只会瞎编论文骗国家经费的连装点门面的作用都没有了。<br/>用AI和大数据严查论文和经费，一个都跑不了]]></description>
-    </item>
-    <item>
-      <title>入住985大学的中央寻事组下周一停止接收举报信</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046363</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046363</guid>
-      <author>babu2015</author>
-      <pubDate>Tue, 15 Dec 2026 12:16:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>重磅！基金委医学部副主任调整</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1046334</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/QingJiao/1046334</guid>
-      <author>schiwann</author>
-      <pubDate>Tue, 15 Dec 2026 10:50:29 +0000</pubDate>
-      <description><![CDATA[只有一个副主任了，另一个十月份还在公开出席活动，现在没了。<br/>暴风骤雨要来了。]]></description>
     </item>
   </channel>
 </rss>

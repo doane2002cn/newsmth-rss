@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:40:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:53:10 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>会想才开心</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250811</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250811</guid>
+      <author>ZKXZ</author>
+      <pubDate>Thu, 17 Dec 2026 10:08:21 +0000</pubDate>
+      <description><![CDATA[小时候常听老娘说，某某人会想。之前总以为是说聪明，忽然一天发现其实是通透，和聪明不搭边。]]></description>
+    </item>
+    <item>
+      <title>不得不说有的时候都是命</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250807</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250807</guid>
+      <author>xiaoxingyun8</author>
+      <pubDate>Thu, 17 Dec 2026 06:06:47 +0000</pubDate>
+      <description><![CDATA[我妈兄弟姐妹五个，其余四个都挺好，也没什么家族遗传史，我大姨快八十了，她儿媳妇做了个手术，带着孙女过来，我大姨一边照顾儿媳妇一边照顾重孙女，再看我妈比我大姨整整小了20，一身的毛病，连我舅都忍不住说，哎呀，数她最小，数她毛病最多…<br/>其实我妈年轻时一点都不娇气，最娇气的是我三姨，中老年之后身体还不如我三姨呢 哎]]></description>
+    </item>
     <item>
       <title>花坚强</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250800</link>
@@ -389,22 +405,6 @@
       <author>xiaoxingyun8</author>
       <pubDate>Fri, 27 Nov 2026 14:05:30 +0000</pubDate>
       <description><![CDATA[说的就是我]]></description>
-    </item>
-    <item>
-      <title>光子的寿命</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250634</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250634</guid>
-      <author>wuduan2</author>
-      <pubDate>Fri, 27 Nov 2026 13:47:39 +0000</pubDate>
-      <description><![CDATA[生命在于运动，这话没错<br/>因为根据狭义相对论，高速运动的人，自身的时钟变慢，<br/>当然是跟静止的人比。<br/>实验上已证实高速运动的微观粒子，其寿命远大于其静止寿命。<br/>那么光子呢？<br/>人们从来没见过静止的光子。<br/>它从一出生就在以光速运动，直至死亡，就是个劳碌的命。<br/>如果它不被吸收，那么它将永远活下去，直至宇宙末日。<br/>它自身的时钟也将变慢，慢到停止。<br/>就是说，它没有自己的时间。<br/>虽然在我们看来，如果不被吸收的话它能一直活下去，但那只是对我们而言，<br/>对于它自己而言，它从没活过。<br/>它从出生到死亡，从没活过，因为它一出生，时间对于它而言就静止了。<br/>它从一颗恒星传播到另一颗，对它而言，不需要时间。<br/>我好奇：<br/>如果它能慢下来，甚至停下来，<br/>它的寿命会是多少。<br/>让光子看看这美丽的世界吧。]]></description>
-    </item>
-    <item>
-      <title>多种手段防止丢失发帖内容</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250632</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250632</guid>
-      <author>wuduan2</author>
-      <pubDate>Thu, 26 Nov 2026 06:11:44 +0000</pubDate>
-      <description><![CDATA[一般在电脑端我用CTerm，自带历史屏幕，没发出去的帖子能找回<br/>手机端的rterm叫我改了，发帖前先复制屏幕文字<br/>刚才在电脑端用了浏览器发，结果弹出提示框说不行，<br/>我赶紧不关闭提示框，直接文字识别，挽救回了文字]]></description>
     </item>
   </channel>
 </rss>
