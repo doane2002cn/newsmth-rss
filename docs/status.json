@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 08:26:11 +0800",
+  "generated": "2026-12-18 17:27:02 +0800",
   "banned": false,
   "sources": [
     {
@@ -227,7 +227,7 @@
     {
       "key": "wine",
       "name": "葡萄酒",
-      "count": 45,
+      "count": 47,
       "status": "更新 +20"
     },
     {
