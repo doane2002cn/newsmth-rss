@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:42:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:26:11 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>这几天真的好冷啊！</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250812</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250812</guid>
+      <author>newluna81</author>
+      <pubDate>Thu, 17 Dec 2026 23:56:20 +0000</pubDate>
+      <description><![CDATA[好冷的天啊<br/>湖北最冷的一个冬天了]]></description>
+    </item>
     <item>
       <title>会想才开心</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250811</link>
@@ -397,14 +405,6 @@
       <author>Langlang0123</author>
       <pubDate>Sat, 28 Nov 2026 05:48:54 +0000</pubDate>
       <description><![CDATA[唉<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>活人微死感</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250633</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250633</guid>
-      <author>xiaoxingyun8</author>
-      <pubDate>Fri, 27 Nov 2026 14:05:30 +0000</pubDate>
-      <description><![CDATA[说的就是我]]></description>
     </item>
   </channel>
 </rss>

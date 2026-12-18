@@ -78,6 +78,7 @@
   "Conan": "名侦探柯南",
   "Couplet": "对联天地",
   "CouponsLife": "辣妈羊毛党",
+  "CreditCard": "信用卡·贷款",
   "Cyclone": "自行车运动",
   "DC": "数码相机",
   "DIY": "独具匠心",
@@ -293,6 +294,7 @@
   "SCU": "四川大学",
   "SDU": "山东大学",
   "SJTU": "上海交通大学",
+  "SMTHApp_Dev": "水木客户端开发",
   "SZHK": "深港生活圈",
   "SaintSeiya": "圣斗士",
   "Sales": "销售",
@@ -340,6 +342,7 @@
   "TongZhou": "通州",
   "Tooooold": "五十知天命",
   "TotalCommander": "超强万能管理器",
+  "Travel": "旅游",
   "UESTC": "电子科技大学",
   "UIBE": "对外经济贸易大学",
   "USTC": "中国科学技术大学",
@@ -373,5 +376,5 @@
   "Zhejiang": "诗画之江·浙江",
   "ZuFang": "中介租房"
  },
- "generated": "2026-12-17T05:37:56+00:00"
+ "generated": "2026-12-18T00:23:56+00:00"
 }

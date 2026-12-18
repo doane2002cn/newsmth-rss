@@ -5,9 +5,33 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:42:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:26:11 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>抵近拍摄</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567606</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567606</guid>
+      <author>rwgcz</author>
+      <pubDate>Fri, 18 Dec 2026 00:18:59 +0000</pubDate>
+      <description><![CDATA[[upload=1][/upload]]]></description>
+    </item>
+    <item>
+      <title>蓝色妖姬【美美哒！】</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567602</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567602</guid>
+      <author>lele20260212</author>
+      <pubDate>Thu, 17 Dec 2026 22:41:35 +0000</pubDate>
+      <description><![CDATA[（见图）]]></description>
+    </item>
+    <item>
+      <title>地铁里好热</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567601</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567601</guid>
+      <author>whh726</author>
+      <pubDate>Thu, 17 Dec 2026 22:38:25 +0000</pubDate>
+      <description><![CDATA[热死了<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
     <item>
       <title>今日自拍</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/567582</link>
@@ -346,29 +370,6 @@
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567223</guid>
       <author>monu</author>
       <pubDate>Tue, 15 Dec 2026 06:48:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>顾盼遗光彩 长啸气若兰</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567221</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567221</guid>
-      <author>DDOO</author>
-      <pubDate>Tue, 15 Dec 2026 06:44:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>阳光女孩喝咖啡【美美哒！】</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567211</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567211</guid>
-      <author>lele20260212</author>
-      <pubDate>Tue, 15 Dec 2026 05:34:30 +0000</pubDate>
-      <description><![CDATA[（见图）]]></description>
-    </item>
-    <item>
-      <title>运动的我，美吗？【美美哒！】</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567210</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567210</guid>
-      <author>lele20260212</author>
-      <pubDate>Tue, 15 Dec 2026 05:33:13 +0000</pubDate>
-      <description><![CDATA[（见图）]]></description>
     </item>
   </channel>
 </rss>
