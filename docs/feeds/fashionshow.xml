@@ -5,9 +5,24 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:52:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:57:22 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>美美哒</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567687</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567687</guid>
+      <author>inikang</author>
+      <pubDate>Sat, 19 Dec 2026 03:47:48 +0000</pubDate>
+      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>请君品尝</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567677</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567677</guid>
+      <author>rwgcz</author>
+      <pubDate>Sat, 19 Dec 2026 01:30:54 +0000</pubDate>
+    </item>
     <item>
       <title>晚餐装</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/567665</link>
@@ -362,20 +377,6 @@
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567290</guid>
       <author>PhoneMan</author>
       <pubDate>Tue, 15 Dec 2026 23:32:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>洗手间</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567290</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567290</guid>
-      <author>PhoneMan</author>
-      <pubDate>Tue, 15 Dec 2026 23:32:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>等</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567289</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567289</guid>
-      <author>PhoneMan</author>
-      <pubDate>Tue, 15 Dec 2026 23:31:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
