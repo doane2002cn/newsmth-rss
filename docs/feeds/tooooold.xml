@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Tooooold</link>
     <description>五十知天命（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:57:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:54:20 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/tooooold.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>每个版人怎么都这么少？</title>
+      <link>https://www.newsmth.net/nForum/article/Tooooold/527328</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Tooooold/527328</guid>
+      <author>qianyishi</author>
+      <pubDate>Sat, 19 Dec 2026 10:55:26 +0000</pubDate>
+      <description><![CDATA[如题，是出了什么大事儿么]]></description>
+    </item>
     <item>
       <title>像泼咖啡这种事情我是真理解不了</title>
       <link>https://www.newsmth.net/nForum/article/Tooooold/527326</link>
@@ -399,14 +407,6 @@
       <author>wwwlb2002</author>
       <pubDate>Thu, 03 Dec 2026 00:50:49 +0000</pubDate>
       <description><![CDATA[这两天在拿ai帮我整理硬盘上的音乐（乱七八糟下了有8千多首歌，胡乱堆着）<br/>我的电脑还是十多年前配的，用的也是当年装的win7 32位系统，好多年没升级过软硬件了。<br/>ai根据我的需求写了脚本让我在电脑上执行，前面写了3个版本都报错，我把报错画面拍照给它看，它说都是某个函数或者什么框架协议之类的我的系统不支持。然后它居然吐槽我，原话开头居然是“说实话，你的电脑太老了……”blabla抱怨了一堆，最后说将用最老版的什么协议给我写脚本，后来写的就都可以用了。]]></description>
-    </item>
-    <item>
-      <title>断代工程</title>
-      <link>https://www.newsmth.net/nForum/article/Tooooold/525969</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/525969</guid>
-      <author>hongyan2022</author>
-      <pubDate>Wed, 02 Dec 2026 20:07:09 +0000</pubDate>
-      <description><![CDATA[八千万XX可能渐渐要与世隔绝了<br/>一亿二XY 理论上还有机会]]></description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Motorbike</link>
     <description>摩托天地（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:57:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:54:20 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/motorbike.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>刚去补了个胎</title>
+      <link>https://www.newsmth.net/nForum/article/Motorbike/269533</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Motorbike/269533</guid>
+      <author>winnerstone1</author>
+      <pubDate>Sat, 19 Dec 2026 10:31:26 +0000</pubDate>
+      <description><![CDATA[后轮。本来一个很小的孔，打满气能跑一周。后来找个摩托店补胎，老板懒得拆轮子，胶条补的，没几个月又漏气。今天被告知，us的半热熔280一个，uy的400+。干脆火补，80块。淘宝查了一下，原厂胎110。一个小时，终于补好了<br/>--发自 水木拾光(android)]]></description>
+    </item>
     <item>
       <title>摩托消费税后移</title>
       <link>https://www.newsmth.net/nForum/article/Motorbike/269521</link>
@@ -399,14 +407,6 @@
       <author>ShGeng</author>
       <pubDate>Tue, 13 Oct 2026 07:21:30 +0000</pubDate>
       <description><![CDATA[看nwt150，明明是个150，架子做的和350类似，这是我最反感的小牛拉大车。<br/>偏偏nwt150现在销量很好。<br/>相反，nwf150，除了没有斜脚踏，大小就非常合适，偏偏销量很低。<br/>只能说明自己是个小众审美了]]></description>
-    </item>
-    <item>
-      <title>[讨论]张雪机车到底有多牛？</title>
-      <link>https://www.newsmth.net/nForum/article/Motorbike/269261</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Motorbike/269261</guid>
-      <author>tob</author>
-      <pubDate>Mon, 12 Oct 2026 09:34:48 +0000</pubDate>
-      <description><![CDATA[新闻说年度亚军，新突破。到底有多牛？车子到底好不好？]]></description>
     </item>
   </channel>
 </rss>
