@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 19:54:20 +0800",
+  "generated": "2026-12-20 00:57:35 +0800",
   "banned": false,
   "sources": [
     {
@@ -11,8 +11,8 @@
     {
       "key": "topten",
       "name": "今日十大热门话题",
-      "count": 10,
-      "status": "更新 +10"
+      "count": 9,
+      "status": "更新 +9"
     },
     {
       "key": "shida",
@@ -245,8 +245,8 @@
     {
       "key": "pictures",
       "name": "精彩贴图",
-      "count": 8,
-      "status": "更新 +8"
+      "count": 7,
+      "status": "更新 +7"
     }
   ]
 }
