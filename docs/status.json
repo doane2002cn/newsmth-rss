@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 05:11:58 +0800",
+  "generated": "2026-12-20 12:47:21 +0800",
   "banned": false,
   "sources": [
     {
@@ -29,7 +29,7 @@
     {
       "key": "baking",
       "name": "烘焙坊",
-      "count": 47,
+      "count": 49,
       "status": "更新 +20"
     },
     {
@@ -173,7 +173,7 @@
     {
       "key": "older",
       "name": "养老",
-      "count": 51,
+      "count": 52,
       "status": "更新 +20"
     },
     {

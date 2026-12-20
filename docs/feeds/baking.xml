@@ -5,9 +5,24 @@
     <link>https://www.newsmth.net/nForum/board/Baking</link>
     <description>烘焙坊（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:11:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:47:21 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/baking.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>披萨</title>
+      <link>https://www.newsmth.net/nForum/article/Baking/121008</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Baking/121008</guid>
+      <author>TexasPotato</author>
+      <pubDate>Sun, 20 Dec 2026 00:50:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>新做的意大利焗面</title>
+      <link>https://www.newsmth.net/nForum/article/Baking/121006</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Baking/121006</guid>
+      <author>TexasPotato</author>
+      <pubDate>Sun, 20 Dec 2026 00:33:50 +0000</pubDate>
+      <description><![CDATA[att]]></description>
+    </item>
     <item>
       <title>版面积分变更记录</title>
       <link>https://www.newsmth.net/nForum/article/Baking/121004</link>
