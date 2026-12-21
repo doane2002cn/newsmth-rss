@@ -5,9 +5,46 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:28:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:17:52 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>居家</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567897</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567897</guid>
+      <author>nextworld8</author>
+      <pubDate>Mon, 21 Dec 2026 05:13:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>健身</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567891</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567891</guid>
+      <author>QiongAiCuo</author>
+      <pubDate>Mon, 21 Dec 2026 03:20:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>河道漫步好悠闲</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567884</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567884</guid>
+      <author>whh726</author>
+      <pubDate>Mon, 21 Dec 2026 02:47:46 +0000</pubDate>
+      <description><![CDATA[re<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>圣诞女孩</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567842</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567842</guid>
+      <author>inikang</author>
+      <pubDate>Mon, 21 Dec 2026 00:46:45 +0000</pubDate>
+      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>做头发</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567837</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567837</guid>
+      <author>rwgcz</author>
+      <pubDate>Sun, 20 Dec 2026 23:40:05 +0000</pubDate>
+    </item>
     <item>
       <title>马上停机维护，发个美女，祝愿水木还能活过来</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/567824</link>
@@ -355,41 +392,6 @@
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567478</guid>
       <author>Gig0Ogreen</author>
       <pubDate>Wed, 16 Dec 2026 23:22:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>体操队员</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567478</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567478</guid>
-      <author>Gig0Ogreen</author>
-      <pubDate>Wed, 16 Dec 2026 23:22:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>米白灰</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567464</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567464</guid>
-      <author>caimi</author>
-      <pubDate>Wed, 16 Dec 2026 21:23:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>米白灰</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567464</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567464</guid>
-      <author>caimi</author>
-      <pubDate>Wed, 16 Dec 2026 21:23:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>居家</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567461</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/FashionShow/567461</guid>
-      <author>nextworld8</author>
-      <pubDate>Wed, 16 Dec 2026 16:23:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>居家</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567461</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567461</guid>
-      <author>nextworld8</author>
-      <pubDate>Wed, 16 Dec 2026 16:23:48 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Food</link>
     <description>我爱吃，我想吃（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:28:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:17:52 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/food.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>猪肉这么便宜怎么猪肉菜很少见呢</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784339</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1784339</guid>
+      <author>inception10</author>
+      <pubDate>Mon, 21 Dec 2026 04:47:26 +0000</pubDate>
+      <description><![CDATA[现在猪肉这么便宜，为什么餐厅里的猪肉菜这么少见呢？什么里脊之类的，几乎很少呀，感觉大部分还是鸡肉鸭肉呀]]></description>
+    </item>
+    <item>
+      <title>冬笋炖鸡</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784332</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1784332</guid>
+      <author>Vegetarian</author>
+      <pubDate>Mon, 21 Dec 2026 03:38:37 +0000</pubDate>
+      <description><![CDATA[一只散养散放的雪峰山乌骨鸡，切块洗净，加入半锅矿泉水，大火烧开，浮出血沫，转慢火，放入生姜，一点白酒。慢炖一小时，加入事先焯水的冬笋片，继续炖个十分钟，加盐出锅。]]></description>
+    </item>
     <item>
       <title>虎皮把子肉</title>
       <link>https://www.newsmth.net/nForum/article/Food/1784290</link>
@@ -390,22 +406,6 @@
       <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783673</guid>
       <author>phoenixhills</author>
       <pubDate>Wed, 09 Dec 2026 06:19:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>哪部分羊肉最好吃</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783659</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783659</guid>
-      <author>P66</author>
-      <pubDate>Tue, 08 Dec 2026 11:57:11 +0000</pubDate>
-      <description><![CDATA[羊蝎子羊杂羊手把肉<br/>羊鞭]]></description>
-    </item>
-    <item>
-      <title>郫县豆瓣哪家好?</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783650</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783650</guid>
-      <author>xxfog</author>
-      <pubDate>Tue, 08 Dec 2026 07:43:15 +0000</pubDate>
-      <description><![CDATA[rt]]></description>
     </item>
   </channel>
 </rss>
