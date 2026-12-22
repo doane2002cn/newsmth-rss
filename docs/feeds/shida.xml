@@ -5,9 +5,49 @@
     <link>https://www.newsmth.net/nForum/board/ShiDa</link>
     <description>近期热帖（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/shida.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[AutoWorld] 难道空气滤空调滤你们都是找人换？</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190793</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190793</guid>
+      <author>deliver</author>
+      <pubDate>Tue, 22 Dec 2026 03:41:02 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>什么BMW收1000多？你们太有钱了！<br/>我都是自己动手，pdd 9.9的空气滤空调滤<br/>自己15分钟搞定？<br/>--发自 水木拾光(android)]]></description>
+    </item>
+    <item>
+      <title>[Geography] 北京市昌平区vs澳大利亚</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190792</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190792</guid>
+      <author>deliver</author>
+      <pubDate>Tue, 22 Dec 2026 01:41:02 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】]]></description>
+    </item>
+    <item>
+      <title>[METech] DUV的卡脖子很快落地也更加危险</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190791</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190791</guid>
+      <author>deliver</author>
+      <pubDate>Mon, 21 Dec 2026 23:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>EUV，的落地以及7nm，5nm都没有研发成功，所以，有没有都问题不大。<br/>最可怕的是DUV，而且是浸没式的，现在是绝对主力。<br/>美国现在参议院已经批准，众议院很快要表决，几乎没有悬念。<br/>就是大名鼎鼎的match act，完全禁止浸没式DUV，所有型号，那么，国内除了囤积的，后面想2028或者2029年之后的扩产就很难了。<br/>这个比其他卡脖子都危险多了。]]></description>
+    </item>
+    <item>
+      <title>[FashionShow] 海航，从不让人失望</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190789</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190789</guid>
+      <author>deliver</author>
+      <pubDate>Mon, 21 Dec 2026 22:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>[OurEstate] 上海地铁涨价数据</title>
+      <link>https://www.newsmth.net/nForum/article/ShiDa/190788</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190788</guid>
+      <author>deliver</author>
+      <pubDate>Mon, 21 Dec 2026 22:41:01 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>直接不出行了]]></description>
+    </item>
     <item>
       <title>[FamilyLife] 是不是都老了？</title>
       <link>https://www.newsmth.net/nForum/article/ShiDa/190787</link>
@@ -367,46 +407,6 @@
       <author>deliver</author>
       <pubDate>Sat, 19 Dec 2026 21:41:01 +0000</pubDate>
       <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>att]]></description>
-    </item>
-    <item>
-      <title>[Geography] 敢把首都放在边界附近天子守国门的只有明朝和新中</title>
-      <link>https://www.newsmth.net/nForum/article/ShiDa/190735</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190735</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 19 Dec 2026 20:41:00 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>敢把首都放在边界附近天子守国门的只有明朝和新中国]]></description>
-    </item>
-    <item>
-      <title>[AI] 训练数据卡了国产AI的脖子</title>
-      <link>https://www.newsmth.net/nForum/article/ShiDa/190734</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190734</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 19 Dec 2026 19:41:01 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>干了三年基座大模型开发，参与的模型跟claude、chatgpt、gemini的差距越拉越大，不吐不快。<br/>大模型提升性能有四方面：训练算力、训练数据、训练算法、工程闭环。<br/>最近这口闷气就憋在数据上。<br/>训练数据有三要素：数量、质量、维度。<br/>私企收集数据实在是太难、太贵、太慢了。其中，贵还是三者最不足道的一点，另外两点更头疼。<br/>我们的训练数据有四类：会议论文(收集较易、价格较低)、期刊(收集较难、价格贵)、书籍(收集很难、价格很贵)、网页信息(国内网页容易买和爬；国外网站也有版权问题，买和爬也受限)。<br/>在我的信息圈里，各个公司都面临信息版权、收集速度、收集成本的问题。<br/>真希望国家能牵头建立和维护一个国家级AI训练数据库，负责收集、维护，特别是外国的图书和网页数据。<br/>各家大模型公司付费使用，只要不承担版权问题，解决期刊和图书的收集难度，以及国外爬虫带宽。<br/>各个公司就把注意力集中在数据清洗上。<br/>要是真有这么一个国家级AI训练数据库，国产大模型性能就能起飞。]]></description>
-    </item>
-    <item>
-      <title>[METech] 从底线思维考虑，如果我们正面攻坚没有取得预期突破，</title>
-      <link>https://www.newsmth.net/nForum/article/ShiDa/190733</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190733</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 19 Dec 2026 18:41:00 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>比如，如果我们其他方面都突破了，但就是极紫外光刻机没突破，人家又就是不卖，咋弄？<br/>投入的全白搭了，就差最关键一环，被死死卡住。<br/>计将安出？]]></description>
-    </item>
-    <item>
-      <title>[Older] 冬天有暖气，夏天有空调，任何地方都适合养老</title>
-      <link>https://www.newsmth.net/nForum/article/ShiDa/190732</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190732</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 19 Dec 2026 18:41:00 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>主要是身边有无三五好友，有自己的喜好]]></description>
-    </item>
-    <item>
-      <title>[Stock] 根源是制度没有把好企业留下来</title>
-      <link>https://www.newsmth.net/nForum/article/ShiDa/190731</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ShiDa/190731</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 19 Dec 2026 18:41:00 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>假如上市公司都是暴利好企业，股民想不赚钱都难<br/>就目前最该改的是制度，让垃圾企业不能过会，上市的垃圾企业早退市]]></description>
     </item>
   </channel>
 </rss>

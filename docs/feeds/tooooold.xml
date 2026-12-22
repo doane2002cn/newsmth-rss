@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Tooooold</link>
     <description>五十知天命（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/tooooold.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>定了，今天要吃羊肉馅饺子</title>
+      <link>https://www.newsmth.net/nForum/article/Tooooold/527615</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Tooooold/527615</guid>
+      <author>shuiyouli</author>
+      <pubDate>Tue, 22 Dec 2026 01:02:29 +0000</pubDate>
+      <description><![CDATA[冬至大如年]]></description>
+    </item>
+    <item>
+      <title>怀念插里磕磕</title>
+      <link>https://www.newsmth.net/nForum/article/Tooooold/527613</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Tooooold/527613</guid>
+      <author>hongyan2022</author>
+      <pubDate>Mon, 21 Dec 2026 22:50:27 +0000</pubDate>
+      <description><![CDATA[和党呢 又找了一位帅哥 到处和人辩论<br/>虽然逻辑上也很紧密<br/>但是 那种连绵不绝的 哇啦哇啦 的感觉<br/>不是插里磕磕的那种了]]></description>
+    </item>
     <item>
       <title>Term 咋突然登录不了了？</title>
       <link>https://www.newsmth.net/nForum/article/Tooooold/527498</link>
@@ -391,22 +407,6 @@
       <author>Tongyanghao</author>
       <pubDate>Thu, 03 Dec 2026 13:20:41 +0000</pubDate>
       <description><![CDATA[现在大家感觉就是这个状态。]]></description>
-    </item>
-    <item>
-      <title>还想工作吗？</title>
-      <link>https://www.newsmth.net/nForum/article/Tooooold/526131</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/526131</guid>
-      <author>jianpeng</author>
-      <pubDate>Thu, 03 Dec 2026 10:23:21 +0000</pubDate>
-      <description><![CDATA[还有啥工作愿意用？<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>出来了体检报告</title>
-      <link>https://www.newsmth.net/nForum/article/Tooooold/526020</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Tooooold/526020</guid>
-      <author>ohiostate</author>
-      <pubDate>Thu, 03 Dec 2026 02:47:01 +0000</pubDate>
-      <description><![CDATA[除了尿酸和总胆固醇稍微偏高一点，其他都正常。1973年出生的男性。这算不错的身体了吧？]]></description>
     </item>
   </channel>
 </rss>

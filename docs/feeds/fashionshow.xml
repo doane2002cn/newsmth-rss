@@ -5,9 +5,32 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:31:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:34:06 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>怎么搭讪</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567998</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567998</guid>
+      <author>inikang</author>
+      <pubDate>Tue, 22 Dec 2026 01:54:18 +0000</pubDate>
+      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>扭</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567991</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567991</guid>
+      <author>PhoneMan</author>
+      <pubDate>Tue, 22 Dec 2026 00:14:17 +0000</pubDate>
+      <description><![CDATA[如图<br/>--发自 水木拾光(android)]]></description>
+    </item>
+    <item>
+      <title>制服侧脸杀</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/567989</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567989</guid>
+      <author>rwgcz</author>
+      <pubDate>Mon, 21 Dec 2026 23:51:52 +0000</pubDate>
+    </item>
     <item>
       <title>和邻居小酌</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/567975</link>
@@ -370,27 +393,6 @@
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567582</guid>
       <author>silimi</author>
       <pubDate>Thu, 17 Dec 2026 09:50:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>下班</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567579</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567579</guid>
-      <author>rwgcz</author>
-      <pubDate>Thu, 17 Dec 2026 09:13:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>直把灯光作月光</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567578</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567578</guid>
-      <author>rwgcz</author>
-      <pubDate>Thu, 17 Dec 2026 09:08:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>秋色</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/567567</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/567567</guid>
-      <author>caimi</author>
-      <pubDate>Thu, 17 Dec 2026 07:46:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
