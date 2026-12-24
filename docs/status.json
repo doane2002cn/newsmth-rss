@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24 09:22:28 +0800",
+  "generated": "2026-12-24 18:08:39 +0800",
   "banned": false,
   "sources": [
     {
@@ -191,7 +191,7 @@
     {
       "key": "pregnancy",
       "name": "怀孕",
-      "count": 48,
+      "count": 49,
       "status": "更新 +20"
     },
     {
@@ -209,7 +209,7 @@
     {
       "key": "single",
       "name": "光协",
-      "count": 48,
+      "count": 49,
       "status": "更新 +20"
     },
     {

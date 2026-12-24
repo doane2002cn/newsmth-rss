@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Boy</link>
     <description>老男孩（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:22:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:08:39 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/boy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>今天的消耗</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1311398</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Boy/1311398</guid>
+      <author>sherry2010</author>
+      <pubDate>Thu, 24 Dec 2026 08:35:01 +0000</pubDate>
+      <description><![CDATA[这个是一个在多多的朋友。<br/>看了一下我们部门用量最高的是 4.59亿~]]></description>
+    </item>
+    <item>
+      <title>本版出了什么问题</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1311391</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Boy/1311391</guid>
+      <author>liangf</author>
+      <pubDate>Thu, 24 Dec 2026 02:14:09 +0000</pubDate>
+      <description><![CDATA[APP里面看到的是几个月前的帖子]]></description>
+    </item>
     <item>
       <title>跟几个前同事讨论了一下AI</title>
       <link>https://www.newsmth.net/nForum/article/Boy/1311382</link>
@@ -391,22 +407,6 @@
       <author>sherry2010</author>
       <pubDate>Mon, 07 Dec 2026 01:13:15 +0000</pubDate>
       <description><![CDATA[下的美，下的快<br/>第二天又是大晴天<br/>温度也没有很低<br/>简直是最佳雪<br/>到处都美美的<br/>雪又狠湿润，很适合做雪人]]></description>
-    </item>
-    <item>
-      <title>挖坑~ 这场雪真是太美了</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1311073</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Boy/1311073</guid>
-      <author>sherry2010</author>
-      <pubDate>Mon, 07 Dec 2026 01:13:15 +0000</pubDate>
-      <description><![CDATA[下的美，下的快<br/>第二天又是大晴天<br/>温度也没有很低<br/>简直是最佳雪<br/>到处都美美的<br/>雪又狠湿润，很适合做雪人]]></description>
-    </item>
-    <item>
-      <title>明天将是我人生中很有历史意义的一天</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1311070</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1311070</guid>
-      <author>bluezxz</author>
-      <pubDate>Sun, 06 Dec 2026 14:19:42 +0000</pubDate>
-      <description><![CDATA[经过自己慎重反复的考虑，在家人的支持下，我决定：停下工作，好好休息，把精力还给自己、还给家人。<br/>上周四微信跟领导提出了这个想法。周五老领导来劝说；明天直属领导见面谈，可能还有其它领导来劝说，过程中可能会被PUA、会被道德绑架；但是我真的想好了。<br/>我已经付出了很多很多，我不想透支我的身体了。在这个项目里投入了两年，尽力了，没有亏欠谁。]]></description>
     </item>
   </channel>
 </rss>

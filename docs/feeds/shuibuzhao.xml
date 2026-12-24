@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Shuibuzhao</link>
     <description>失眠（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:22:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:08:39 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/shuibuzhao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>本人从来没有失眠过，嗯</title>
+      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59787</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Shuibuzhao/59787</guid>
+      <author>Yuqiu2027</author>
+      <pubDate>Thu, 24 Dec 2026 01:43:30 +0000</pubDate>
+      <description><![CDATA[睡前心理别装事情，<br/>如果有牵挂的事情，写在记事本上，把大脑随时清空，<br/>大脑资源是很珍贵的，要用于思考，而不是记忆日常事务安排等，能记录在记事本上的，就不要占用脑力资源。<br/>空空如也，你躺床上不睡觉，你要干啥?]]></description>
+    </item>
     <item>
       <title>咋弄</title>
       <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59785</link>
@@ -399,14 +407,6 @@
       <author>lao7</author>
       <pubDate>Fri, 30 Oct 2026 11:16:05 +0000</pubDate>
       <description><![CDATA[循环干不会辜负大亏党的]]></description>
-    </item>
-    <item>
-      <title>失眠打卡</title>
-      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59606</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59606</guid>
-      <author>urelive</author>
-      <pubDate>Fri, 30 Oct 2026 02:13:42 +0000</pubDate>
-      <description><![CDATA[滴<br/>…]]></description>
     </item>
   </channel>
 </rss>
