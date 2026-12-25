@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:40:53 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>以项目论英雄</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048541</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048541</guid>
+      <author>IDL</author>
+      <pubDate>Fri, 25 Dec 2026 14:54:17 +0000</pubDate>
+      <description><![CDATA[是不是能促进科研进步？<br/>--发自 水木拾光(android)]]></description>
+    </item>
+    <item>
+      <title>冯巩因年龄原因不再担任 (转载)</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048533</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048533</guid>
+      <author>halcyon</author>
+      <pubDate>Fri, 25 Dec 2026 13:42:18 +0000</pubDate>
+      <description><![CDATA[【 以下文字转载自 NewExpress 讨论区 】]]></description>
+    </item>
     <item>
       <title>看了版上的帖子触目惊心</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1048510</link>
@@ -387,22 +403,6 @@
       <author>treeflowerer</author>
       <pubDate>Wed, 23 Dec 2026 02:49:19 +0000</pubDate>
       <description><![CDATA[有点不懂，这两个不冲突吗？]]></description>
-    </item>
-    <item>
-      <title>海淀区，新招一名博后补贴8万，留区工作补贴3万</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1047862</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1047862</guid>
-      <author>babu2015</author>
-      <pubDate>Wed, 23 Dec 2026 01:14:51 +0000</pubDate>
-      <description><![CDATA[。]]></description>
-    </item>
-    <item>
-      <title>吉林大学辟谣：系校外人员划伤我校一名博士</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1047858</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1047858</guid>
-      <author>babu2015</author>
-      <pubDate>Wed, 23 Dec 2026 00:51:58 +0000</pubDate>
-      <description><![CDATA[受伤博士表示不认识持刀伤人者。]]></description>
     </item>
   </channel>
 </rss>
