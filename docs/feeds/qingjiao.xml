@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:40:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:04:59 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>这是认真的吗？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048545</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048545</guid>
+      <author>above</author>
+      <pubDate>Sat, 26 Dec 2026 00:40:11 +0000</pubDate>
+      <description><![CDATA[案例四：某大学机械学院李某套取科研经费违规吃喝。李某从科研经费中为课题组9名硕士研究生每人多发补助500元，要求学生交回多发的500元，用于课题组40余人聚餐。李某在学校与其谈话了解上述情况时，未如实向组织说明情况。李某受到处分，责令退缴违规套取的费用。<br/>academic oligarchs可是随便一顿饭都好几万<br/>--发自 水木拾光(android)]]></description>
+    </item>
     <item>
       <title>以项目论英雄</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1048541</link>
@@ -395,14 +403,6 @@
       <author>HLWJSJ</author>
       <pubDate>Wed, 23 Dec 2026 03:02:00 +0000</pubDate>
       <description><![CDATA[老美IT烧钱占比超过GDP 6%，速度3倍互联网， 27年 AI会整体降温，全球都是跟着老美行事。]]></description>
-    </item>
-    <item>
-      <title>文章发表之前，可以先专利？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1047891</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1047891</guid>
-      <author>treeflowerer</author>
-      <pubDate>Wed, 23 Dec 2026 02:49:19 +0000</pubDate>
-      <description><![CDATA[有点不懂，这两个不冲突吗？]]></description>
     </item>
   </channel>
 </rss>

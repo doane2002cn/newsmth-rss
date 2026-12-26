@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:40:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:04:59 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>圣诞穿搭</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/568502</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568502</guid>
+      <author>CR400AF</author>
+      <pubDate>Sat, 26 Dec 2026 00:02:06 +0000</pubDate>
+      <description><![CDATA[如何]]></description>
+    </item>
     <item>
       <title>初恋高考刚结束在家拍的照片，打几分？</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/568467</link>
@@ -376,13 +384,6 @@
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568072</guid>
       <author>rwgcz</author>
       <pubDate>Tue, 22 Dec 2026 13:07:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>电梯自拍</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/568070</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568070</guid>
-      <author>rwgcz</author>
-      <pubDate>Tue, 22 Dec 2026 13:06:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
