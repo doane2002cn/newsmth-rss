@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/topten</link>
     <description>今日十大热门话题（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:39:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:41:57 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/topten.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>如果美国率先研发出AGI，并引发真正的工业革命，我们如何应对？</title>
+      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767826667</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FamilyLife/1767826667</guid>
+      <author>bitstone</author>
+      <pubDate>Sat, 26 Dec 2026 16:37:10 +0000</pubDate>
+      <description><![CDATA[借人气问]]></description>
+    </item>
     <item>
       <title>上海打车新政的基本逻辑</title>
       <link>https://www.newsmth.net/nForum/article/AutoWorld/1945365818</link>
@@ -41,35 +49,27 @@
       <description><![CDATA[价格遥遥领先全国，快赶上日本了。<br/>除了港澳地区<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
-      <title>如果美国率先研发出AGI，并引发真正的工业革命，我们如何应对？</title>
-      <link>https://www.newsmth.net/nForum/article/FamilyLife/1767826667</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FamilyLife/1767826667</guid>
-      <author>bitstone</author>
-      <pubDate>Sat, 26 Dec 2026 16:37:10 +0000</pubDate>
-      <description><![CDATA[借人气问]]></description>
-    </item>
-    <item>
-      <title>如果我们继续不加息，但拉升物价，会有什么现象</title>
-      <link>https://www.newsmth.net/nForum/article/OurEstate/3553815</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/OurEstate/3553815</guid>
-      <author>HLWJSJ</author>
-      <pubDate>Sat, 26 Dec 2026 16:00:55 +0000</pubDate>
-      <description><![CDATA[全球都在通账，屡次加息，加的小日本 澳洲 老美房市暴跌<br/>我们懒忍住不加息，提升物价，会有什么现象？<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>三岁孩子甲流，有没有适合孩子吃的奥司他韦，京东上都是75？</title>
-      <link>https://www.newsmth.net/nForum/article/ChildEducation/2604491</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/ChildEducation/2604491</guid>
-      <author>qiyubo007</author>
-      <pubDate>Sat, 26 Dec 2026 16:09:42 +0000</pubDate>
-      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
       <title>汪汪队6月8日4000点托市造就了这场爆拉爆跌</title>
       <link>https://www.newsmth.net/nForum/article/Stock/11681717</link>
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Stock/11681717</guid>
       <author>Faintbutter</author>
       <pubDate>Sat, 26 Dec 2026 16:01:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>2026年底，有需要了解小区成交价格，回帖，我来回复</title>
+      <link>https://www.newsmth.net/nForum/article/OurEstate/3549916</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/OurEstate/3549916</guid>
+      <author>HLWJSJ</author>
+      <pubDate>Sat, 26 Dec 2026 17:05:53 +0000</pubDate>
+      <description><![CDATA[前两天没法贴图，所以有一些版友的信息覆盖没法回复，快2026年底了，有需要了解小区成交价格，回帖，我来回复]]></description>
+    </item>
+    <item>
+      <title>G20国家人均肉类和蔬菜使用量 (转载)</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784602</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1784602</guid>
+      <author>beihainan</author>
+      <pubDate>Sat, 26 Dec 2026 20:26:17 +0000</pubDate>
+      <description><![CDATA[【 以下文字转载自 NewExpress 讨论区 】<br/>--发自 ismth(丝滑版)]]></description>
     </item>
     <item>
       <title>看我用ai画的电路板怎么样</title>
@@ -80,11 +80,12 @@
       <description><![CDATA[感觉挺好玩的，以后有啥想法直接就在硬件上验证了]]></description>
     </item>
     <item>
-      <title>本地Ai无限token越来越有的搞了</title>
-      <link>https://www.newsmth.net/nForum/article/CompMarket/544357964</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/CompMarket/544357964</guid>
-      <author>jieda</author>
-      <pubDate>Sat, 26 Dec 2026 16:12:13 +0000</pubDate>
+      <title>居然第一次拆辅助轮就会骑车了</title>
+      <link>https://www.newsmth.net/nForum/article/Children/932752910</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Children/932752910</guid>
+      <author>yellowChange</author>
+      <pubDate>Sat, 26 Dec 2026 18:18:17 +0000</pubDate>
+      <description><![CDATA[之前骑的也不多，但是骑了一两周的平衡车（没有脚踏那种小车），期间看到过滑行一小段<br/>拆了辅助轮，扶了几段，然后慢慢松开居然能自己骑，最长的骑了五分钟，最后如果不截停可以一直骑下去<br/>--发自 ismth(丝滑版)]]></description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Memory</link>
     <description>似水流年（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:39:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:41:57 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/memory.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>命运啊</title>
+      <link>https://www.newsmth.net/nForum/article/Memory/197662</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Memory/197662</guid>
+      <author>yulin2</author>
+      <pubDate>Sat, 26 Dec 2026 17:58:09 +0000</pubDate>
+      <description><![CDATA[我没有哪怕一张贴合我自己的照片。。。。。。。。。。。。。<br/>唯一的一张，，，， 却被婆婆弄丢<br/>这些奇奇怪怪的照片，是浪费了我多少时间和感情。。。。。。。。。。。]]></description>
+    </item>
     <item>
       <title>一个封面</title>
       <link>https://www.newsmth.net/nForum/article/Memory/197661</link>
@@ -395,14 +403,6 @@
       <author>zone</author>
       <pubDate>Tue, 22 Dec 2026 01:13:34 +0000</pubDate>
       <description><![CDATA[18岁上大学前时间很慢，感觉小时候时光很美好，小学阶段就特别长，可回忆的美好很多<br/>40以后时间过得很快，几乎没有美好回忆了，大家有同感吗]]></description>
-    </item>
-    <item>
-      <title>段永平的感悟</title>
-      <link>https://www.newsmth.net/nForum/article/Memory/196949</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Memory/196949</guid>
-      <author>DDOO</author>
-      <pubDate>Mon, 21 Dec 2026 15:16:14 +0000</pubDate>
-      <description><![CDATA[永远不要用你需要的钱<br/>去赌你不需要的钱。<br/>这是贫穷的开始。<br/>其实我也不愿意慢慢的变富，<br/>我是不知道怎么才能快速变富而已。<br/>------段永平 ???]]></description>
     </item>
   </channel>
 </rss>

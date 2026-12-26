@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 01:39:15 +0800",
+  "generated": "2026-12-27 05:41:57 +0800",
   "banned": false,
   "sources": [
     {
@@ -245,8 +245,8 @@
     {
       "key": "pictures",
       "name": "精彩贴图",
-      "count": 5,
-      "status": "更新 +5"
+      "count": 6,
+      "status": "更新 +6"
     }
   ]
 }
