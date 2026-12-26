@@ -5,9 +5,23 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:45:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:39:15 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>牛仔裤来一张</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/568576</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568576</guid>
+      <author>rubbest</author>
+      <pubDate>Sat, 26 Dec 2026 13:51:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>陪老婆和小姨子逛街</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/568575</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568575</guid>
+      <author>nextworld8</author>
+      <pubDate>Sat, 26 Dec 2026 12:49:27 +0000</pubDate>
+    </item>
     <item>
       <title>居家日常</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/568561</link>
@@ -372,22 +386,6 @@
       <author>whh726</author>
       <pubDate>Wed, 23 Dec 2026 06:37:29 +0000</pubDate>
       <description><![CDATA[午后]]></description>
-    </item>
-    <item>
-      <title>发一个</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/568140</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568140</guid>
-      <author>O8333</author>
-      <pubDate>Wed, 23 Dec 2026 06:13:20 +0000</pubDate>
-      <description><![CDATA[呢？<br/>本中想看真人美照<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>今日女友</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/568138</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568138</guid>
-      <author>silimi</author>
-      <pubDate>Wed, 23 Dec 2026 06:11:26 +0000</pubDate>
-      <description><![CDATA[绝对不是AI<br/>我自己拍的]]></description>
     </item>
   </channel>
 </rss>
