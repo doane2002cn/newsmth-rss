@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:02:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:38:57 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>靠科吃科，靠基吃基，靠股吃股，靠博吃博</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048866</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048866</guid>
+      <author>letitbe321</author>
+      <pubDate>Sun, 27 Dec 2026 13:36:35 +0000</pubDate>
+      <description><![CDATA[rt]]></description>
+    </item>
     <item>
       <title>Nature网络安全事件</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1048846</link>
@@ -396,14 +404,6 @@
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048215</guid>
       <author>niumiu</author>
       <pubDate>Thu, 24 Dec 2026 08:06:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>杰青院士的价值不在于做光刻机</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048204</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048204</guid>
-      <author>VDJ</author>
-      <pubDate>Thu, 24 Dec 2026 07:03:49 +0000</pubDate>
-      <description><![CDATA[跟着别人屁股后面没啥意思<br/>要的是弯道超车，颠覆式创新，拿出来吓死人的成果<br/>这样才能就一击必杀]]></description>
     </item>
   </channel>
 </rss>
