@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Book</link>
     <description>书籍（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:41:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:31:21 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/book.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>生命中不能承受之轻哪个译本好</title>
+      <link>https://www.newsmth.net/nForum/article/Book/83984</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Book/83984</guid>
+      <author>chaye</author>
+      <pubDate>Sat, 26 Dec 2026 23:58:37 +0000</pubDate>
+      <description><![CDATA[许钧和韩少功<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>聊聊琼瑶</title>
       <link>https://www.newsmth.net/nForum/article/Book/83957</link>
@@ -397,14 +405,6 @@
       <author>lele20260212</author>
       <pubDate>Tue, 09 Jun 2026 01:58:58 +0000</pubDate>
       <description><![CDATA[众所周知，短视频（影像）对于视觉听觉的刺激远远超过书籍，<br/>对于看惯了抖音，B站的视频，往往很难静下心来阅读书籍。<br/>看静静地书籍，有时还不如看B站的讲解，有声音有图像有文字。<br/>感觉，阅读的时代已经过去了。人人捧着一本书，已经不可能了。]]></description>
-    </item>
-    <item>
-      <title>《昭明文选》，真看不懂呀！</title>
-      <link>https://www.newsmth.net/nForum/article/Book/83429</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Book/83429</guid>
-      <author>lele20260212</author>
-      <pubDate>Tue, 02 Jun 2026 01:18:14 +0000</pubDate>
-      <description><![CDATA[《昭明文选》的评价很高，已经也很美。<br/>说是看原版（竖体字）才是原汁原味。<br/>但是自己真是看不懂呀！密密麻麻的古文。]]></description>
     </item>
   </channel>
 </rss>

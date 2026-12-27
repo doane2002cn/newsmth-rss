@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 05:41:57 +0800",
+  "generated": "2026-12-27 13:31:21 +0800",
   "banned": false,
   "sources": [
     {
@@ -47,7 +47,7 @@
     {
       "key": "book",
       "name": "书籍",
-      "count": 52,
+      "count": 53,
       "status": "更新 +20"
     },
     {
@@ -245,8 +245,8 @@
     {
       "key": "pictures",
       "name": "精彩贴图",
-      "count": 6,
-      "status": "更新 +6"
+      "count": 8,
+      "status": "更新 +8"
     }
   ]
 }

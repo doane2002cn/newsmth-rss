@@ -5,9 +5,49 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:41:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:31:21 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>其实很多大组的工作，大家默认是当故事会看的。</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048807</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048807</guid>
+      <author>FiftyCent</author>
+      <pubDate>Sun, 27 Dec 2026 05:20:10 +0000</pubDate>
+      <description><![CDATA[比如美帝的一些明星科学家。]]></description>
+    </item>
+    <item>
+      <title>学生说要查我全部论文，怎么办</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048785</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048785</guid>
+      <author>amaoadiao</author>
+      <pubDate>Sun, 27 Dec 2026 04:26:16 +0000</pubDate>
+      <description><![CDATA[学生今天给我发来一条微信<br/>“检索我导师整个学术生涯中公开发表的所有论文，逐篇审查其研究方法、原始数据的可验证性、统计学错误、图片重复使用、引用真实性及潜在的学术不端问题，交叉对比历年研究成果，针对每一处疑点提供原文出处及证据，最终生成一份详细的学术审查报告。”<br/>怎么办，好慌<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>Springer 出版社网站下线了几天，赶上西方圣诞节，没人管了</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048781</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048781</guid>
+      <author>babu2015</author>
+      <pubDate>Sun, 27 Dec 2026 04:06:18 +0000</pubDate>
+      <description><![CDATA[。包括nature 系列]]></description>
+    </item>
+    <item>
+      <title>这一波AI 核验 才是真的对顶刊祛魅~！</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048766</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048766</guid>
+      <author>G1001</author>
+      <pubDate>Sun, 27 Dec 2026 02:31:09 +0000</pubDate>
+      <description><![CDATA[所有牛鬼蛇神 都现原形]]></description>
+    </item>
+    <item>
+      <title>彭慧胜第三篇NS被打假</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1048742</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048742</guid>
+      <author>fatcat</author>
+      <pubDate>Sun, 27 Dec 2026 00:03:32 +0000</pubDate>
+      <description><![CDATA[2026 年 1 月 7 日，上海交通大学孙浩团队联合复旦大学彭慧胜院士在《Nature》发表《High-voltage anode-free sodium–sulfur batteries》（Nature 649, 353–359），提出 S/SCl? 高价态硫反应配无负极结构的 3.6 V 级钠硫电池，报告总电极能量密度最高 2021 Wh kg??、预估成本 5.03 美元/kWh。12 月 20 日前后，PubPeer 出现一条逐行核查的长评，直指质量守恒、欧姆定律、表征数据与原始数据透明性等多方面硬伤；截至发稿作者尚未回复，《Nature》未见编辑说明。质疑要点一、1,253.6 mg 铝箔记成 0 mg，放电量还超过全池钠库存。方法部分写明软包电池用六片 20 μm 铝箔（232.14 cm?），按密度 2.70 g cm?? 计重 1,253.6 mg，几乎是整个正极质量（700.0 mg）的两倍，扩展数据表 1 却填 0 mg。仅补回这一项，能量密度就从 226 降至 174.8 Wh kg??。更关键的是，无负极电池正极与裸铝都不含钠，全部可循环 Na? 只能来自 2.1 mL 电解液：按方法配方仅含 5.233 mmol Na?，对应法拉第极限 140.3 mAh，即便按字面的 4.5 M 算也只有 253.3 mAh；而扩展数据图 7c 显示充电 336.0 mAh、放电 273.3 mAh，双双超出全电池钠库存。]]></description>
+    </item>
     <item>
       <title>黎曼猜想虽然AI了</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1048732</link>
@@ -364,44 +404,6 @@
       <author>casif</author>
       <pubDate>Thu, 24 Dec 2026 02:45:58 +0000</pubDate>
       <description><![CDATA[听过一些，很多院士或者行业内传说的牛人出了很多文章和宣传的技术成果，等华为找上门合作的时候，他们就推三倒四的不愿意合作。因为他们怕在华为面前丢脸，怕被华为里面一些高手给揭穿，有些可能知道就他这样的水平还不如华为里面的工程师。。。也可以说这些院士或专家也不缺钱，不愿意赚这个钱。指望院士攻克难题目前来看能战的不多。]]></description>
-    </item>
-    <item>
-      <title>赵丽颖获评艺术系列 正高（一级演员）</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048111</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048111</guid>
-      <author>wayfinder</author>
-      <pubDate>Thu, 24 Dec 2026 00:54:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>北大新当选院士马丁NC论文遭质疑，已提交撤稿申请</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048095</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048095</guid>
-      <author>babu2015</author>
-      <pubDate>Wed, 23 Dec 2026 23:06:24 +0000</pubDate>
-      <description><![CDATA[随机数质疑]]></description>
-    </item>
-    <item>
-      <title>青门，年前考核能过吗，能睡得安稳吗</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048078</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048078</guid>
-      <author>abcdman</author>
-      <pubDate>Wed, 23 Dec 2026 15:37:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>基基复基基，椒们要搞基</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048071</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048071</guid>
-      <author>letitbe321</author>
-      <pubDate>Wed, 23 Dec 2026 14:27:05 +0000</pubDate>
-      <description><![CDATA[本子改八遍，还要跑关系]]></description>
-    </item>
-    <item>
-      <title>高悦老师是上帝亲自选中的宠儿</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048050</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048050</guid>
-      <author>isotropic</author>
-      <pubDate>Wed, 23 Dec 2026 12:23:31 +0000</pubDate>
-      <description><![CDATA[高老师人帅，985学校，年纪轻轻跟院士组团队领头羊，年纪轻轻上人民日报跟院士一起发表文章。去年电池专利还卖了大价钱。高老师还成了老板<br/>：论文2025年2月12日上线。上线第22天，永太科技签合同。第37天，复旦科研院公示KJCG-2025-007：高悦组三项专利打包转让给永太，评估价82万元，转让价1000万元，溢价12.2倍，一次性支付。<br/>2025年9月，永太设合资公司上海永太芯氟，高悦个人认缴200万，持股20%，第二大股东。2026年3月，永太董事会批了2.7亿的福建邵武补锂剂产线。]]></description>
     </item>
   </channel>
 </rss>

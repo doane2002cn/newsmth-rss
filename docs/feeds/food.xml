@@ -5,9 +5,32 @@
     <link>https://www.newsmth.net/nForum/board/Food</link>
     <description>我爱吃，我想吃（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:41:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:31:21 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/food.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>很多外卖小连锁店实际上都是个体户吗？</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784647</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1784647</guid>
+      <author>inception10</author>
+      <pubDate>Sun, 27 Dec 2026 04:34:14 +0000</pubDate>
+      <description><![CDATA[很多外卖上的连锁店，还以为是公司开的，一查营业执照居然都是个体户<br/>什么袁记云饺，什么曼玲粥]]></description>
+    </item>
+    <item>
+      <title>进口牛奶</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784629</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1784629</guid>
+      <author>chunzai</author>
+      <pubDate>Sat, 26 Dec 2026 23:59:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>突然想吃</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1784624</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1784624</guid>
+      <author>pangpang28</author>
+      <pubDate>Sat, 26 Dec 2026 22:42:03 +0000</pubDate>
+      <description><![CDATA[周至的粉蒸肉和魏斯理的培根薯条。<br/>已经很久没有迫切想吃的东西了。<br/>--发自 水木拾光(android)]]></description>
+    </item>
     <item>
       <title>吃羊肉会上瘾吗？</title>
       <link>https://www.newsmth.net/nForum/article/Food/1784613</link>
@@ -383,30 +406,6 @@
       <author>libero</author>
       <pubDate>Sun, 13 Dec 2026 03:35:50 +0000</pubDate>
       <description><![CDATA[一点盐和孜然就很美味了]]></description>
-    </item>
-    <item>
-      <title>羊肉抓饭</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783985</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1783985</guid>
-      <author>libero</author>
-      <pubDate>Sun, 13 Dec 2026 03:35:50 +0000</pubDate>
-      <description><![CDATA[一点盐和孜然就很美味了]]></description>
-    </item>
-    <item>
-      <title>北京有哪些好吃的饭馆</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783969</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1783969</guid>
-      <author>proware</author>
-      <pubDate>Sat, 12 Dec 2026 13:40:28 +0000</pubDate>
-      <description><![CDATA[之前有人发过帖子 有几家 我记下来 但忘记记哪里了 所以再问问]]></description>
-    </item>
-    <item>
-      <title>北京有哪些好吃的饭馆</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1783969</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1783969</guid>
-      <author>proware</author>
-      <pubDate>Sat, 12 Dec 2026 13:40:28 +0000</pubDate>
-      <description><![CDATA[之前有人发过帖子 有几家 我记下来 但忘记记哪里了 所以再问问]]></description>
     </item>
   </channel>
 </rss>
