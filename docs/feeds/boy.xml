@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Boy</link>
     <description>老男孩（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:38:57 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:55:46 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/boy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>这boy版第一次来</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1311474</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Boy/1311474</guid>
+      <author>yanjianyigai</author>
+      <pubDate>Sun, 27 Dec 2026 23:22:13 +0000</pubDate>
+      <description><![CDATA[看帖子，怎么都这么性感。<br/>以为是age版]]></description>
+    </item>
     <item>
       <title>之前的一件事情（转载）</title>
       <link>https://www.newsmth.net/nForum/article/Boy/1311462</link>
@@ -399,14 +407,6 @@
       <author>bluezxz</author>
       <pubDate>Fri, 11 Dec 2026 08:24:43 +0000</pubDate>
       <description><![CDATA[当前状态：事情悬着<br/>悬着本身就会持续消耗。]]></description>
-    </item>
-    <item>
-      <title>大家是不是可以写年终总结了！</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1311139</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1311139</guid>
-      <author>katelina</author>
-      <pubDate>Fri, 11 Dec 2026 07:27:25 +0000</pubDate>
-      <description><![CDATA[年底了<br/>版面积分也挺多<br/>可以搞起来了]]></description>
     </item>
   </channel>
 </rss>
