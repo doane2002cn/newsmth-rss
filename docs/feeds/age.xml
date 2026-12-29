@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Age</link>
     <description>大龄男女（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:58:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:09:07 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/age.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>无论找对象，还是找什么，最好找25岁以下，超过30的别碰</title>
+      <link>https://www.newsmth.net/nForum/article/Age/20421672</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Age/20421672</guid>
+      <author>shuiwoods</author>
+      <pubDate>Tue, 29 Dec 2026 07:19:20 +0000</pubDate>
+      <description><![CDATA[如题]]></description>
+    </item>
     <item>
       <title>三个月变化，少儿不宜！</title>
       <link>https://www.newsmth.net/nForum/article/Age/20421649</link>
@@ -396,14 +404,6 @@
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Age/20420796</guid>
       <author>aiworking</author>
       <pubDate>Fri, 11 Dec 2026 02:34:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>人到中年为什么干啥都不快乐</title>
-      <link>https://www.newsmth.net/nForum/article/Age/20420786</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Age/20420786</guid>
-      <author>robby213</author>
-      <pubDate>Thu, 10 Dec 2026 10:50:20 +0000</pubDate>
-      <description><![CDATA[欲买桂花同载酒，终不似，少年游。]]></description>
     </item>
   </channel>
 </rss>
