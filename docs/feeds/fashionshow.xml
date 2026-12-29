@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:28:28 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>老A8，比年轻的时候更有风韵</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/568994</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568994</guid>
+      <author>rwgcz</author>
+      <pubDate>Tue, 29 Dec 2026 23:16:40 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>第一次见方形耳机 (转载)</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/568976</link>
@@ -380,14 +388,6 @@
       <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568539</guid>
       <author>rwgcz</author>
       <pubDate>Sat, 26 Dec 2026 07:26:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>邻居借厨房</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/568518</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568518</guid>
-      <author>inikang</author>
-      <pubDate>Sat, 26 Dec 2026 02:28:42 +0000</pubDate>
-      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
     </item>
   </channel>
 </rss>

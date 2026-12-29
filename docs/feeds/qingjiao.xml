@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:09:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:28:28 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>谭的经历告诉我们闭嘴最优</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1049124</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1049124</guid>
+      <author>dataee</author>
+      <pubDate>Tue, 29 Dec 2026 20:28:13 +0000</pubDate>
+      <description><![CDATA[对否]]></description>
+    </item>
     <item>
       <title>商业出版集团的稿子都不应该给审</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1049120</link>
@@ -396,14 +404,6 @@
       <author>wayfinder</author>
       <pubDate>Sat, 26 Dec 2026 07:18:36 +0000</pubDate>
       <description><![CDATA[12月26日，在中南大学举办的科技创新与产业创新深度融合大会上，中国工程院院士、中南大学教授周宏灏向中南大学教育基金会捐赠4469万元，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。]]></description>
-    </item>
-    <item>
-      <title>文章写的好崩溃</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048642</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048642</guid>
-      <author>niumiu</author>
-      <pubDate>Sat, 26 Dec 2026 05:32:32 +0000</pubDate>
-      <description><![CDATA[写了十年，又发现一个推导错误的地方，又得重新推<br/>一忍再忍，继续忍]]></description>
     </item>
   </channel>
 </rss>
