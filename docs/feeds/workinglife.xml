@@ -5,9 +5,120 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:19:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:58:26 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[心得]今天我在华为入职了</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360268</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360268</guid>
+      <author>februarys</author>
+      <pubDate>Tue, 29 Dec 2026 06:57:25 +0000</pubDate>
+      <description><![CDATA[不是外包。想不到我要加入一家臭气冲天、臭不可闻的公司，不过失业也没有办法。]]></description>
+    </item>
+    <item>
+      <title>46 岁外企大头兵 2026 总结</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360223</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360223</guid>
+      <author>baozu</author>
+      <pubDate>Tue, 29 Dec 2026 05:10:07 +0000</pubDate>
+      <description><![CDATA[纯大头兵，偏前端工作，ai 相关， 睡前收入 350 左右，工资，没有副业。<br/>明年大概 200 左右，如果工作或者公司还在的话。]]></description>
+    </item>
+    <item>
+      <title>年终总结--在这广袤的原野上，在这时代的浪涛中</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360200</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360200</guid>
+      <author>Crusade</author>
+      <pubDate>Tue, 29 Dec 2026 03:33:46 +0000</pubDate>
+      <description><![CDATA[deepseek大牛刘胜与的年终总结<br/>时间过得真快啊，转眼间，2026 年也迎来了尾声。<br/>我有一个习惯：在每年结束时，我会从我爱听的歌曲中，选出一首歌词和意境最符合我全年经历的一首，作为本年的「年度歌曲」。在 2023 年，我选择了崩坏三的《Dual Ego》，纪念我在我的感性险些湮灭后，将其挽救，任其重生；2024 年，我选择了乐正绫的《花》，庆祝我在感性恢复并确立了「在布局未来的同时，不要忘了享受当下的美好」的方针后，生活逐渐从大一、大二时期的黑白二色变得五彩斑斓，逐渐拥有了属于自己的生活；2025 年，我选择了浣团的《世末!!步伐!!不停息!!!》，刻画我在“四轨并发”（学业、实习、毕业论文、横向项目）的高压时期，那份遥望着远方地平线上的光亮，并暗暗告诉自己，这一切终有一天会结束时的心境：待到 2025 年的夏天，我一定能顺利毕业，前往杭州迎接属于我的“夏天的小小奇迹”。这些歌曲风格迥异，但感情色彩都是积极向上的。<br/>今年，随着 AI 的海啸逐渐吞没越来越多的领域（包括我所在的算子编写调优），随着我在公司的工作逐渐染上自我埋葬的意味，随着智力不断变得愈发廉价，随着大家对未来社会形态、生产方式、分配方式的思考，处在这个时代中的人，包括我在内，或多或少会有些许迷茫、失落与身不由己吧。<br/>在上半年，我的算子编写水平已经几近顶峰，在负责公司内英伟达平台上的 Core Attention 算子的同时，我编写的华为平台上的 Attention 算子更是把（张量单元的）利用率打到了一个无法想象的高度（98%+）。当时的我觉得自己无比强大，没有什么算子是我写不出来的，仿佛处在一座木屋之中，窗外是广袤的原野，结满了金黄的麦子，一眼望不到头，任我肆意收割。<br/>但是下半年，AI 的海啸袭来，先是能逐渐承接算子开发领域的外围工作，然后渐渐地开始渗透进最核心的算子设计与编写。沧海桑田，「some deserts on this planet were oceans once」，平静的原野逐渐被深不见底的潮水吞没，潮水卷起滔天巨浪，淹没了麦田，盖过了木屋。我的木屋还勉强矗立在那，却早已沉于海面之下，连同着我在前 AI 时代手工调优算子的技艺与记忆，一同被埋葬在了海床的泥沙之中。我或许还宝刀未老，但这个时代的人们已经不用刀了。<br/>因此，今年，我选择的年度歌曲是这两首：COP 的《碎梦》与《世末积雨云》。<br/>「分不清热泪和雨的终点，站在一步之遥倾塌面前，才发现被亲手推开的人，曾在我身边」。我用《碎梦》描述着，我虽然知道这样做会加速自己的失业，可为了缩小国模和顶尖模型的差距，我还是在努力地教模型怎么写算子，在看轨迹、造数据、打磨 skill、提供反馈。「春蚕到死丝方尽，蜡炬成灰泪始干」，我将自己毕生所学注入 DeepSeek 的模型，大幅提高了其 AI Infra（AI 基础设施，其中包括算子编…]]></description>
+    </item>
+    <item>
+      <title>继续总结下2026吧</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360194</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360194</guid>
+      <author>ireiii</author>
+      <pubDate>Tue, 29 Dec 2026 03:23:05 +0000</pubDate>
+      <description><![CDATA[2026年是职业生涯最动荡的一年。年初从大厂离职，然后机缘巧合进了央企（不算有编制，但是是总部正式员工）。<br/>在央企待了几个月，几乎被搞抑郁了。活多人烂钱少，虽然给画了领导岗的饼，但看样子也是给别人做嫁衣的；果断止损滚蛋。<br/>再然后，来了现在的非互联网中厂继续做码农头子，薪酬比大厂降了1/3吧。整体看不累不卷，试用期过了，还算开心。<br/>最大的感触是AI冲击太大了，好在自己一直在AI前沿，还有饭碗。但IT行业应该命不久矣，随时准备永久性失业。干一年少一年。<br/>到手大幅缩水，勉强过了100。其他方面，一切都好。]]></description>
+    </item>
+    <item>
+      <title>说说我高中同学的遭遇，中年人真的不容易</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360191</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360191</guid>
+      <author>zhuanghuaren</author>
+      <pubDate>Tue, 29 Dec 2026 03:18:27 +0000</pubDate>
+      <description><![CDATA[我高中同学，今年42，我们是02年毕业考上大学的，我上的学校好点，我同学在旁边省上了一个普通专科大学，他大学毕业后就工作了，我大学毕业后上了研究生，研究生期间他常给我电话。他毕业后，在三一做过销售，也跑去青海做过物流，在老家卖过牦牛肉，甚至还跑到我这里来上过班，搞过物流生意，但是最后也没结余啥钱下来。原因如下：2011年，他刚结婚，小孩生下来眼睛有问题来北京看病，最后小孩眼球摘除了，他和家人到北京折腾了无数个来回，每次都要呆一个月以上，之前赚的钱全部倒贴里头去了。我请过他好几次饭，我能感受到他的窘迫。之后，我辗转到了上海上班，tzn比较稳定，但赚不到啥大钱，我同学那几年跑青海做物流，算是赚了一点，偶尔有电话聊一聊近况。后来他在青海做不下去了，跑到上海闵行物流公司上班，每月3千块钱包吃住，我去过他住的地方，就在物流车队后面的平房里头，虽然是一个人住，但是条件真的很差，不管晴天下雨天房子都滴着水，非常潮湿。后来他说服他在青海合作的一个大哥，也是本省老乡，投了不到十万块钱在我所在的区搞起了物流中介生意，疫情前后这几年把十万块钱亏没了，自己也搭进去好几万，21年实在撑不下去了，终于离开上海回老家去了。回老家后，两夫妻在县城里基本上找不到啥像样的活干，基本上就是吃老本。这种状况也影响了夫妻关系，后来老婆出去打工了，但是听他说没赚到啥钱，很少往家里寄钱，现在只能靠母亲的退休金维持，亲弟弟是外省tzn上班，做jc叔叔的，但是很少给家里寄钱，为了照顾老人和两个孩子他压力非常大。<br/>最近，我同学终于绷不住了，6月份小儿子生病花了一大笔，身体一直不好，这次又发高烧了，手上实在没钱了，也不好意思问母亲再要了，终于开口向我借了钱，虽然钱不多，只有2000块，我也很快转过去了，让他赶紧带孩子去看病。通过和他微信了解到，像他这个年级在外面赚钱真的没机会了，只能弄点零工之类的营生，我了解到以后也能为力，本来建议他看看能不能跑个车啥的，后来发现老家线路都是被买断的，抓到要重罚，上滴滴等平台，佣金也很贵，客流量少根本赚不到钱。<br/>中年人真的不容易，这几年看到很多年纪跟我差不多大的朋友同学和亲戚来找我，有帮忙介绍工作的，也有因病致贫借钱的，虽然自己也没有多大能力帮他们改变现状，但也只能帮点小忙，很多借出去的小钱也没打算问他们要回了，只是感觉人生无常，人生艰难罢了。]]></description>
+    </item>
+    <item>
+      <title>创业第二年</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360186</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360186</guid>
+      <author>wzhx1984</author>
+      <pubDate>Tue, 29 Dec 2026 03:00:19 +0000</pubDate>
+      <description><![CDATA[常年看这个板块，今天第一次发帖。<br/>创业两年多了，很开心公司还在正常运转。其实也就是个高级一点的打工人。<br/>年收入不高，税前刚够130。<br/>唯一的希望就是公司能多坚持几年，让大家都有一份收入来养家糊口。]]></description>
+    </item>
+    <item>
+      <title>公司一人微信名是x总。</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360181</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360181</guid>
+      <author>wakesman</author>
+      <pubDate>Tue, 29 Dec 2026 02:38:56 +0000</pubDate>
+      <description><![CDATA[老板都只标名字，各位老登会给自己标x总吗？<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>为啥职场里要说，+1，+2，显得很牛一样。</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360172</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360172</guid>
+      <author>popcorners</author>
+      <pubDate>Tue, 29 Dec 2026 02:12:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>他司那种情况很常见</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360157</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360157</guid>
+      <author>puxing2</author>
+      <pubDate>Tue, 29 Dec 2026 01:13:12 +0000</pubDate>
+      <description><![CDATA[我司就这样，新人刚来做项目经理，助理，做一些催人催进度，会议纪要，协调沟通的工作，这些东西都不好做，尤其新人，没人理。<br/>国企大部分都是这种半吊了。你们公司呢<br/>--发自 水木拾光(android)]]></description>
+    </item>
+    <item>
+      <title>他司带教制度确实不好吧</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360156</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360156</guid>
+      <author>puxing2</author>
+      <pubDate>Tue, 29 Dec 2026 01:10:38 +0000</pubDate>
+      <description><![CDATA[我同学，浙大研究生，进去试用期，跟他领导吵一架，走人。当然我这同学脾气也比较直。<br/>--发自 水木拾光(android)]]></description>
+    </item>
+    <item>
+      <title>讨论AI和具身智能是否导致通缩已经落后了，是ing进行时</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360152</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360152</guid>
+      <author>GUAZHA</author>
+      <pubDate>Tue, 29 Dec 2026 00:59:28 +0000</pubDate>
+      <description><![CDATA[1.大量马龙，被上面更会玩AI coding的挤出，无法再就业，拿退休金后狗着，这就是需求通缩<br/>2.外卖柜，自动快递车，已经搞掉了原来外卖员30%-50%的工作，这就是通缩<br/>3.黑灯工厂，裁蓝领工人，也是通缩<br/>4.AI量化在股市为所欲为，大量股民亏得底掉，也是通缩<br/>5.AI在媒体、电影、设计、广告、电商等等各领域的领域替代基层岗位，也是通缩<br/>6.自动驾驶已经开始替代司机了<br/>现在不是讨论是否导致通缩<br/>而是讨论替代速度，通缩到什么时候，未来会有什么变化的时候]]></description>
+    </item>
+    <item>
+      <title>果然，平常哭惨，年终总结又开始炫富了，哈哈</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360151</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360151</guid>
+      <author>mycauchy</author>
+      <pubDate>Tue, 29 Dec 2026 00:52:11 +0000</pubDate>
+      <description><![CDATA[哈哈，魔幻<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>迪庆在职称能忍多大的委屈</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360150</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360150</guid>
+      <author>xuliang2024</author>
+      <pubDate>Tue, 29 Dec 2026 00:46:32 +0000</pubDate>
+      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
+    </item>
+    <item>
+      <title>TZW失了还续交社保吗？</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360146</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360146</guid>
+      <author>jennial2014</author>
+      <pubDate>Tue, 29 Dec 2026 00:40:03 +0000</pubDate>
+      <description><![CDATA[如果失业了，你把社保续交到30年才停交吗？地青们什么想法？]]></description>
+    </item>
     <item>
       <title>年终总结-收获梦想</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/360136</link>
@@ -294,116 +405,6 @@
       <author>xuliang2024</author>
       <pubDate>Sat, 26 Dec 2026 11:24:03 +0000</pubDate>
       <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>现在有啥含金量高的证书值得考</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359790</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359790</guid>
-      <author>xuliang2024</author>
-      <pubDate>Sat, 26 Dec 2026 10:43:08 +0000</pubDate>
-      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>26年总结</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359789</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359789</guid>
-      <author>xingxingblog</author>
-      <pubDate>Sat, 26 Dec 2026 10:25:25 +0000</pubDate>
-      <description><![CDATA[主题词：和解<br/>一、全年基本情况<br/>1、工作卸下担子。处长八月挂职结束回归，处内一个空岗人员到位。下半年基本就负责自己岗位的事，处长的工作和另一个岗的工作都有人干了，一下子轻松很多，工作游刃有余。<br/>2、分房进展。交了首付和装修款，开始还贷，增加4k月供。年中去看了样板间，90平房子，套内70平，是真局促。听闻车位和储藏室还有个“坑”，队友数落早说不让你要。上了贼船，只能静观其变了。<br/>3、收入情况。总体与去年收入持平。工资19w，奖金约11w，公积金约7w。工资比去年低了2万，奖金与去年持平，公积金比去年多了2万。<br/>4、晋升。职务职级没有变化。岗位工资比去年增加了二百多。职级晋升需要连续两年部门排名前50%，去年是前50%，看今年部门领导怎么定了。<br/>5、家庭资产。进一步缩水。一套老破小房子进一步贬值，市价150w不到，抵不上当时的贷款。家庭依然是没啥存款、投资。<br/>6、家庭情况。爱人单位领导更换，爱人不适应新的管理方式，很是内耗，甚至一度焦虑，想换工作，现在还在积极治疗。孩子上幼儿园大班了，依旧调皮可爱。明年上小学，本想换学区房，但钱都投到分的房上，老破小还不值钱，现在换房无望。想到时小学转学。<br/>7、消费情况。没添大件，没大消费。暑期一家人国内避暑游了一次。<br/>二、心得体会<br/>1、职务职级晋升放平心态。这一年看到90后，甚至95后处长、副处长的任前公示，同年入职的职务职级晋升，以员职级退休的，以前还会柠檬，甚至半夜睡不着，太想进步了，现在心态平和很多，和自己和解了，多高的职务算高。隔三差五就看到领导落马通报，坐再高的职位，平安落地才是福。关于利益互换、人情世故的客观规律—晋升的真谛，我并不擅长运用。<br/>2、保重身体。今年年初耳朵出了问题，听觉过敏，六年前曾得过突聋。吃药、打点滴、做高压氧、扎针灸轮番上阵，最终在心态调节和中医针灸的治疗下恢复正常了。再次证明身体的重要，更深刻的理解了你是单位的一颗螺丝钉、一个齿轮，但是家庭的顶梁柱，孩子依靠的父亲。<br/>3、“中年人”的孤独。工作日的忙碌，周末带娃，作为个体的社交自从结婚成家后逐渐减到几乎没有。角色是员工，是丈夫，是父亲，是儿子，唯独是自己的时间没有了。和同学朋友联系也非常少了。这段话复制了去年的，没有变化。今年年中时去打了几次羽毛球，感觉运动还是可以改善身心的。缺乏爱好，进入这个上有老下有小的阶段很容易乏味。<br/>三、存在的问题与不足<br/>1、领导力不足。主持工作一年，领悟到了做领导重要的是交人识人用人，领导坐轿子得有人抬，通过协调资源，完成组织目标。在组织人方面没有把合适的人放到合适的位置，没有带好队伍（笼络人心、为团队争取利益）。口才不好，逻辑层次不清晰。<br/>2、不清楚想过什么样的人生。虽然不打游戏、不刷剧、不刷短视频，上下班、睡前空出的大量碎片化时间没有好好利用，没有去系统的学习。当然这些都是工具，重要是战略是什么，目标是什么。<br/>…]]></description>
-    </item>
-    <item>
-      <title>有哪些大厂今年底不裁反扩招的？</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359788</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359788</guid>
-      <author>aiworking</author>
-      <pubDate>Sat, 26 Dec 2026 09:48:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>这些年也有赚的钵满盆满的</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359783</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359783</guid>
-      <author>jake2028123</author>
-      <pubDate>Sat, 26 Dec 2026 09:21:23 +0000</pubDate>
-      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>华为ICT行业事业部 在华为地位如何？ (转载)</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359778</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359778</guid>
-      <author>HowmissU</author>
-      <pubDate>Sat, 26 Dec 2026 07:12:19 +0000</pubDate>
-      <description><![CDATA[【 以下文字转载自 NewExpress 讨论区 】<br/>岗位是做模型基座训练。上海 南京 东莞和西安分部哪个更强一些。待遇如何？]]></description>
-    </item>
-    <item>
-      <title>职场前5年，最不该做的是？|清华园到金融街职场连载23</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359773</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359773</guid>
-      <author>dell0356</author>
-      <pubDate>Sat, 26 Dec 2026 05:43:25 +0000</pubDate>
-      <description><![CDATA[【问】老师，入职半年多了，和领导不对付，活还很多，且和专业关系也不大，请问躺平如何？<br/>【答】职场新人阵痛期很正常，我当年在央企“沉淀”了4年，才有后来在金融行业、科技创业的风生水起。<br/>因读者个体差异，有的我建议马上跳槽并给出路径，有的我则建议继续沉淀并给出策略。总之，遇到问题解决问题，但最不该做的是躺平！<br/>职场前五年，躺平是拿别人的“错误”或自己的不足进一步惩罚自己。<br/>我们每个关键职场动作，都是在续写自己的简历。看未来，识当下！<br/>@首发于小红书 北国知春]]></description>
-    </item>
-    <item>
-      <title>农村小伙子当年买了个苹果手机</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359768</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359768</guid>
-      <author>xuliang2024</author>
-      <pubDate>Sat, 26 Dec 2026 05:20:40 +0000</pubDate>
-      <description><![CDATA[就早早结婚了<br/>节约一些的，穷的要死的，打光棍了<br/>好多年前的事了<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>AI引发职场行业巨变，延迟退休应改为提前退休，加快新旧代际更</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359741</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359741</guid>
-      <author>beihainan</author>
-      <pubDate>Sat, 26 Dec 2026 02:09:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>说说我第一份工作遇到的类似经历</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359740</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359740</guid>
-      <author>popzhy</author>
-      <pubDate>Sat, 26 Dec 2026 02:02:01 +0000</pubDate>
-      <description><![CDATA[先说结果：本科毕业入职一家外包公司，试用期结束没有转正，我自行离开。<br/>那一年遇到金融危机，工作很不好找。通过同学推荐进入了一家软件外包公司，试用期工资3k块。我本身学电子的，软件知识很一般，工作内容是嵌入式linux，其实还算很对口的。但是软件外包公司节奏快，对人要求高。<br/>起初一个月就是学习，其实学习了不少知识（后来我去其他公司用到的内核/驱动知识都是在这里学到的），但是可能我学东西慢或者说工作内容确实难了一些。<br/>快到3个月的时候有个答辩，我写了一个PPT，写的很差，很表面。因为第一次写，我不是很清楚。后来主管提示了我应该怎么去弄，我就研究了一份，花了一两个礼拜，研究代码，最后答辩也讲明白了，我以为这次成了。我清楚的记得，回家的路上见到有个乞讨的人，还开心的有给他几块钱硬币。<br/>然而其实这才是噩梦的开始。我现在回顾来看，应该是第一个PPT或者之前的表现导致我已经在主管这边被定性了，就是不转正，要么被辞退，要么就自己走。<br/>答辩完一直没有转正的消息，最后阶段遇到的几件事情让我记忆非常深，可能是他们要再考验我，或者是说给我一些难的事情让我知难而退。有个资深的同事，平时对人都特别好，他给我出了个题，我当时一头雾水，周末去看，自己也看不懂，后来问了他，他很不耐烦的说（这个同事给所有人的感觉都是一个很nice的人，到我这里也已经变了），你这个也不会，不就看一下那个什么就行了（两句话就讲明白了，讲完我也就马上理解怎么做）。其实这个情况我觉得就跟那位同学类似，如果我这个时候我去请大家喝咖啡，应该是没有人会去拿。<br/>还有一次主管安排了一个任务关于内存配置的问题，我现在想起来对于工作几年的人你让他去看其实也挺难的。你得知道内存怎么工作，物理内存地址连续性，两块不连续内存地址怎么让内核统一处理。外包公司还没有spec，这些都是下载的开源的code，自己编译。靠自己搜索，深入研究代码，猜加尝试，我弄了几天没弄出来，后来我问了一下旁边一个很资深的同事，他帮我看了下，问题搞定了。我去给主管汇报，他说这个要不是别人帮你，你也不会的。我现在发现问题就是在于，如果我遇到问题了，不去问别人自己看，他们就说，你怎么不知道沟通？如果我去问别人，他们就说这个是别人帮你的。到后来部门经理也开始找茬，有一天早上他对我说，你下班连显示器都不知道关？我说那天晚上我是加班，那会去吃晚饭了，他就没说话。<br/>事情到这个程度我还没有意识的，快4个月了一直没有转正。后来有一次主管主动找我说了一席话，他说现在行情不好，要是公司解散了你出去能干什么呢？你看人家谁谁谁出去肯定都能找到工作，你能干什么。这句话深深的触动了我，我当时心想，我堂堂一个名牌大学生被你说的一无是处。第二天我就开始找工作，一个礼拜之后很快找到一家，就立马办了离职，很顺利，因为试用期，也没有人会挽留，当天提当天走。<br/>有个比较后悔的事情是当时推荐我来的同学让我说…]]></description>
-    </item>
-    <item>
-      <title>他司是个压力大的地方，去之前要想好</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359729</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359729</guid>
-      <author>xiaofatuo</author>
-      <pubDate>Sat, 26 Dec 2026 00:17:51 +0000</pubDate>
-      <description><![CDATA[本青在他司打工的那几年，每年都有个位数工友猝死或者压力大紫砂。本青也压力大到每个月都发烧1周。后来同学看我太惨，赏了个活少的饭碗，每年上班160天，每天5小时。所以不能光眼馋在他司吃肉，也得看自己扛不扛得住。本青另外3个同学就心大，在他司20年，20级，还都乐此不疲。<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>狗东薪资怎么构成的？怎么年终奖发了那么多</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359715</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359715</guid>
-      <author>These</author>
-      <pubDate>Fri, 25 Dec 2026 14:33:03 +0000</pubDate>
-      <description><![CDATA[8~12个月]]></description>
-    </item>
-    <item>
-      <title>上海出租车这是谁家公子又要创业了吧？</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359708</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359708</guid>
-      <author>kbswkj</author>
-      <pubDate>Fri, 25 Dec 2026 12:49:12 +0000</pubDate>
-      <description><![CDATA[水很深吧？<br/>--发自 ismth(丝滑版)]]></description>
-    </item>
-    <item>
-      <title>这个版已经完蛋了吧，今年现在都还没炫耀贴啊</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359707</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359707</guid>
-      <author>bbbmmm</author>
-      <pubDate>Fri, 25 Dec 2026 12:41:34 +0000</pubDate>
-      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>海淀某大厂辞退患重病打工人</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/359699</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/359699</guid>
-      <author>bznnd</author>
-      <pubDate>Fri, 25 Dec 2026 10:41:44 +0000</pubDate>
-      <description><![CDATA[大厂辞退患重病打工人<br/>1.    今天上午在朝阳仲裁委开庭，庭审从上午十点半一直到下午一点半。为一位重度抑郁症打工人抗争。公司方提交了一千页的证据材料，气势十足，不愧是狼性十足的海内大厂。这一千页材料，就是证明解除的合法性：公司认定员工不胜任工作，启动pip考核之后，仍然不胜任工作，所以公司在第二次合同还有两天到期的时候，解除合同。公司对于员工患上了重度抑郁症，被医院多次诊断结果是症状非常严重，建议住院治疗，员工已经处于医疗期内，只字不提。可以想见，已经有了严重的轻生倾向，还要被公司劝退、无端负面评价，搞PIP折磨的打工人，要遭受何等的煎熬。公司无非就是想节俭少许的裁员成本，但是对于患上重病的员工，还在施展此类手段，实在有些过分。<br/>2.    无独有偶，另外一家知名大厂，网上常有传言，我一直不敢相信。直到这次接触了这家公司的真实案例：对于一位已经患上癌症的码农，也是百般折腾，耍尽手段，几个月后终于开除。目前这个案子已经在海淀仲裁委立案。<br/>3.    常言道，慈不带兵，义不掌财。这些大厂，以狼性手段，成就了他们的伟业，岂能是你我常人所能企及的。面对重病的陷入困境的委托人，我们也会忍不住减少收取委托费，还有一些同情心怜悯之心。所以，我们的格局还是太低了，难以达到他们的高度。所以，我们注定只能做一个忙碌奔波的小律师。<br/>4.在之前的笔记里，我们写过这样的话：从N到2N的距离，充满了人情冷暖、世态炎凉，充满了世故、谎言，甚至背叛。曾经的亲密同事也不敢为你做证，曾经的直属领导也变得冷漠无情。<br/>今天，我还要再加上一句，从N到2N，甚至以生命为代价。<br/>#劳动仲裁 #职场日常 #互联网大厂 #大厂 #医疗期 #不胜任解除劳动合同 #劳动法律师 #继续履行劳动合同 #打工人 #每个人都在用力地活着]]></description>
     </item>
   </channel>
 </rss>
