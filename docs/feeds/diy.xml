@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/DIY</link>
     <description>独具匠心（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:04:22 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/diy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>豆浆机漏水了</title>
+      <link>https://www.newsmth.net/nForum/article/DIY/11543</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/DIY/11543</guid>
+      <author>natsel</author>
+      <pubDate>Wed, 30 Dec 2026 08:34:53 +0000</pubDate>
+      <description><![CDATA[那种壶底中心有十字刀刃，还带煮豆浆功能。<br/>看着功能多，刀具穿过壶底的转轴，密封胶迟早会漏水。<br/>用这种豆浆机烧开水，水会沿着刀刃转轴漏到底部。<br/>咋办？<br/>一、拆除电机与转轴，把孔焊上，用来烧开水。可手头没有焊接不锈钢工具，也没这个技术。<br/>二、控制器与电机都完好，但只能用来打湿豆子，不能加水。而且其他带加热的功能都不能用。<br/>三、丢掉。]]></description>
+    </item>
     <item>
       <title>室内无线冲突咋办...</title>
       <link>https://www.newsmth.net/nForum/article/DIY/11539</link>
@@ -397,14 +405,6 @@
       <author>Mikov</author>
       <pubDate>Mon, 19 Oct 2026 03:34:41 +0000</pubDate>
       <description><![CDATA[长度量好了, 看了下必须得把后轮拆了不然没法穿<br/>感觉挺费事的]]></description>
-    </item>
-    <item>
-      <title>有一个超级无敌的思路。请大家帮我实现。</title>
-      <link>https://www.newsmth.net/nForum/article/DIY/11216</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/DIY/11216</guid>
-      <author>aYong77</author>
-      <pubDate>Mon, 19 Oct 2026 02:41:59 +0000</pubDate>
-      <description><![CDATA[我失业了。想去徒步。做一个既可以载人，有可以载行李的徒步车。<br/>希望做成轮椅概念。&quot;<br/>也就是说：人坐轮椅上，但是轮椅下面或者后面可以贴一个放行李的箱体。这个箱体不能看起来像一个拖斗。<br/>而是把行李空间隐藏在轮椅上，别人一看，顶多是厚重，大点的轮椅，而不是拖了一个挂车。<br/>思路怎么样？<br/>有人有足够的工具吗？有工作间吗？像手工耿那样？<br/>我们可以合作。]]></description>
     </item>
   </channel>
 </rss>
