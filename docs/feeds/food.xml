@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Food</link>
     <description>我爱吃，我想吃（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:04:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:15:30 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/food.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>法式鹅肝你们吃过吗？</title>
+      <link>https://www.newsmth.net/nForum/article/Food/1785072</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Food/1785072</guid>
+      <author>kadoyo</author>
+      <pubDate>Wed, 30 Dec 2026 15:26:08 +0000</pubDate>
+      <description><![CDATA[我还没吃过，那个到底腥不腥？]]></description>
+    </item>
     <item>
       <title>今天买了2盒羊肉卷~</title>
       <link>https://www.newsmth.net/nForum/article/Food/1785047</link>
@@ -398,14 +406,6 @@
       <author>htjj2026</author>
       <pubDate>Mon, 14 Dec 2026 02:59:46 +0000</pubDate>
       <description><![CDATA[买鱼，我家习惯在菜场买，我老公有指定的摊位，据说是野生的，当然价格也比别家的要贵，有时候还断档，不出摊，据说没收到野钓的货。<br/>最近听到吊水鱼的说法，就是商家采购来的鱼都要在自己的鱼缸里吐水排泄，排尽体内的抗生素的等杂质，据说盒马的吊水的鱼要吊水18天，小象12天，京东10天，山姆的时间更长，以上都是听说的，未取证确认。<br/>这下子跟老公产生分歧了，我的意思要去大型超市采购，老公不以为然，目前他占上风（家里他强势些），但总有点不甘心，因为怕怕，想问问大家吊水鱼是必要的吗？]]></description>
-    </item>
-    <item>
-      <title>挑战了西班牙蓝纹奶酪</title>
-      <link>https://www.newsmth.net/nForum/article/Food/1784022</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Food/1784022</guid>
-      <author>netcom</author>
-      <pubDate>Mon, 14 Dec 2026 00:40:58 +0000</pubDate>
-      <description><![CDATA[瓦尔迪恩蓝纹，很辛辣<br/>搭甜椰枣，提子干，脆的手指饼干<br/>本该有甜酒，戒酒中，可惜了<br/>浸泡进热的油封的菜里，也好吃<br/>--发自 ismth(丝滑版)]]></description>
     </item>
   </channel>
 </rss>

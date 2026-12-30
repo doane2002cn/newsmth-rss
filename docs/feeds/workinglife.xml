@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/WorkingLife</link>
     <description>职业生活（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:04:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:15:30 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/workinglife.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>码农2026</title>
+      <link>https://www.newsmth.net/nForum/article/WorkingLife/360677</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360677</guid>
+      <author>xiaofatuo</author>
+      <pubDate>Wed, 30 Dec 2026 18:18:00 +0000</pubDate>
+      <description><![CDATA[本青脑子笨身体懒，一直体制外打工。小地青跟本青一样学渣。老人身体健康是今年最大的喜事。希望2027年老人身体健康，小地青身体健康学习进步。<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>你们年终奖发这么早吗</title>
       <link>https://www.newsmth.net/nForum/article/WorkingLife/360645</link>
@@ -394,14 +402,6 @@
       <author>openmartin</author>
       <pubDate>Mon, 28 Dec 2026 17:46:31 +0000</pubDate>
       <description><![CDATA[我记得是 2014 2015 年，当时是移动互联网浪潮，app + h5 + 大数据 吹到天上去了<br/>对应的业务是 大众创业，万众创新，o2o，互联网金融<br/>但是对搞技术的IT从业者来说，有啥变化吗？]]></description>
-    </item>
-    <item>
-      <title>2026，大家的资产是增加的还是减少的？</title>
-      <link>https://www.newsmth.net/nForum/article/WorkingLife/360120</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/WorkingLife/360120</guid>
-      <author>fafe</author>
-      <pubDate>Mon, 28 Dec 2026 12:52:05 +0000</pubDate>
-      <description><![CDATA[工资收入能覆盖各种资产的损失，就行<br/>- 来自 水木社区APP v3.5.7]]></description>
     </item>
   </channel>
 </rss>
