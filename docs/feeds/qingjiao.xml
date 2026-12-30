@@ -5,9 +5,49 @@
     <link>https://www.newsmth.net/nForum/board/QingJiao</link>
     <description>青年教师（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:28:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:01:30 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/qingjiao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>北京的大医院这么牛？</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1049185</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1049185</guid>
+      <author>SSJ100</author>
+      <pubDate>Wed, 30 Dec 2026 04:16:44 +0000</pubDate>
+      <description><![CDATA[太激烈]]></description>
+    </item>
+    <item>
+      <title>《浪浪山小妖怪》里豹子精骂小猪妖也想取经：“孙悟空五百年前</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1049180</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1049180</guid>
+      <author>popcorners</author>
+      <pubDate>Wed, 30 Dec 2026 03:17:20 +0000</pubDate>
+      <description><![CDATA[“孙悟空五百年前就和如来认识，猪八戒和沙僧也是天神转世，唐僧那更是金蝉子，皇帝的哥们儿。你以为什么人都能去取经？”]]></description>
+    </item>
+    <item>
+      <title>一切正常，2027年可申报的人才项目</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1049170</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1049170</guid>
+      <author>babu2015</author>
+      <pubDate>Wed, 30 Dec 2026 02:14:39 +0000</pubDate>
+      <description><![CDATA[院士、长江学者、西部长江、校企联聘长江学者、杰青、优青、青年长江、青年拔尖、海外优青、GF项目]]></description>
+    </item>
+    <item>
+      <title>国家的项目和经费就是唐僧肉，考核就看你吃到多少唐僧肉</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1049169</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1049169</guid>
+      <author>pkupctner</author>
+      <pubDate>Wed, 30 Dec 2026 02:08:17 +0000</pubDate>
+      <description><![CDATA[要是没吃到呢，不好意思，你是一个没有能力的妖怪]]></description>
+    </item>
+    <item>
+      <title>打架nature论文愈演愈烈时，nature网站突然离线了</title>
+      <link>https://www.newsmth.net/nForum/article/QingJiao/1049155</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1049155</guid>
+      <author>babu2015</author>
+      <pubDate>Wed, 30 Dec 2026 01:15:28 +0000</pubDate>
+      <description><![CDATA[5天了]]></description>
+    </item>
     <item>
       <title>谭的经历告诉我们闭嘴最优</title>
       <link>https://www.newsmth.net/nForum/article/QingJiao/1049124</link>
@@ -364,46 +404,6 @@
       <author>amaoadiao</author>
       <pubDate>Sat, 26 Dec 2026 10:54:04 +0000</pubDate>
       <description><![CDATA[搜了一下院士在人工智能、大模型领域的理论与技术成果，以下是DS给出的答案：<br/>高文是最典型的一位。<br/>作为鹏城实验室主任，他推动建设&quot;鹏城云脑 II&quot;这一国产 AI 超算，2021 年联合推出 2000 亿参数的中文预训练大模型&quot;鹏城·盘古&quot;，首次实现代码、模型、语料全开源，另有面向&quot;一带一路&quot;的&quot;鹏城·丝路&quot;翻译大模型（）。<br/>这类&quot;算力、模型与开源&quot;的公共产品，是产业界单个公司难以替代的。<br/>王恩东（浪潮首席科学家）长期负责国产 AI 服务器与算力硬件，2021 年带队研发出 2457 亿参数的&quot;源 1.0&quot;，并开放 API、数据集和训练推理代码。<br/>胡事民团队研制并开源深度学习框架&quot;计图（Jittor）&quot;，这是中国在自主 AI 软件栈、训练推理生态上的关键补位。<br/>张钹是中国人工智能奠基人之一，提出知识驱动与数据驱动融合的&quot;第三代 AI&quot;。<br/>他的意义在于：其学术脉络直接孕育了产业成果。<br/>智谱 AI 的技术源头是 1996 年成立的清华计算机系知识工程实验室，张钹本人担任智谱首席科学家（），GLM 系列即出自这一脉络。<br/>谭铁牛、乔红所在的中科院自动化所，2021 年发布&quot;紫东太初&quot;1.0，为全球首个千亿参数三模态（图、文、音）大模型；<br/>乔红团队的人形机器人 Q 系列进一步与紫东太初融合；<br/>在具身智能这一方向上，这一工作与大模型直接相关。<br/>以上这些，不用说和美国几大巨头对比，甚至在国内都没听说过。<br/>这些LLM号称一个比一个厉害，但就是不能拿出来用，原因嘛大家都知道的<br/>- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>板油提醒了我，打算文章投出去后就开始学习使用大模型</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048693</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048693</guid>
-      <author>niumiu</author>
-      <pubDate>Sat, 26 Dec 2026 10:10:21 +0000</pubDate>
-      <description><![CDATA[争取下次修改用上<br/>我有想法，大模型有速度，天作之合]]></description>
-    </item>
-    <item>
-      <title>如果青椒也能随随便便坐公务舱头等舱，如何阶层隔离？？？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048682</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048682</guid>
-      <author>VDJ</author>
-      <pubDate>Sat, 26 Dec 2026 09:20:16 +0000</pubDate>
-      <description><![CDATA[旁边如果是jyb，jjw领导，随便告状<br/>咋办]]></description>
-    </item>
-    <item>
-      <title>青椒自费积分换的头等舱，结果旁边坐着顶头院士</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048679</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048679</guid>
-      <author>VDJ</author>
-      <pubDate>Sat, 26 Dec 2026 09:13:43 +0000</pubDate>
-      <description><![CDATA[还有不符合条件<br/>擅自坐头等舱的院长非院士<br/>你是高情青椒，如何圆场？]]></description>
-    </item>
-    <item>
-      <title>惊闻有的学校青椒都能坐头等舱？？？</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048670</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048670</guid>
-      <author>VDJ</author>
-      <pubDate>Sat, 26 Dec 2026 08:54:54 +0000</pubDate>
-      <description><![CDATA[只要项目拉的够多<br/>那学院院长，校领导，院士怎么坐？<br/>难道和飞行员一起坐驾驶舱？]]></description>
-    </item>
-    <item>
-      <title>周宏灏院士向中南大学捐赠4469万元</title>
-      <link>https://www.newsmth.net/nForum/article/QingJiao/1048657</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/QingJiao/1048657</guid>
-      <author>wayfinder</author>
-      <pubDate>Sat, 26 Dec 2026 07:18:36 +0000</pubDate>
-      <description><![CDATA[12月26日，在中南大学举办的科技创新与产业创新深度融合大会上，中国工程院院士、中南大学教授周宏灏向中南大学教育基金会捐赠4469万元，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。]]></description>
     </item>
   </channel>
 </rss>

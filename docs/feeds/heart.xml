@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:28:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:01:30 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>最近吃鱼吃多了</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250888</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250888</guid>
+      <author>Langlang0123</author>
+      <pubDate>Wed, 30 Dec 2026 03:25:04 +0000</pubDate>
+      <description><![CDATA[内心有点儿闹腾<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
     <item>
       <title>没有要过节的感觉</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250884</link>
@@ -397,14 +405,6 @@
       <author>Yxchai</author>
       <pubDate>Mon, 07 Dec 2026 00:07:04 +0000</pubDate>
       <description><![CDATA[一天要降温20℃+，北方来雪了，南方要喝西北风。]]></description>
-    </item>
-    <item>
-      <title>下雪了</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250695</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250695</guid>
-      <author>WLL8905</author>
-      <pubDate>Sun, 06 Dec 2026 13:14:43 +0000</pubDate>
-      <description><![CDATA[下雪了下雪了，哈哈，开心<br/>- 来自 水木社区APP v3.5.7]]></description>
     </item>
   </channel>
 </rss>
