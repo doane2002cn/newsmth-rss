@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Shuibuzhao</link>
     <description>失眠（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:02:15 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/shuibuzhao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>辞旧迎新</title>
+      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59792</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Shuibuzhao/59792</guid>
+      <author>urelive</author>
+      <pubDate>Thu, 31 Dec 2026 05:35:57 +0000</pubDate>
+      <description><![CDATA[新版app终于看顺眼了<br/>…]]></description>
+    </item>
+    <item>
+      <title>外面</title>
+      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59790</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Shuibuzhao/59790</guid>
+      <author>Langlang0123</author>
+      <pubDate>Wed, 30 Dec 2026 21:18:45 +0000</pubDate>
+      <description><![CDATA[风好大<br/>- 来自 水木社区APP v3.5.7]]></description>
+    </item>
     <item>
       <title>失眠，打瘦波</title>
       <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59789</link>
@@ -391,22 +407,6 @@
       <author>urelive</author>
       <pubDate>Wed, 04 Nov 2026 11:49:22 +0000</pubDate>
       <description><![CDATA[晚来天欲雪<br/>能饮一杯無<br/>…]]></description>
-    </item>
-    <item>
-      <title>失眠打卡</title>
-      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59623</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59623</guid>
-      <author>urelive</author>
-      <pubDate>Mon, 02 Nov 2026 12:43:36 +0000</pubDate>
-      <description><![CDATA[梦里不知身是客<br/>一晌贪欢<br/>…]]></description>
-    </item>
-    <item>
-      <title>版面积分变更记录</title>
-      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59619</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59619</guid>
-      <author>deliver</author>
-      <pubDate>Sun, 01 Nov 2026 02:57:50 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:    46808 -&gt; 48751   ↑1943<br/>[原因]: 本期版面积分考核(202610)]]></description>
     </item>
   </channel>
 </rss>
