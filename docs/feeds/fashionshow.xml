@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/FashionShow</link>
     <description>服饰搭配（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:19:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:20:54 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/fashionshow.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>下半场了</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/569226</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/569226</guid>
+      <author>mysmthnet</author>
+      <pubDate>Thu, 31 Dec 2026 16:49:50 +0000</pubDate>
+      <description><![CDATA[--发自 ismth(丝滑版)]]></description>
+    </item>
+    <item>
+      <title>元旦包饺咂～</title>
+      <link>https://www.newsmth.net/nForum/article/FashionShow/569225</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/569225</guid>
+      <author>inikang</author>
+      <pubDate>Thu, 31 Dec 2026 16:13:05 +0000</pubDate>
+      <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
+    </item>
     <item>
       <title>带小女友到阿那亚跨年来了，外面有点冷</title>
       <link>https://www.newsmth.net/nForum/article/FashionShow/569192</link>
@@ -368,21 +384,6 @@
       <author>inikang</author>
       <pubDate>Tue, 29 Dec 2026 02:08:10 +0000</pubDate>
       <description><![CDATA[- 来自 水木社区APP v3.5.7]]></description>
-    </item>
-    <item>
-      <title>怀念夏天</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/568868</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568868</guid>
-      <author>silimi</author>
-      <pubDate>Tue, 29 Dec 2026 01:40:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>女生睡上面是不是费劲啊</title>
-      <link>https://www.newsmth.net/nForum/article/FashionShow/568858</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/FashionShow/568858</guid>
-      <author>whh726</author>
-      <pubDate>Tue, 29 Dec 2026 01:07:42 +0000</pubDate>
-      <description><![CDATA[好位置都没了]]></description>
     </item>
   </channel>
 </rss>

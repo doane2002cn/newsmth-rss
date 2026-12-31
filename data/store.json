@@ -1,8 +1,17 @@
 {
- "last_run": "2026-12-31 22:19:57 +0800",
+ "last_run": "2027-01-01 05:20:54 +0800",
  "sources": {
   "age": {
    "items": [
+    {
+     "author": "lanlingxiao",
+     "body": "经过了老家的地盘，突然想，人就是CPU里面的电子，道路就是总线。只是我的脑子从来都是互联网，所以无法再这个现实的城市里生活（不是别人如何，是我自己的心境，说白了，爱也好，恨也好，都是基于人的意识形态才有的执念，如果超脱了这个意识形态本身，自然什么都懒得折腾了。大概看破红尘，不过如此，又或者所谓傻乎乎的如同行尸走肉，说白了，是把自己置身于这个社会游戏的语境之下而已），过去是城市抛弃了我，现在则是压根回不去了。但是如果把自己置身于这个CPU，这个游戏也许没有以前以为的那么地狱难度，或许混个舒坦日子未必做不到~只需要理论结合实际罢了~也不是说自己多了不起，但这游戏地图挂开了，我也没太高要求，自己能通关就行~这辈子大概就这样了~其实也还好，尘埃落定，未尝不是一种简约的解决方案的解脱~说白了，人生除死无大事，吃饱穿暖无所谓，读书这么多年，这点能力应该还是可以有的吧~\n天道流转，新陈代谢，个人的臭皮囊是这样，一个家庭是这样，一个城市也是这样，断-舍-离，未尝不是一种简约的美感画风~",
+     "guid": "https://www.newsmth.net/nForum/article/Age/20421759",
+     "link": "https://www.newsmth.net/nForum/article/Age/20421759",
+     "pub_date": "Thu, 31 Dec 2026 17:20:07 +0000",
+     "title": "新年新开端，刚刚出去修电脑，突然想城市就是一个CPU，人为设计",
+     "ts": 1798737607
+    },
     {
      "author": "robby213",
      "body": "人的所有痛苦除了肉体上的都是源自于自己的情绪和价值观，只要活着，时间几乎能缝合上所有的伤口。\n站在2026年最后一天的路口，愿我们都能够选择与自己和解，回首向来萧瑟处，也无风雨也无晴。",
@@ -533,15 +542,6 @@
      "pub_date": "Tue, 08 Dec 2026 10:02:40 +0000",
      "title": "有不想结婚的女生吗",
      "ts": 1796724160
-    },
-    {
-     "author": "Missing7",
-     "body": "奈何缺钱缺人~\n有大钱就好办了，本中身体底子还阔以！",
-     "guid": "http://www.newsmth.net/nForum/article/Age/20420632",
-     "link": "https://www.newsmth.net/nForum/article/Age/20420632",
-     "pub_date": "Mon, 07 Dec 2026 09:46:54 +0000",
-     "title": "还是挺想生个女儿的",
-     "ts": 1796636814
     }
    ],
    "last_modified": null
@@ -2450,6 +2450,24 @@
   "boy": {
    "items": [
     {
+     "author": "bluezxz",
+     "body": "工作上，长期高强度工作让我的身体和精神都承受了很大压力。终于觉得坚持不下去了，12月在家人支持下曾提前辞职，要回家躺平。后经过多次沟通，决定继续留在单位。项目负责人/主任设计师逐步完成变更，转为配合技术工作。\n身体上，这一年我开始承认：身体不是可以无限透支的工具。这一年因为各种身体问题，去了好多次医院。为了让自己能够更长久、更稳定地生活和工作，我决定认真对待我的身体。\n家庭，老公依旧很给力，不仅是我的生活和灵魂的完美伴侣，工作上也能胜任PPT调整、文档排版等等我不想干的事儿。孩子高三，成绩有点遗憾，但我也逐渐想明白了：家长已经尽力，就不必把孩子的成绩当成唯一评价标准，要把亲子关系和家庭氛围放在成绩前面。\n过去很长一段时间，我的生活可能被项目、指标、会议等占满。2027 年，我会过得松弛一些：\n- 恢复规律运动或散步；\n- 安排至少两次旅游；\n- 保留一些安静、独处的时间；\n- 慢慢培养一个能让自己放松的爱好。",
+     "guid": "https://www.newsmth.net/nForum/article/Boy/1311574",
+     "link": "https://www.newsmth.net/nForum/article/Boy/1311574",
+     "pub_date": "Thu, 31 Dec 2026 14:48:55 +0000",
+     "title": "2026总结和2027年展望",
+     "ts": 1798728535
+    },
+    {
+     "author": "mzy0906",
+     "body": "谢谢榜一大哥",
+     "guid": "https://www.newsmth.net/nForum/article/Boy/1311573",
+     "link": "https://www.newsmth.net/nForum/article/Boy/1311573",
+     "pub_date": "Thu, 31 Dec 2026 14:29:44 +0000",
+     "title": "求积分1000  榜一大哥快来",
+     "ts": 1798727384
+    },
+    {
      "author": "shuhanmoon",
      "body": "2026就结束了\n2027年就来了\n好恐怖啊",
      "guid": "https://www.newsmth.net/nForum/article/Boy/1311572",
@@ -2970,30 +2988,102 @@
      "pub_date": "Sat, 12 Dec 2026 06:51:47 +0000",
      "title": "同发总结领鸡蛋",
      "ts": 1797058307
-    },
-    {
-     "author": "sherry2010",
-     "body": "今年感觉是最近几年最不快乐的一年。\n1. 1-6月，工作非常烦，新的领域，不熟悉，项目组管理也乱，5-6月出差了1.5个月，糟糕透了。\n还发生了一些别的事，总之，心境也变了很多。\n8月之后，努力工作，终于捋顺了，工作算是步入正轨。\n2. 两个孩子，依然是烦乱的生活最大的安慰，\n健康快乐活泼可爱，老大的学习也比较上道，期中考试考的不错，老二依然天真烂漫。\n3. 年初3月爸爸生病住院，回去了一次，问题不大。妈妈身体还好。-- 这是最大的欣慰。\n4. 年中婆婆生病了，带状疱疹，让她来京，当时来不了。后来暑假来了，错过了最佳治疗期，只能缓慢恢复。\n9月她执意要回去，就回去了。\n10.1后老公奶奶去世，回去奔丧。\n过后婆婆来京，一家人安然稳定。\n5. 暑假的末尾去了九寨沟，景色很惊艳，一解工作和生活的烦闷。\n6. 今年致力于BOY版面繁荣，奈何，并不理想，小道一去不返。仅余聊聊几人勉力支撑。\n来年展望：\n1. 希望父母，婆婆身体健康\n2. 希望娃身体健康\n3. 自己和老公工作顺利\n4. 本版繁荣昌盛",
-     "guid": "https://www.newsmth.net/nForum/article/Boy/1311155",
-     "link": "https://www.newsmth.net/nForum/article/Boy/1311155",
-     "pub_date": "Sat, 12 Dec 2026 06:51:47 +0000",
-     "title": "同发总结领鸡蛋",
-     "ts": 1797058307
-    },
-    {
-     "author": "vv",
-     "body": "好像没啥可总结的，不过还是得凑点字数领鸡蛋。\n从今年起不再上班了，每天买菜做饭灌水刷抖音，挺无聊的，然后我娘动不动这里疼那里不舒服的，好在今年倒是没咋去急诊。\n去年查体发现餐后血糖高，我娘安慰我说她有个同事40岁确诊的糖尿病今年已经84岁了所以有糖尿病也不要紧，我刚想说那我也没事，结果她又说那个人因为糖尿病导致眼睛打过激光以及去年又切了两个脚趾头以及现在只能坐轮椅了，以至于很久很久我不敢吃小饼干了，不过最近又开始吃了。\n上个月歌华跑到小区让大家换机顶盒，说不换机顶盒以后就不能看电视了，于是我跑去换机顶盒，被告知要先交两年的钱，我说我还想一个月一个月的交，人家说不行，于是我一怒之下，去把歌华退了，明年一个月能省18块钱。\n我姨前两天去世了，我娘说她从此没有老家了。\n还有啥想不起来了。。。",
-     "guid": "http://www.newsmth.net/nForum/article/Boy/1311154",
-     "link": "https://www.newsmth.net/nForum/article/Boy/1311154",
-     "pub_date": "Sat, 12 Dec 2026 05:51:32 +0000",
-     "title": "发总结领鸡蛋~",
-     "ts": 1797054692
     }
    ],
    "last_modified": null
   },
   "bull": {
    "items": [
+    {
+     "author": "Cadillac2025",
+     "body": "大家快去看 本版以前的老朋友inns\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635550",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635550",
+     "pub_date": "Thu, 31 Dec 2026 21:14:29 +0000",
+     "title": "家版有美女发照片了",
+     "ts": 1798751669
+    },
+    {
+     "author": "youngjt",
+     "body": "希望27年变得乐观一些，不那么丧，多和人打交道，多和人交流，希望新的一年顺顺利利，新的一年大家一起努力\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635547",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635547",
+     "pub_date": "Thu, 31 Dec 2026 18:20:52 +0000",
+     "title": "2027，新年快乐",
+     "ts": 1798741252
+    },
+    {
+     "author": "Relief27",
+     "body": "感觉2027是一个大的挑战，也可能会极度让自己的心性更成熟，应该坚持锻炼身体了。\n刚刚Vibe Coding 结束……躺下了很累……又觉得自己在做无价值的事情\n最近两年离职了，攒了几个人一起干了几个小项目，今年初开始攒了两个软件产品，没把握好节奏，产品基本没有收益，沉默成本很高，事实证明不适合自己干。下半年追了得有10个项目，一个也没成\n对程序员职业生涯也很悲观，下半年被AI拍到了沙滩上，道心崩溃。\n没有贷款，还有点积蓄，放平心态吧，跟自己和解！关注身体和家庭！\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635546",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635546",
+     "pub_date": "Thu, 31 Dec 2026 17:35:51 +0000",
+     "title": "2027Happy呀",
+     "ts": 1798738551
+    },
+    {
+     "author": "AGust2022",
+     "body": "happy 2027!",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635541",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635541",
+     "pub_date": "Thu, 31 Dec 2026 16:06:19 +0000",
+     "title": "Hi,2027!",
+     "ts": 1798733179
+    },
+    {
+     "author": "totelcn",
+     "body": "收入预计持平，也可能微涨，看年底最后一笔奖金，一丝丝幻想。\n岁数大了，有点信运势了，心胸也开阔了一点，好和坏，人和事，都能更平和了。也许是无力吧。。\n但行好事，莫问前程。干就完了。",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635538",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635538",
+     "pub_date": "Thu, 31 Dec 2026 16:01:27 +0000",
+     "title": "26年总结",
+     "ts": 1798732887
+    },
+    {
+     "author": "yulin2",
+     "body": "。。。。。",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635515",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635515",
+     "pub_date": "Thu, 31 Dec 2026 15:10:16 +0000",
+     "title": "不想睡觉咋办",
+     "ts": 1798729816
+    },
+    {
+     "author": "shuang99",
+     "body": "最近睡得晚\n今天要不过零点再睡？\n---分割线---\n我还是先睡了 提前祝大家新年快乐！\n--发自 ismth(丝滑版)",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635509",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635509",
+     "pub_date": "Thu, 31 Dec 2026 15:03:08 +0000",
+     "title": "还有人吗",
+     "ts": 1798729388
+    },
+    {
+     "author": "AGust2022",
+     "body": "大叶苦丁（老龙井）",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635504",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635504",
+     "pub_date": "Thu, 31 Dec 2026 14:45:42 +0000",
+     "title": "推荐一壶茶",
+     "ts": 1798728342
+    },
+    {
+     "author": "antaplus",
+     "body": "太搞笑了\n反腐永远在路上\n--发自 水木拾光(android)",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635502",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635502",
+     "pub_date": "Thu, 31 Dec 2026 14:29:31 +0000",
+     "title": "抖音刷到医学生说答辩专家4个人有三个人进去了",
+     "ts": 1798727371
+    },
+    {
+     "author": "zhaodaliang",
+     "body": "双安对面的电影院，太阳照常升起点映，姜文和他媳妇周韵从我旁边走过。\n北京电影学院电影院，二十四城记点映，贾樟柯和他媳妇赵涛，从我旁边走过。\n某个大学礼堂，左小祖咒签售。\n这三个都是跟我同一个兄弟一起去的。我想念他，好久没见了。\n朝阳大悦城唐宫海鲜坊，遇见霍思燕。\n打车路过东二环，旁边的车是张国立亲自开的宝马330。\n都是十几年以前的事儿了。",
+     "guid": "https://www.newsmth.net/nForum/article/Bull/3635499",
+     "link": "https://www.newsmth.net/nForum/article/Bull/3635499",
+     "pub_date": "Thu, 31 Dec 2026 14:23:13 +0000",
+     "title": "近距离接触过的明星们",
+     "ts": 1798726993
+    },
     {
      "author": "gegeblue",
      "body": "曾经以为人生将就这样了，平静的心不会再起波澜。却意外发现自己仍有很大的下降空间。当所有的不幸接踵而至时，竟又触底反弹等到否极泰来。幸得领导提携，我的认知得以大幅提升。终于明白，决定人生高度的，唯有健康的状态与认知的水平。这一年波澜起伏、峰回路转，既未料中开头，也未猜到结局。\n- 来自 水木社区APP v3.5.7",
@@ -3443,96 +3533,6 @@
      "pub_date": "Wed, 30 Dec 2026 10:03:31 +0000",
      "title": "明天是2026年的最后一天",
      "ts": 1798625011
-    },
-    {
-     "author": "Missing7",
-     "body": "两个哥哥姐姐来找她玩，他们拿玩具到楼顶玩，哥哥姐姐各玩各的，一人一个角落，随时移动位置，他跟着跑来跑去！！！\n楼顶溜娃最安全，有防护栏，地还大。。。",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634527",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634527",
-     "pub_date": "Wed, 30 Dec 2026 10:00:09 +0000",
-     "title": "娃在楼顶爬了好久",
-     "ts": 1798624809
-    },
-    {
-     "author": "Talker2020",
-     "body": "HBO版的HP又创收看记录，这还是在国内观众无法看正版的情况下！\n贵朝不知道怎么搞的，之前说是腾讯独家引进，全球同播的……\n结果……各路小伙伴掌握了魔法，网盘会员充值用户大幅提升\nJ.K.罗琳这波又赢麻了！\n（当然，本青知道她可能并不能从中赚多少钱，估计最多几个亿英镑吧）\n望周知～",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634465",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634465",
-     "pub_date": "Wed, 30 Dec 2026 09:19:26 +0000",
-     "title": "号外！HP又创记录了！！",
-     "ts": 1798622366
-    },
-    {
-     "author": "s111111",
-     "body": "骑车时，身体耽溺一种愉悦又舒服的姿势：\n斜趴下去，两手扶车把，胳膊内收，不经意流露女性的妩媚；\n大腿发力，小腿和脚踝就像长在踏板上，一圈一圈，蹬出冬天里的“丰满”。\n我骑行在北四环，目视前方，心里笑意盈盈。\n北方冬日萧瑟而凛冽，自带野性的浪漫……\n这是2026年的12月，旧岁将归。\n我与路上的枯枝相遇，\n我与奔驰的汽车擦肩，\n我风驰电掣，去拥抱我的新情郎：2027……",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634450",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634450",
-     "pub_date": "Wed, 30 Dec 2026 09:02:55 +0000",
-     "title": "骑行在北四环（又名《拥抱新情郎》）",
-     "ts": 1798621375
-    },
-    {
-     "author": "xiaofeizai",
-     "body": "真好喝！\n为啥我做不出这个味道。\n我觉得我做的咖啡只有萃取咖啡液加牛奶这个做法能喝，其他的都跟店家做的咖啡差非常远。",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634409",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634409",
-     "pub_date": "Wed, 30 Dec 2026 08:28:40 +0000",
-     "title": "刚点了一杯蜜雪冰城的热生椰拿铁",
-     "ts": 1798619320
-    },
-    {
-     "author": "yulin2",
-     "body": "9.5公里\n18元\n师傅主动开始给滔滔不绝的普及\n网约车区别\n很全面\n瞬间明白了\n--发自 ismth(丝滑版)",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634403",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634403",
-     "pub_date": "Wed, 30 Dec 2026 08:23:21 +0000",
-     "title": "叫到一个花小猪",
-     "ts": 1798619001
-    },
-    {
-     "author": "addadd",
-     "body": "不带这么坑年轻人的（对他们那些老头来说）\n已经上报上去了，就算我能找到人替我，也要上报我的名字，万一查岗，也只能说是我。",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634391",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634391",
-     "pub_date": "Wed, 30 Dec 2026 08:15:34 +0000",
-     "title": "除夕又是我值班！！！！",
-     "ts": 1798618534
-    },
-    {
-     "author": "xiaofeizai",
-     "body": "小七，大侠，小猪，大王\n欢迎补充",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634340",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634340",
-     "pub_date": "Wed, 30 Dec 2026 07:45:05 +0000",
-     "title": "本版最闲的几个",
-     "ts": 1798616705
-    },
-    {
-     "author": "Talker2020",
-     "body": "本青用本青热爱的文艺来拆解一下。\n比如，歪国文艺把核心内容拆解为7项：Theme、World-building、Character、Plot、Conflict、POV、Tone\n再然后，他们可以把Character继续拆分，拆解为第一主角、第二主角、反派、陪衬角色等等，把每个Character拆解为外表、出身背景、心理创伤、经历、价值观、目标、障碍、手段……\n然后把外在表现拆解为描写、台词\n把结构拆解为Story-line、Prologue（前言）、Act（幕）、Scene（场景）、beat（节拍）、Setup-Payoff（铺垫-回报）、Climax、Ending、Epilogue……在每一个结构里，我要完成的目标（1，2，3，4……）是什么，我的好坏标准是什么\n其中的每一项，他们都可以提出具体的要求、执行标准\n我么不会这么做，我们自己的思维就是一团模糊的\n我们的AI跟他们的AI就是不同的！！\nAI最恐怖的是它会放大思维模式、过往积累的差距。精细的将变得更精细，粗放的将永远摸不到门槛。\n真做事就会发现，每一件事都是复杂的综合体，你能把其中的每一项拆解的越细、越专业，你就会做的越好。\n本青前段时间就发现，歪国的拆解在每个领域都要比我们细的多、专业的多。\n有了AI的加持，他们真的会如虎添翼！！\n他们的AI将变得具体，可执行\n而我们的AI，依然抽象，不可能落地\nAI是用歪国思维创立的，我们用天然水土不服！！！",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634338",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634338",
-     "pub_date": "Wed, 30 Dec 2026 07:44:54 +0000",
-     "title": "AI的恐怖之处：放大差距！",
-     "ts": 1798616694
-    },
-    {
-     "author": "dashudashu",
-     "body": "好想现在就回家去。。坐不住了。。你们说说。。福生无量天尊",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634333",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634333",
-     "pub_date": "Wed, 30 Dec 2026 07:43:13 +0000",
-     "title": "请完假之后，没心干活了",
-     "ts": 1798616593
-    },
-    {
-     "author": "twoeyes",
-     "body": "刚表姐在北美报道:\n一家冒着风雪去滑雪，\n说是二十几年没碰见过这样的极端天气，风暴雪暴，浓雾\n气温不是太低，零下一度，大风、雨夹雪，刮脸上生疼。\n路上看见三辆华人或亚洲人的车陷雪里了，在推。请拖车公司上去拖出来700刀…\n他们不敢停下来帮，停下来再启动可能就打滑了。\n出去玩也不容易啊…",
-     "guid": "https://www.newsmth.net/nForum/article/Bull/3634330",
-     "link": "https://www.newsmth.net/nForum/article/Bull/3634330",
-     "pub_date": "Wed, 30 Dec 2026 07:41:55 +0000",
-     "title": "出去玩也不容易",
-     "ts": 1798616515
     }
    ],
    "last_modified": null
@@ -5176,6 +5176,24 @@
    "items": [
     {
      "author": "mysmthnet",
+     "body": "--发自 ismth(丝滑版)",
+     "guid": "https://www.newsmth.net/nForum/article/FashionShow/569226",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/569226",
+     "pub_date": "Thu, 31 Dec 2026 16:49:50 +0000",
+     "title": "下半场了",
+     "ts": 1798735790
+    },
+    {
+     "author": "inikang",
+     "body": "- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/FashionShow/569225",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/569225",
+     "pub_date": "Thu, 31 Dec 2026 16:13:05 +0000",
+     "title": "元旦包饺咂～",
+     "ts": 1798733585
+    },
+    {
+     "author": "mysmthnet",
      "body": "屋里温暖如春\n--发自 ismth(丝滑版)",
      "guid": "https://www.newsmth.net/nForum/article/FashionShow/569192",
      "link": "https://www.newsmth.net/nForum/article/FashionShow/569192",
@@ -5695,24 +5713,6 @@
      "pub_date": "Mon, 28 Dec 2026 04:38:50 +0000",
      "title": "草帽来一张",
      "ts": 1798432730
-    },
-    {
-     "author": "rwgcz",
-     "body": "--发自 ismth(丝滑版)",
-     "guid": "https://www.newsmth.net/nForum/article/FashionShow/568744",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/568744",
-     "pub_date": "Mon, 28 Dec 2026 04:38:33 +0000",
-     "title": "车内颜如玉",
-     "ts": 1798432713
-    },
-    {
-     "author": "silimi",
-     "body": "",
-     "guid": "https://www.newsmth.net/nForum/article/FashionShow/568736",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/568736",
-     "pub_date": "Mon, 28 Dec 2026 03:43:58 +0000",
-     "title": "女友今天的自拍",
-     "ts": 1798429438
     }
    ],
    "last_modified": null
@@ -5721,7 +5721,7 @@
    "items": [
     {
      "author": "tranjazz",
-     "body": "祝大家元旦快乐～\n2027事事顺利。\n图片来自网络，忘记拍了",
+     "body": "祝大家元旦快乐～\n2027事事顺利。",
      "guid": "https://www.newsmth.net/nForum/article/Food/1785205",
      "link": "https://www.newsmth.net/nForum/article/Food/1785205",
      "pub_date": "Thu, 31 Dec 2026 11:59:39 +0000",
@@ -10995,6 +10995,24 @@
   "memory": {
    "items": [
     {
+     "author": "qxi",
+     "body": "有朋友在抖音直播间买10斤39.9，杂牌秋谷乐\n发现咩呦香味，但退货得自己邮寄，\n自己垫付邮费，邮费好像要30多\n最后就算了\n不懂就问：抖音直播间没有仅退款吗",
+     "guid": "https://www.newsmth.net/nForum/article/Memory/198280",
+     "link": "https://www.newsmth.net/nForum/article/Memory/198280",
+     "pub_date": "Thu, 31 Dec 2026 17:46:12 +0000",
+     "title": "那些卖假五常大米的其实就是赌你退货不想垫付邮费",
+     "ts": 1798739172
+    },
+    {
+     "author": "yulin2",
+     "body": "今夕何夕\n值此转岁\n洋洋千言\n岂够达意\n今夕何夕\n身住此楼\n前尘莽莽\n后路烟云\n终岁终辰\n风之烈矣\n终岁终辰\n劳心悄矣\n父祖不见\n旧物尽失\n身似飘蓬\n忽寄天地\n无亲无故\n茕茕孑立\n有夫有女\n挂牵萦心\n困了待续",
+     "guid": "https://www.newsmth.net/nForum/article/Memory/198279",
+     "link": "https://www.newsmth.net/nForum/article/Memory/198279",
+     "pub_date": "Thu, 31 Dec 2026 16:15:04 +0000",
+     "title": "守岁瞎写",
+     "ts": 1798733704
+    },
+    {
      "author": "yulin2",
      "body": "也算跨年了\n本来都忘了\n都在跨年跨年的就也跨个年",
      "guid": "https://www.newsmth.net/nForum/article/Memory/198271",
@@ -11515,24 +11533,6 @@
      "pub_date": "Fri, 25 Dec 2026 03:34:56 +0000",
      "title": "想起初接触小提琴的蠢事",
      "ts": 1798169696
-    },
-    {
-     "author": "vanta",
-     "body": "那天我正在厨房做饭，与厨房相对的房间里，调律师正在按一下琴键拧一拧琴弦的张紧螺丝，他已经忙乎了快一个小时了，小子在旁边静静地看着，趁调音师不动手的间隙好奇地压一个键。\n熟悉的旋律响起，优美，旋律与耳机中听到的分毫不差，但是声音却像潮水涌满了房间，从四面八方倾泻而来。\n倘若听耳机中的音乐，耳朵是听觉器官，此事的感觉，能听感受声音的不只有耳朵。\n倘若从技术角度分析，那大概除了声音传播的途径不同，还有可能多保真的数字采样也无法覆盖到钢琴原有的频率，而我们的耳朵，频域范围大概是很广的。\n太美了。是梦中的婚礼。\n--发自水木拾光(android)",
-     "guid": "https://www.newsmth.net/nForum/article/Memory/197473",
-     "link": "https://www.newsmth.net/nForum/article/Memory/197473",
-     "pub_date": "Fri, 25 Dec 2026 01:24:21 +0000",
-     "title": "最好听的音乐",
-     "ts": 1798161861
-    },
-    {
-     "author": "yulin2",
-     "body": "傲娇的小猫\n带娃回家八点半了，阴雨天，又黑又冷，老公在厦间，喊话说咖啡不见了\n是昨晚睡前它要出去我给放出去的，听说还没会来，我把包给娃拿着上去\n我转身去楼后喊它，喊了一路，回到楼下面听见它答应我的声音，并且是那种素常表达懊恼的叫声，\n我俩你一句我一句，但它又不乖乖跑到我跟前，我得在黑暗里找它，它从一辆车下面探出身子看我，\n我喊它回家，不知什么原因它并不急切跟上来，我去取了一个快递，回头不知道它是否已经回家了\n我就上楼，娃说并没有回，我就又下楼，转圈喊，心里想这又风又冷明天还转雪的，它在外面遭罪，\n我得把它带回家啊，第二次喊到它，在几辆电动车附近，我跟它说话，咖啡呀，回家吧，你不冷吗？\n人家登时松弛的在水泥地上打起滚儿来，这是胜券在握我一定会找它回去？还是表明它高贵的野性？\n难以揣摩它的心理，终于气定神闲的跟我进楼了，我去厦间送还顶门的铁管，跟老公说着话，\n咖啡又来找我，终于跟着我上楼了，在前面停停走走等我，我就亲昵的摸摸它脑袋，倒不躲，\n搞不懂为什么在外面寻到它没有哪次让抱着回家的，而且总是那么杯弓蛇影的，\n回家先干饭，我摘着手套对娃说，咖啡还是个傲娇的小猫儿呢，把经过讲给她，\n娃就笑着去逗它了，三四度也许对猫来说不冷？干饭并不像饿极了，这是吃过？",
-     "guid": "https://www.newsmth.net/nForum/article/Memory/197469",
-     "link": "https://www.newsmth.net/nForum/article/Memory/197469",
-     "pub_date": "Fri, 25 Dec 2026 01:19:19 +0000",
-     "title": "咖啡的故事收集",
-     "ts": 1798161559
     }
    ],
    "last_modified": null
@@ -13950,66 +13950,6 @@
   "pictures": {
    "items": [
     {
-     "author": "浜屾墜鎴夸氦娴乚",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/OurEstate_3555722.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/OurEstate/3555722",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/OurEstate_3555722.jpg?v=\" alt=\"\" /><br/>27骞村氨瑕佹潵浜嗭紝浣犲叧蹇冪殑灏忓尯26骞存槸娑ㄦ槸甯栵紝浣犲洖甯栨垜鍙戝浘",
-     "link": "https://www.newsmth.net/nForum/article/OurEstate/3555722",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[浜屾墜鎴夸氦娴乚] 27骞村氨瑕佹潵浜嗭紝浣犲叧蹇冪殑灏忓尯26骞存槸娑ㄦ槸甯栵紝浣犲洖甯栨垜鍙戝浘",
-     "ts": 1798696935
-    },
-    {
-     "author": "鍦扮悊",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/Geography_709709.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/Geography/709709",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Geography_709709.jpg?v=\" alt=\"\" /><br/>鍝潯绾挎洿鐭�",
-     "link": "https://www.newsmth.net/nForum/article/Geography/709709",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[鍦扮悊] 鍝潯绾挎洿鐭�",
-     "ts": 1798696935
-    },
-    {
-     "author": "鑲″競",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/Stock_11685968.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/Stock/11685968",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Stock_11685968.jpg?v=\" alt=\"\" /><br/>鎴戠殑2026骞存敹鐩婄巼",
-     "link": "https://www.newsmth.net/nForum/article/Stock/11685968",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[鑲″競] 鎴戠殑2026骞存敹鐩婄巼",
-     "ts": 1798696935
-    },
-    {
-     "author": "鏈嶉グ鎼厤",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/FashionShow_569111.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/FashionShow/569111",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/FashionShow_569111.jpg?v=\" alt=\"\" /><br/>涓�鏃ヤ箣璁″湪浜庢櫒锛屾棭璧烽敾鐐�",
-     "link": "https://www.newsmth.net/nForum/article/FashionShow/569111",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[鏈嶉グ鎼厤] 涓�鏃ヤ箣璁″湪浜庢櫒锛屾棭璧烽敾鐐�",
-     "ts": 1798696935
-    },
-    {
-     "author": "鎴戠埍鍚冿紝鎴戞兂鍚僝",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/Food_1784988.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/Food/1784988",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Food_1784988.jpg?v=\" alt=\"\" /><br/>楦胯寘鑽厭涓嬫灦鍟嗗搧閾炬帴锛岀伀閫熸竻绌�4涓晢鍝� (杞浇)",
-     "link": "https://www.newsmth.net/nForum/article/Food/1784988",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[鎴戠埍鍚冿紝鎴戞兂鍚僝] 楦胯寘鑽厭涓嬫灦鍟嗗搧閾炬帴锛岀伀閫熸竻绌�4涓晢鍝� (杞浇)",
-     "ts": 1798696935
-    },
-    {
-     "author": "閲戣瀺浜у搧鍙婁釜浜虹悊璐",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/MyWallet_1225147.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/MyWallet/1225147",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/MyWallet_1225147.jpg?v=\" alt=\"\" /><br/>杩欎釜R2鐞嗚储澶寷浜�",
-     "link": "https://www.newsmth.net/nForum/article/MyWallet/1225147",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[閲戣瀺浜у搧鍙婁釜浜虹悊璐] 杩欎釜R2鐞嗚储澶寷浜�",
-     "ts": 1798696935
-    },
-    {
      "author": "鑸┖鑸ぉ",
      "body": "https://static.mysmth.net/nForum/img/hotpic/Aero_568856.jpg?v=",
      "guid": "https://www.newsmth.net/nForum/article/Aero/568856",
@@ -14020,14 +13960,74 @@
      "ts": 1798696935
     },
     {
+     "author": "鍦扮悊",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Geography_656396.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Geography/656396",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Geography_656396.jpg?v=\" alt=\"\" /><br/>鍦ㄢ�滃钩绛夆�濈殑鍙ゅ反锛屾垜閲嶆柊鐞嗚В浜嗏�滆传绌封��",
+     "link": "https://www.newsmth.net/nForum/article/Geography/656396",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[鍦扮悊] 鍦ㄢ�滃钩绛夆�濈殑鍙ゅ反锛屾垜閲嶆柊鐞嗚В浜嗏�滆传绌封��",
+     "ts": 1798752054
+    },
+    {
+     "author": "鎴戠埍鍚冿紝鎴戞兂鍚僝",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Food_1785205.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Food/1785205",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Food_1785205.jpg?v=\" alt=\"\" /><br/>閭ｄ箞锛�2026骞存渶鍚庝竴椤块キ灏变互鐚剼楗敹灏惧惂",
+     "link": "https://www.newsmth.net/nForum/article/Food/1785205",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[鎴戠埍鍚冿紝鎴戞兂鍚僝] 閭ｄ箞锛�2026骞存渶鍚庝竴椤块キ灏变互鐚剼楗敹灏惧惂",
+     "ts": 1798752054
+    },
+    {
+     "author": "璇讳功蹇冨緱",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Reader_752755.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Reader/752755",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Reader_752755.jpg?v=\" alt=\"\" /><br/>璞嗙摚2026骞村害鍥句功锛岃浣嶅湴鑰佽杩囧嚑鏈紵",
+     "link": "https://www.newsmth.net/nForum/article/Reader/752755",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[璇讳功蹇冨緱] 璞嗙摚2026骞村害鍥句功锛岃浣嶅湴鑰佽杩囧嚑鏈紵",
+     "ts": 1798752054
+    },
+    {
      "author": "楣婃ˉ路寰佺敺鍙嬪コ鍙媇",
-     "body": "https://static.mysmth.net/nForum/img/hotpic/PieLove_2958393.jpg?v=",
-     "guid": "https://www.newsmth.net/nForum/article/PieLove/2958393",
-     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/PieLove_2958393.jpg?v=\" alt=\"\" /><br/>80绂诲紓濂冲緛濠�",
-     "link": "https://www.newsmth.net/nForum/article/PieLove/2958393",
-     "pub_date": "Thu, 31 Dec 2026 06:02:15 +0000",
-     "title": "[楣婃ˉ路寰佺敺鍙嬪コ鍙媇] 80绂诲紓濂冲緛濠�",
-     "ts": 1798696935
+     "body": "https://static.mysmth.net/nForum/img/hotpic/PieLove_2960064.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/PieLove/2960064",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/PieLove_2960064.jpg?v=\" alt=\"\" /><br/>26骞存�荤粨鍜岀敓娲绘劅鎮�",
+     "link": "https://www.newsmth.net/nForum/article/PieLove/2960064",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[楣婃ˉ路寰佺敺鍙嬪コ鍙媇] 26骞存�荤粨鍜岀敓娲绘劅鎮�",
+     "ts": 1798752054
+    },
+    {
+     "author": "澶ч緞鐢峰コ",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Age_20421759.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Age/20421759",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Age_20421759.jpg?v=\" alt=\"\" /><br/>鏂板勾鏂板紑绔紝鍒氬垰鍑哄幓淇數鑴戯紝绐佺劧鎯冲煄甯傚氨鏄竴涓狢PU锛屼汉涓鸿璁�",
+     "link": "https://www.newsmth.net/nForum/article/Age/20421759",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[澶ч緞鐢峰コ] 鏂板勾鏂板紑绔紝鍒氬垰鍑哄幓淇數鑴戯紝绐佺劧鎯冲煄甯傚氨鏄竴涓狢PU锛屼汉涓鸿璁�",
+     "ts": 1798752054
+    },
+    {
+     "author": "鑲″競",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/Stock_11686474.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/Stock/11686474",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/Stock_11686474.jpg?v=\" alt=\"\" /><br/>骞寸粓鎬荤粨锛氱粓浜庢槑鐧戒负鍟ラ兘鍠滄鐜╃煭绾�",
+     "link": "https://www.newsmth.net/nForum/article/Stock/11686474",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[鑲″競] 骞寸粓鎬荤粨锛氱粓浜庢槑鐧戒负鍟ラ兘鍠滄鐜╃煭绾�",
+     "ts": 1798752054
+    },
+    {
+     "author": "楂樿�兟峰ぇ瀛",
+     "body": "https://static.mysmth.net/nForum/img/hotpic/GaoKao_687929.jpg?v=",
+     "guid": "https://www.newsmth.net/nForum/article/GaoKao/687929",
+     "html": "<img src=\"https://static.mysmth.net/nForum/img/hotpic/GaoKao_687929.jpg?v=\" alt=\"\" /><br/>涓婁氦涓�骞撮绠�300澶氫嚎  澶湁閽变簡",
+     "link": "https://www.newsmth.net/nForum/article/GaoKao/687929",
+     "pub_date": "Thu, 31 Dec 2026 21:20:54 +0000",
+     "title": "[楂樿�兟峰ぇ瀛] 涓婁氦涓�骞撮绠�300澶氫嚎  澶湁閽变簡",
+     "ts": 1798752054
     }
    ],
    "last_modified": null
@@ -15464,6 +15464,186 @@
    "items": [
     {
      "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n格鲁吉亚传统的Qvevri（克维利）发酵工艺，这种方法完全遵循自然，操作非常简单",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191168",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191168",
+     "pub_date": "Thu, 31 Dec 2026 20:41:01 +0000",
+     "title": "[Wine] 格鲁吉亚竟然是葡萄酒已知最早的酿酒国家",
+     "ts": 1798749661
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n他一开始只有几十亿，然后抵押给银行，再放贷给客户，然后上杠干翻倍抵押给银行，再拿出来接着放贷，这样翻来翻去，账面上就有了上万亿资金，问题是他这个东西不能断，断了的话，整个上下链条都会崩裂。所以国家下水狙击这个互联网时代造就的金融怪物，也是不得已为之。\n因为以前的人放贷，限于时间空间最多辐射一个城市，但互联网时代一夜之间就能辐射全世界~其实这也是网络时代的IP，能造就这么多财富神话的一样逻辑内核~",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191167",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191167",
+     "pub_date": "Thu, 31 Dec 2026 19:41:02 +0000",
+     "title": "[Bond] 讲真的，马总统这个搞法不就是次贷危机翻版嘛？",
+     "ts": 1798746062
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n上一次冰期整个东海大陆架100万平方公里露出，形成优良的草原森林。\n当时波斯湾也是森林河谷，两河在此汇合再流入阿拉伯海。\n澳大利亚-新几内亚也露出成整块，到同时露出的印尼群岛地块中间只隔一道可目视的海沟。\n东晋神仙传，麻姑说她看见过三次沧海桑田，肯定是吹牛了，7000年前东亚先民才驯化桑蚕。但也侧面反映了先民关于东方大海曾经是陆地的群体记忆，毕竟o2 2万年前已经在海岱大规模活动。",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191166",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191166",
+     "pub_date": "Thu, 31 Dec 2026 18:41:01 +0000",
+     "title": "[Geography] 黄海水深只有40米",
+     "ts": 1798742461
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n背景：婆家穷，娘家富，且有一定的阶层差异。丈夫与妻子在大学时代认识，。\n问题：十几年婚后生活，妻子始终有一个心结，认为对这个家的贡献：妻子等于丈夫，娘家大于婆家。所以妻子的心态一直是失衡的，始终站在上位者的心态对待自己的老公。这个结构性失衡是一种家庭结构，导致妻子始终认为自己下嫁了，不论老公怎么付出。请问妻子的这种心态是否是根深蒂固的，能否从根本上改变？作为老公，应该怎么与她沟通，一起生活?妻子的这种认知反应了她的什么问题，。\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191165",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191165",
+     "pub_date": "Thu, 31 Dec 2026 18:41:01 +0000",
+     "title": "[FamilyLife] 关于小家庭优先问题",
+     "ts": 1798742461
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191164",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191164",
+     "pub_date": "Thu, 31 Dec 2026 17:41:01 +0000",
+     "title": "[FashionShow] 元旦包饺咂～",
+     "ts": 1798738861
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n印象中前4 5年，600L左右的，国内牌子的，3000块钱要的，\n这段时间，拼夕夕上 常刷到只要1500左右！算是国内一线的子品牌",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191163",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191163",
+     "pub_date": "Thu, 31 Dec 2026 17:41:01 +0000",
+     "title": "[FamilyLife] 冰箱 上了什么黑科技了？半价了！",
+     "ts": 1798738861
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191162",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191162",
+     "pub_date": "Thu, 31 Dec 2026 17:41:01 +0000",
+     "title": "[TheoPhys] 2027新年快乐！",
+     "ts": 1798738861
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n眼看又是一年，2027就要到了，\n前些日子被倏忽来去的一个妹子批评说版面写诗擦边儿，虽然咱不承认但无则加勉，所以也就不写诗了。\n虽然本版常年孤孤单单冷冷清清凄凄惨惨戚戚，但总是要过年的对不，所以多少乐观一点，新的一年，就叫“爱宁爱妻”年，爱宁不知道咋解释，可能是希望你们淡定，爱妻多多少少算给你们点盼头儿。\n各位版友回帖说点祝福的话，随机给积分，人少就多发，人多就少发，用同主题自动发，我也懒得一个一个的手动了，太累，手累心累。没爱了。",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191161",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191161",
+     "pub_date": "Thu, 31 Dec 2026 17:41:01 +0000",
+     "title": "[Single] 准备跨年夜散财了",
+     "ts": 1798738861
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n三合板，尺寸宽122.3cm，高183cm，厚度0.5cm，可做单人床垫板，吃灰闲置中，20元便宜出，如需要，私聊，自取。\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191160",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191160",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[SecondMarket] 三合板 木纹漂亮，便宜出",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n本老就买了一本《咸的玩笑》\n微信读书上读完了《安定此心》\n微信读书上看了看《另一个国度》，没读完\n如今买纸书比较少\n一年也就一二十本\n日常阅读都是在微信读书上\n但是微信读书的新书上架太慢慢慢慢了！",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191159",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191159",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[Reader] 豆瓣2026年度图书，诸位地老读过几本？",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n真不少",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191158",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191158",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[Aero] 载人航天2027年度任务",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n撒了几万井力全城跑，，\n被带偏了，就应该多找几条井狗 在校内地毯式搜查。\n重点对象集中于舍友、同学、老师、老乡，",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191157",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191157",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[FamilyLife] 当时南大案指挥真是苯",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n太惨了！\n也不知道最近22号线的开通能不能拉起燕郊房价。",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191156",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191156",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[OurEstate] 今天在抖音看到一个悲伤的故事",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n有了解的吗？",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191155",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191155",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[MyWallet] 南京银行3年存款利息多少",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191154",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191154",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[AutoWorld] byd等企业的账期问题引发工信部重视",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191153",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191153",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[MyFamily] 现在小孩大学毕业  真的找不到工作了吗",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191152",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191152",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[Shuibuzhao] 新年发粉！",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n实际收益率差不多也是负十几，不知道各位收益率是咋算的，为啥券商给我总结收益率为正？\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191151",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191151",
+     "pub_date": "Thu, 31 Dec 2026 16:41:01 +0000",
+     "title": "[Stock] 没有大亏总结吗？今年将近-14万，年终奖归零了",
+     "ts": 1798735261
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nlowa (lowa) 于  (Wed Dec 30 23:12:30 2026)  在\n【299秒杀中淑妈妈款羽绒服！库存有限！速抢！年末最后一团！】 的大作中提到:\n抓紧来水木开一下团，我们昨晚开了之后，抢的太厉害了！再不来开团，断码断色严重了！后面基本没什么可挑的了！\n这是我们签了保底协议，保量5000件谈下来的价格！开团价格比你去档口批发拿货还便宜，直接跟老板拦腰砍！老板说他每一件亏100块钱！卖完才好有钱发工资。\n我们特地昨晚滴xue剪开一件羽绒服给大家直接验货！全部都是大朵白鸭绒！\n每件都让办公室小姐姐上身实拍，一件一件录视频给大家看，你们感受一下，很真实的高质感！一起9个款，短款和中长款全场299！只有一件大长款是429。\n中国羽绒看嘉兴！\n嘉兴羽绒看平湖！\n很多品牌工厂就算不在平湖生产，也会来到平湖设门市！中高端羽绒服大多都是这边出去的！\n我们的都是对接到恒源祥工厂，工厂在河南，平湖也有档口，让大家不用为品牌溢价买单，批发价买到专柜品质！\n中淑女装本来溢价空间就不高！恒源祥整个高端线都是工厂生产的，大家去看一下我们跟旗舰店价格对比！年末虽然他们都有降价了，但是我们价格依然很有优势。\n官网在售600-800的款式，\n我们开团只要299！！！\n提醒！！！大家收到一定要醒绒！！！！羽绒服压缩后发货，打开后需拍打或穿上身有温度后既可蓬松！\n因为我们昨晚已经开了一波，抢的还是太快了！再晚一点，就不没法挑了，断码断色严重了！大家抓紧了！\n—————————————版主提示：团购必读—————————————\n1. 团购版已实行实名认证团购制度。\n2. 本团已缴纳保证金，按照《团购版消费者保障服务规定》保障用户权益。\n能否保证在团购过程及结束后不泄露任何团员个人信息：\n是\n团购开始时间： 12.31\n团购截止时间： 1.2\n团品简介：\n团购产品货源:品牌方\n团购产品详细信息：",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191150",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191150",
+     "pub_date": "Thu, 31 Dec 2026 15:41:07 +0000",
+     "title": "[合集] [ADAgent_TG] 299秒杀中淑妈妈款羽绒服！库存有限！速抢",
+     "ts": 1798731667
+    },
+    {
+     "author": "deliver",
+     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nHLWJSJ (HLWJSJ) 于  (Thu Dec 31 10:51:38 2026)  在\n【27年就要来了，你关心的小区26年是涨是帖，你回帖我发图】 的大作中提到:\n只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n你回帖小区名，我来贴图\n☆─────────────────────────────────────☆\nDecodingUni (DecodingUni) 于  (Thu Dec 31 11:02:31 2026)  在\n【Re: 27年就要来了，你关心的小区26年是涨是帖，你回帖我发图】 的大作中提到:\n百旺家苑，润千秋佳苑，天秀花园\n多谢佬！\n【 在 HLWJSJ 的大作中提到: 】\n: 只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n: 你回帖小区名，我来贴图\n:\n☆─────────────────────────────────────☆\nHLWJSJ (HLWJSJ) 于  (Thu Dec 31 11:03:27 2026)  在\n【Re: 27年就要来了，你关心的小区26年是涨是帖，你回帖我发图】 的大作中提到:\n【 在 DecodingUni 的大作中提到: 】\n:  百旺家苑，润千秋佳苑，天秀花园\n:  多谢佬！\n:\n:  【 在 HLWJSJ 的大作中提到: 】\n:  : 只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n:  : 你回帖小区名，我来贴图\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nbaicha (白茶) 于  (Thu Dec 31 11:03:35 2026)  在\n【Re: 27年就要来了，你关心的小区26年是涨是帖，你回帖我发图】 的大作中提到:\n龙泽苑东区 龙泽苑西区， 谢谢\n【 在 HLWJSJ 的大作中提到: 】\n:  只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n:\n:  你回帖小区名，我来贴图\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nHLWJSJ (HLWJSJ) 于  (Thu Dec 31 11:04:17 2026)  在\n【Re: 27年就要来了，你关心的小区26年是涨是帖，你回帖我发图】 的大作中提到:\n【 在 DecodingUni 的大作中提到: 】\n:  百旺家苑，润千秋佳苑，天秀花园\n:  多谢佬！\n:\n:  【 在 HLWJSJ 的大作中提到: 】\n:  : 只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n:  : 你回帖小区名，我来贴图\n--发自 ismth(丝滑版)\n☆…",
+     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191149",
+     "link": "https://www.newsmth.net/nForum/article/ShiDa/191149",
+     "pub_date": "Thu, 31 Dec 2026 15:41:07 +0000",
+     "title": "[合集] [OurEstate] 27年就要来了，你关心的小区26年是涨是帖，",
+     "ts": 1798731667
+    },
+    {
+     "author": "deliver",
      "body": "【此篇文章是由自动发信系统所张贴】\n只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n你回帖小区名，我来贴图",
      "guid": "https://www.newsmth.net/nForum/article/ShiDa/191140",
      "link": "https://www.newsmth.net/nForum/article/ShiDa/191140",
@@ -15821,192 +16001,30 @@
      "pub_date": "Tue, 29 Dec 2026 18:41:01 +0000",
      "title": "[Geography] 打败美帝野心狼 演唱者老艺术家宋玉庆1998年移民美",
      "ts": 1798569661
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\nvmware中的系统，可以挂起，重新运行系统时，可以恢复上次挂起状态，包括所有打开\n的应用和窗口内容 等\n感觉非常方便\n为什么 windows 不支持这种方式：关机时可以挂起，启动时恢复上次挂起状态，不用一切从头再来\n当然也许windows有这种功能，我不知道不会用，请指点",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191087",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191087",
-     "pub_date": "Tue, 29 Dec 2026 17:41:01 +0000",
-     "title": "[NewSoftware] Windows系统为什么不支持vmware那种挂起模式",
-     "ts": 1798566061
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n看到有人需要微水木，所以从3.5.17解决了登录问题，欢迎试用:\n--来自微微水木3.5.18",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191086",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191086",
-     "pub_date": "Tue, 29 Dec 2026 17:41:01 +0000",
-     "title": "[SMTHApp_Dev] 微水木 - weism-3.5.18",
-     "ts": 1798566061
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n很多经费不过是洗钱，利益交换，反腐以后，搞经费会收敛吧？",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191085",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191085",
-     "pub_date": "Tue, 29 Dec 2026 17:41:01 +0000",
-     "title": "[QingJiao] 科研反腐会不会导致今年各高校经费到账减少？",
-     "ts": 1798566061
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n外甥女，央财金融硕士毕业前年入职帝都某四大行之一的支行，客户经理。\n前几天吐槽：下班漏接了同一个客户的三个电话，具体是第一第二个漏接了，第三个接了对方没说话给挂了。\n结果飞来横祸，第二天此客户（一个老太太）直接冲到营业厅对她当面破口大骂，然后谁劝骂谁，连领导也骂了，后来领导还批评她了。\n不止她，还有个怀孕的女同事和客户沟通稍有不畅，对方坐那骂了她半小时：包括“你这么笨，还敢怀孕？生下来也是个傻子。。。”等等\n和华为女比起来，这种环境是不是大巫见小巫了",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191084",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191084",
-     "pub_date": "Tue, 29 Dec 2026 17:41:01 +0000",
-     "title": "[FamilyLife] 职场的抗压力一定要强",
-     "ts": 1798566061
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n假设后来，你的爱人，因为事故，借助技术，可以：\na) 把ta的思想、情感、脑补所有内容移植到另一个健康的身体但是丑几个级别\nb) 把ta的身体可以保留，但是大脑需要移植另一个人的大脑\n你能接受哪一个？",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191083",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191083",
-     "pub_date": "Tue, 29 Dec 2026 17:41:01 +0000",
-     "title": "[Divorce] 人生若只如初见",
-     "ts": 1798566061
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n胆子太大了",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191082",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191082",
-     "pub_date": "Tue, 29 Dec 2026 17:41:01 +0000",
-     "title": "[AutoWorld] 刚才看视频摩托车350公里的时速，都超过音速了",
-     "ts": 1798566061
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n--发自 ismth(丝滑版)",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191081",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191081",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[FashionShow] 微胖自安然",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n基本不做饭用不上，留着占地。米家智能台式洗碗机5套S2，产品型号：QMDW0502M,生产日期2024年6月，外观95新，闲置较长时间了自定义85新。按闲鱼最低的挂牌价（700）的一半试出，自取不刀。先站内。",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191080",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191080",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[SecondMarket] [转让]闲置米家智能台式洗碗机S2",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n孩子十岁了，属于比较性格比较突出的，升入四年级以后，换了一个班主任，平时孩子在学校会有一些比较调皮的举动，上课画画，课间不写作业出去玩耍，和同学闹矛盾之类的。班主任呢，属于比较敏感性，几乎隔一两天就和我们告状，类似孩子上课不听课，作业没有按照要求完成，和同学打闹吵架之类的情况，在学校对孩子也是经常批评。最近孩子和我们说，想换个班主任，对班主任比较反感。这种情况大家又什么建议么？有必要去找青少年心理疏导一下孩子么？学习好坏都是其次的，不希望孩子因为学校老师的对待，让她心理产生问题。谢谢大家了。",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191079",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191079",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[ChildEducation] 十岁女孩对班主任比较抵触该怎么办",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n又是长期亏损",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191078",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191078",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[Stock] 低于1块的股，为什么不能合并！",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n没否认，而是“盯办”\n这个词很少见，表示正在紧张办，只有有线索才会盯着办\n以通报为准\n如果没破，根本不用通报\n应该是人抓住了，审讯，证据链补齐\n抓团伙其他人（如有）",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191077",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191077",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[FamilyLife] 南大碎尸案告破可能是真的，静候官方通报",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n它这个激活像是新手搞的方案，私钥在本地。。。\nPro版的。个人版可以找技术支持免费要激活码。",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191076",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191076",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[LinuxApp] 无聊用AI写了个统信UOS的注册机",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n老新闻了：巅峰时期，中国房地产总市值高达400万亿元，而当前跌幅已达30%，相当于120万亿财富从账面上消失。平均到每个家庭，损失约45万元。\n各位怎么看，再来一个120万亿？",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191075",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191075",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[OurEstate] 这一轮财富灭失的规模差不多在120万亿人民币左右",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n乐观预计2027年国内乘用车零售达到1900万台，同比增长3%左右，新能源车零售渗透率有望达到75%左右。",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191074",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191074",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[AutoWorld] 崔东树：2027补贴政策超预期，新能源渗透率近75%",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n我们拿下vv",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191073",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191073",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[Geography] 应该与老美做个交易，支持他拿下古巴，换取",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n团长说\n泰山品质，坚如磐石！\n黄河之水天上来，奔流到海不复回！截取黄河千载浪，都付与，人间舌底一味香！\n“黄河入海口”大闸蟹！满膏满黄！去年开团收获百分百好评！2026年度大闸蟹季荣耀重启！\n目前口感极佳，满膏满黄，蟹塘现捞现发，顺丰冷链，次日直达北京，无需等待，买到就可以吃到啦，美好的2027年从软糯香甜的大闸蟹开启！！！\n山东黄河口三角洲大闸蟹！优中优选！爱吃大闸蟹的不要错过！保证每一只都是“顶盖肥”，不肥不要钱！天花板级别！不管自己吃还是送给亲戚朋友都是极好的！！！\n好评满满：\n大闸蟹购买扫二维码：\n★山东黄河口大闸蟹\n黄河，中华民族的母亲河，在奔腾万里之后，于东营黄河三角洲注入渤海。黄河口地区，拥有着我国最广阔、最洁净的湿地生态系统，大面积浅海滩涂和湿地，水草丰茂，饵料生物丰富，成为黄河口大闸蟹绝佳的自然栖息地。\n我们山东人家门口的黄河口大闸蟹，已经火成东营的名片级食材，东营人中秋过年必吃。\n但山东以外知道的人却很少，本次团长以最大性价比推出正宗山东黄河口大闸蟹！\n黄河口大闸蟹，区别于其他产地大闸蟹，有四大特征 “青背、白肚、金爪、黄毛” 。\n1.青背，是指其背甲呈淡青色，色泽光亮；\n2.白肚，说明它爬行在沙地而不是泥地，腹部洁白干净；\n3.金爪，蟹爪尖部金黄，坚实有力；\n4.黄毛，蟹螯上的绒毛浓密且呈棕褐色。\n这些独特的特征，是黄河三角洲入海口自然的碱质湿地土壤所赋予的，可谓青壳白肚、黄毛金爪，个头肥大，肉质香嫩，玉脂红膏，格外鲜美。\n与南方湖区大闸蟹相比，黄河口大闸蟹因生长周期较长（通常为18个月）。\n近两年超长生长期，每一只蟹都经历20次变化，4次脱壳蜕变，最终养出了色泽鲜亮，壳硬肉饱满，蟹膏嫩滑的鲜净好滋味。\n北方昼夜温差大，肌肉纤维更为致密，肉质鲜美，营养丰富。\n黄河口三角洲盐碱地生长，使其具有特别的甜度和鲜度，口感更为鲜甜肥美 。\n郑玄注《周礼》已出现“青州之蟹胥”自周而下，唐代朝贡，品质最优。\n《清禆类钞》这样记载河蟹中的北蟹，团脐之黄，则北蟹软而甜，若来自南者，硬而无味，远不逮也。\n大闸蟹市场水很深，一般人都不知道，大闸蟹养殖分为精品蟹和普品蟹（菜市场售卖的一般都是普品），价格相差巨大。\n团长此次带来的都是精品蟹，每亩水域投放的蟹苗数量远低于普品蟹，这就好比让每只蟹都住上了“独栋别墅”，拥有充足的生存空间和运动量，定期投喂切碎的海鱼或淡水鱼，提供最优质的动物蛋白，辅以高端螃蟹专用饲料，确保了紧实弹牙的肉质和满膏满黄的口感。\n每日清晨五点捞蟹，尊享VIP待遇，为团友筛选第一批上岸大闸蟹，精选肥美精品蟹，把长得不肥的蟹剔除给贩子到市场销售（菜市场论斤销售），保证每一只都是“顶盖肥”（满黄、满膏、口感香甜），不肥不要钱！满黄满膏！天花板级别！好评满满！\n为回馈团友支持，本次团长以最大性价比推出此团，爱吃大…",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191072",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191072",
-     "pub_date": "Tue, 29 Dec 2026 16:41:01 +0000",
-     "title": "[ADAgent_TG] 【庆元旦】“山东黄河三角洲入海口”大闸蟹！满膏",
-     "ts": 1798562461
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nhuntwin (三水) 于  (Sat Dec 26 15:54:00 2026)  在\n【微胖自安然】 的大作中提到:\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nGig0Ogreen (Gig0Ogreen) 于  (Sat Dec 26 16:20:45 2026)  在\n【Re: 微胖自安然】 的大作中提到:\n太肥\n【 在 huntwin 的大作中提到: 】\n: --\n:\n: FROM 111.183.147.* [湖北–仙桃 电信]\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nwhh726 (仓要加满) 于  (Sun Dec 27 06:46:56 2026)  在\n【Re: 微胖自安然】 的大作中提到:\n好看\n☆─────────────────────────────────────☆\nqianliye80 (风飞扬) 于  (Mon Dec 28 07:18:46 2026)  在\n【Re: 微胖自安然】 的大作中提到:\n挺好\n☆─────────────────────────────────────☆\ntimberstone (timberstone) 于  (Mon Dec 28 14:58:11 2026)  在\n【Re: 微胖自安然】 的大作中提到:\nnice\n☆─────────────────────────────────────☆\nklose121 (klose121) 于  (Mon Dec 28 16:44:14 2026)  在\n【Re: 微胖自安然】 的大作中提到:\nnice\n☆─────────────────────────────────────☆\nwin2012 (xiaocao) 于  (Tue Dec 29 06:13:23 2026)  在\n【Re: 微胖自安然】 的大作中提到:\n非常好看啊，胶原蛋白满满\n--发自 水木拾光(android)\n【 在 huntwin 的大作中提到: 】\n: [图片]\n☆─────────────────────────────────────☆\nhongyan2022 (仁恭智能) 于  (Tue Dec 29 07:56:16 2026)  在\n【Re: 微胖自安然】 的大作中提到:\n这鞋太老气了\n【 在 huntwin 的大作中提到: 】\n☆─────────────────────────────────────☆\nbnujwch (bnujwch) 于  (Tue Dec 29 09:04:23 2026)  …",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191071",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191071",
-     "pub_date": "Tue, 29 Dec 2026 15:41:07 +0000",
-     "title": "[合集] [FashionShow] 微胖自安然",
-     "ts": 1798558867
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nhiwi (hiwi) 于  (Wed Dec 23 10:46:19 2026)  在\n【孩子早上起不来送不去学校】 的大作中提到:\n小学四年级，自从感冒发烧请了一天假之后，早上再去上学就难送的很了，总是睡不够，死活要再睡一会儿，不让睡就使劲哭，也没法硬送。\n晚上已经让她很早睡了，9:30上床早上还是起不来。但因为不让陪睡，也不清楚真实是几点睡着的。\n一般都是头天说的好好的，第二天早上依然起不来，已经折腾了将近两个礼拜了。\n整天喜欢拿着ipad画画、看视频，现在也没法直接没收。唯一的就是家里断网，给她开热点，最多开到晚上十点。\n感觉是有点厌学或者说觉得上学没啥意思。有没有有经验的家长，看看应该怎么跟孩子沟通呀，真是好话恶语都说了，没啥效果，发愁。\n☆─────────────────────────────────────☆\nseamaid (小热带鱼) 于  (Wed Dec 23 10:57:25 2026)  在\n【Re: 孩子早上起不来送不去学校】 的大作中提到:\n跟老师请假，早自习不去，正式上课再去\n【 在 hiwi 的大作中提到: 】\n: 小学四年级，自从感冒发烧请了一天假之后，早上再去上学就难送的很了，总是睡不够，死活要再睡一会儿，不让睡就使劲哭，也没法硬送。\n: 晚上已经让她很早睡了，9:30上床早上还是起不来。但因为不让陪睡，也不清楚真实是几点睡着的。\n: 一般都是头天说的好好的，第二天早上依然起不来，已经折腾了将近两个礼拜了。\n: ...................\n☆─────────────────────────────────────☆\nlindunling (lin) 于  (Wed Dec 23 11:04:40 2026)  在\n【Re: 孩子早上起不来送不去学校】 的大作中提到:\n请假多了的小孩 就不爱上学了\n☆─────────────────────────────────────☆\ndefeatyou (lance~天地一沙鷗) 于  (Wed Dec 23 11:07:37 2026)  在\n【Re: 孩子早上起不来送不去学校】 的大作中提到:\n大部分小学，没有早自习了吧\n8点到校上课\n【 在 seamaid 的大作中提到: 】\n: 跟老师请假，早自习不去，正式上课再去\n☆─────────────────────────────────────☆\nLakey (lakey) 于  (Wed Dec 23 11:25:36 2026)  在\n【Re: 孩子早上起不来送不去学校】 的大作中提到:\n先看看有没有偷玩电子产品\n可以再早睡一些\n不行吃半粒褪黑素，有儿童版的\n睡前喝热牛奶，泡泡脚也有帮助\n…",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191070",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191070",
-     "pub_date": "Tue, 29 Dec 2026 15:41:06 +0000",
-     "title": "[合集] [ChildEducation] 孩子早上起不来送不去学校",
-     "ts": 1798558866
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nHLWJSJ (HLWJSJ) 于  (Mon Dec 28 17:00:40 2026)  在\n【海淀书包房：从 617 万到 234 万，小南庄发生了什么】 的大作中提到:\n600万到230万，也没人说核心城区保值了？\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nlovingsnowy (hellangle) 于  (Mon Dec 28 17:04:33 2026)  在\n【Re: 海淀书包房：从 617 万到 234 万，小南庄发生了什么】 的大作中提到:\n这户型也太垃圾了\n☆─────────────────────────────────────☆\nDecodingUni (DecodingUni) 于  (Mon Dec 28 17:09:55 2026)  在\n【Re: 海淀书包房：从 617 万到 234 万，小南庄发生了什么】 的大作中提到:\n这种垃圾户型，花六百万买的真是大聪明\n【 在 HLWJSJ 的大作中提到: 】\n: 600万到230万，也没人说核心城区保值了？\n☆─────────────────────────────────────☆\nwenwenk (wenwenk) 于  (Mon Dec 28 17:26:46 2026)  在\n【Re: 海淀书包房：从 617 万到 234 万，小南庄发生了什么】 的大作中提到:\n小南庄一居高点不一定有500万，不可能到600\n【 在 HLWJSJ 的大作中提到: 】\n: 600万到230万，也没人说核心城区保值了？\n☆─────────────────────────────────────☆\nSNAKEYEAR (SNAKEYEAR) 于  (Mon Dec 28 17:28:42 2026)  在\n【Re: 海淀书包房：从 617 万到 234 万，小南庄发生了什么】 的大作中提到:\n学区估计不出五年就消失了，没人在乎了\n【 在 HLWJSJ 的大作中提到: 】\n: 600万到230万，也没人说核心城区保值了？\n☆─────────────────────────────────────☆\nHLWJSJ (HLWJSJ) 于  (Mon Dec 28 21:39:26 2026)  在\n【Re: 海淀书包房：从 617 万到 234 万，小南庄发生了什么】 的大作中提到:\n【 在 lovingsnowy 的大作中提到: 】\n: 这户型也太垃圾了\n涨价就喊人家 小甜甜\n暴跌 就喊人家 牛夫人了.....\n☆─────────────────────────────────────☆\nSpiritsw…",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191069",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191069",
-     "pub_date": "Tue, 29 Dec 2026 15:41:06 +0000",
-     "title": "[合集] [OurEstate] 海淀书包房：从 617 万到 234 万，小南庄发",
-     "ts": 1798558866
-    },
-    {
-     "author": "deliver",
-     "body": "【此篇文章是由自动发信系统所张贴】\n☆─────────────────────────────────────☆\nclren (眼里一片绿油油) 于  (Mon Dec 28 23:06:29 2026)  在\n【界车出点问题这个版就像过年，其他车出就没有声音】 的大作中提到:\n到底有几股势力在发力啊？\n☆─────────────────────────────────────☆\nnorthliver (天天向上) 于  (Mon Dec 28 23:54:06 2026)  在\n【Re: 界车出点问题这个版就像过年，其他车出就没有声音】 的大作中提到:\n你咋能胡说呢\n界车的标准是最严格的,质量永远是第一的,保值率是第一的,出毛病当然是贼不可能发生的事情,当然是新闻\n【 在 clren 的大作中提到: 】\n: 到底有几股势力在发力啊？\n:\n☆─────────────────────────────────────☆\nCEO (特快の户部尚书·归隐中) 于  (Tue Dec 29 07:03:25 2026)  在\n【Re: 界车出点问题这个版就像过年，其他车出就没有声音】 的大作中提到:\n不反思一下yylx的界车为啥会变成过街老鼠的吗？\n【 在 clren 的大作中提到: 】\n:  到底有几股势力在发力啊？\n: --\n:\n: FROM 123.113.130.* [北京 联通]\n--发自 ismth(丝滑版)\n☆─────────────────────────────────────☆\nruanji314420 (阮籍) 于  (Tue Dec 29 08:01:14 2026)  在\n【Re: 界车出点问题这个版就像过年，其他车出就没有声音】 的大作中提到:\n这不就是反噬吗？当年吹得有多欢，现在反噬就有多大\n【 在 clren 的大作中提到: 】\n: 到底有几股势力在发力啊？\n☆─────────────────────────────────────☆\nwhistlingMe (哈哈) 于  (Tue Dec 29 08:40:45 2026)  在\n【Re: 界车出点问题这个版就像过年，其他车出就没有声音】 的大作中提到:\n啊，是吗？海口马拉松计时车界车当场趴窝，选手不得不绕车跑，其他平台都热搜第一了。\n这么具有新闻性的热点本版还没有一个帖子。是不是说明 本版声音：界车问题  这个比例并不高，甚至略低？\n【 在 clren 的大作中提到: 】\n: 到底有几股势力在发力啊？\n:\n☆─────────────────────────────────────☆\nchenchf (ccf) 于  (Tue Dec 29 08:43:16 2026)  在\n【Re: 界车出点问题这个版就像过年，其他车出就没有声音】 的大作中提到:\n“各种各样的第一”\n…",
-     "guid": "https://www.newsmth.net/nForum/article/ShiDa/191068",
-     "link": "https://www.newsmth.net/nForum/article/ShiDa/191068",
-     "pub_date": "Tue, 29 Dec 2026 15:41:06 +0000",
-     "title": "[合集] [AutoWorld] 界车出点问题这个版就像过年，其他车出就没",
-     "ts": 1798558866
     }
    ],
    "last_modified": null
   },
   "shuibuzhao": {
    "items": [
+    {
+     "author": "Jacqueline",
+     "body": "",
+     "guid": "https://www.newsmth.net/nForum/article/Shuibuzhao/59803",
+     "link": "https://www.newsmth.net/nForum/article/Shuibuzhao/59803",
+     "pub_date": "Thu, 31 Dec 2026 16:01:17 +0000",
+     "title": "新年发粉！",
+     "ts": 1798732877
+    },
+    {
+     "author": "urelive",
+     "body": "今年就这样\n明年发积分\n…\n--发自 水木拾光(iOS)",
+     "guid": "https://www.newsmth.net/nForum/article/Shuibuzhao/59801",
+     "link": "https://www.newsmth.net/nForum/article/Shuibuzhao/59801",
+     "pub_date": "Thu, 31 Dec 2026 14:49:20 +0000",
+     "title": "终于能发图",
+     "ts": 1798728560
+    },
     {
      "author": "urelive",
      "body": "app里查不到拌面积分还剩多少\n本王可咋发积分鸭\n惨\n…",
@@ -16528,30 +16546,39 @@
      "pub_date": "Wed, 21 Oct 2026 06:49:56 +0000",
      "title": "这下他妈的是真的共同富裕了！",
      "ts": 1792565396
-    },
-    {
-     "author": "urelive",
-     "body": "鸭\n…",
-     "guid": "http://www.newsmth.net/nForum/article/Shuibuzhao/59595",
-     "link": "https://www.newsmth.net/nForum/article/Shuibuzhao/59595",
-     "pub_date": "Tue, 20 Oct 2026 03:01:23 +0000",
-     "title": "冷",
-     "ts": 1792465283
-    },
-    {
-     "author": "lao7",
-     "body": "瘦波你滚粗克，循环午明天就3850带领我大亏党共同富裕了。",
-     "guid": "http://www.newsmth.net/nForum/article/Shuibuzhao/59590",
-     "link": "https://www.newsmth.net/nForum/article/Shuibuzhao/59590",
-     "pub_date": "Thu, 15 Oct 2026 03:18:35 +0000",
-     "title": "循环午3850共同富裕",
-     "ts": 1792034315
     }
    ],
    "last_modified": null
   },
   "single": {
    "items": [
+    {
+     "author": "Tschuess",
+     "body": "眼看又是一年，2027就要到了，\n前些日子被倏忽来去的一个妹子批评说版面写诗擦边儿，虽然咱不承认但无则加勉，所以也就不写诗了。\n虽然本版常年孤孤单单冷冷清清凄凄惨惨戚戚，但总是要过年的对不，所以多少乐观一点，新的一年，就叫“爱宁爱妻”年，爱宁不知道咋解释，可能是希望你们淡定，爱妻多多少少算给你们点盼头儿。\n各位版友回帖说点祝福的话，随机给积分，人少就多发，人多就少发，用同主题自动发，我也懒得一个一个的手动了，太累，手累心累。没爱了。",
+     "guid": "https://www.newsmth.net/nForum/article/Single/4599362",
+     "link": "https://www.newsmth.net/nForum/article/Single/4599362",
+     "pub_date": "Thu, 31 Dec 2026 15:35:14 +0000",
+     "title": "准备跨年夜散财了",
+     "ts": 1798731314
+    },
+    {
+     "author": "urelive",
+     "body": "人世間哪有更完美\n…\n--发自 水木拾光(iOS)",
+     "guid": "https://www.newsmth.net/nForum/article/Single/4599360",
+     "link": "https://www.newsmth.net/nForum/article/Single/4599360",
+     "pub_date": "Thu, 31 Dec 2026 14:42:12 +0000",
+     "title": "新年快乐",
+     "ts": 1798728132
+    },
+    {
+     "author": "mzy0906",
+     "body": "榜一大哥打个赏吧",
+     "guid": "https://www.newsmth.net/nForum/article/Single/4599359",
+     "link": "https://www.newsmth.net/nForum/article/Single/4599359",
+     "pub_date": "Thu, 31 Dec 2026 14:28:47 +0000",
+     "title": "求积分1000  榜一大哥快来",
+     "ts": 1798727327
+    },
     {
      "author": "xofluza",
      "body": "1000分\n- 来自 水木社区APP v3.5.7",
@@ -17544,85 +17571,94 @@
   "topten": {
    "items": [
     {
-     "author": "HLWJSJ",
-     "body": "丰田2025财年净利润为约合人民币1750亿元。同期中国15家上市车企净利润合计约631亿元相当于15家车企合计利润的约2.8倍\n--发自 ismth(丝滑版)",
-     "guid": "https://www.newsmth.net/nForum/article/AutoWorld/1945367944",
-     "link": "https://www.newsmth.net/nForum/article/AutoWorld/1945367944",
-     "pub_date": "Thu, 31 Dec 2026 05:38:52 +0000",
-     "title": "丰田2025净利润1750亿元。同期中国15家上市车企631亿元，2.8倍",
-     "ts": 1798695532
+     "author": "Tschuess",
+     "body": "眼看又是一年，2027就要到了，\n前些日子被倏忽来去的一个妹子批评说版面写诗擦边儿，虽然咱不承认但无则加勉，所以也就不写诗了。\n虽然本版常年孤孤单单冷冷清清凄凄惨惨戚戚，但总是要过年的对不，所以多少乐观一点，新的一年，就叫“爱宁爱妻”年，爱宁不知道咋解释，可能是希望你们淡定，爱妻多多少少算给你们点盼头儿。\n各位版友回帖说点祝福的话，随机给积分，人少就多发，人多就少发，用同主题自动发，我也懒得一个一个的手动了，太累，手累心累。没爱了。",
+     "guid": "https://www.newsmth.net/nForum/article/Single/4599362",
+     "link": "https://www.newsmth.net/nForum/article/Single/4599362",
+     "pub_date": "Thu, 31 Dec 2026 20:38:22 +0000",
+     "title": "准备跨年夜散财了",
+     "ts": 1798749502
     },
     {
-     "author": "narinari123",
+     "author": "Jacqueline",
      "body": "",
-     "guid": "https://www.newsmth.net/nForum/article/MyFamily/306392",
-     "link": "https://www.newsmth.net/nForum/article/MyFamily/306392",
-     "pub_date": "Thu, 31 Dec 2026 05:27:53 +0000",
-     "title": "现在小孩大学毕业  真的找不到工作了吗",
-     "ts": 1798694873
+     "guid": "https://www.newsmth.net/nForum/article/Shuibuzhao/59803",
+     "link": "https://www.newsmth.net/nForum/article/Shuibuzhao/59803",
+     "pub_date": "Thu, 31 Dec 2026 20:37:49 +0000",
+     "title": "新年发粉！",
+     "ts": 1798749469
     },
     {
-     "author": "samsara0911",
-     "body": "居然上了十大，诚惶诚恐。这帖子里已有太多汹涌而来的指责和攻击，为了不偏离讨论的初衷，有更多良性讨论，把后面的部分内容挪到最前面：\n这个帖子的初衷自始至终其实都在讨论这个问题。孩子没有千篇一律的标准，虽然在老师忙碌繁杂的客观条件下，一刀切的管理是最省事儿的方式。但作为家长，也要考虑自己家孩子的具体情况，如果并不是影响课堂纪律和恶意伤人的原则性问题，抓大放小，也要辩证去看老师的批评。当超越合理管教界限的时候，要给自己孩子撑腰，因为尤其小学，老师和孩子的权责利完全不对等。个别老师把绝对服从完全等同于管教，带头霸凌的情况确实存在。\n有的孩子是花，有的孩子是草，有的芬芳四溢，有的有特殊香味。但是这个老师手里只有镰刀，这才是问题的关键。她的目的是对三年级孩子和家长的全面压制、驯服，而偏离了教育本身。\n虽然我家孩子侥幸脱离了那个一刀切且被霸凌的环境，但我并不认可说必须拿出证明智力超群才值得包容，这也是不对的。最好的可能，是这些在合理范围内“调皮”的孩子们也有更多更被包容的成长空间。只能有待后续孩子变少，老师们素养和教育理念的持续进步。",
-     "guid": "https://www.newsmth.net/nForum/article/ChildEducation/2605069",
-     "link": "https://www.newsmth.net/nForum/article/ChildEducation/2605069",
-     "pub_date": "Wed, 30 Dec 2026 20:36:55 +0000",
-     "title": "看到那篇十岁女孩抵触班主任的帖子，也说说我家经历",
-     "ts": 1798663015
-    },
-    {
-     "author": "februarys",
-     "body": "就是现在去相亲，大家都讨论我们对男性有什么价值。但是，我们当年读书的时候，好像不用考虑“价值”这个问题？好像互相喜欢就可以谈恋爱了。",
-     "guid": "https://www.newsmth.net/nForum/article/PieLove/2959859",
-     "link": "https://www.newsmth.net/nForum/article/PieLove/2959859",
-     "pub_date": "Wed, 30 Dec 2026 17:45:44 +0000",
-     "title": "相亲困惑",
-     "ts": 1798652744
-    },
-    {
-     "author": "gogo4528",
+     "author": "niumiu",
      "body": "",
-     "guid": "https://www.newsmth.net/nForum/article/Stock/11685839",
-     "link": "https://www.newsmth.net/nForum/article/Stock/11685839",
-     "pub_date": "Thu, 31 Dec 2026 05:35:35 +0000",
-     "title": "为啥股市搞成全球倒数第一",
-     "ts": 1798695335
+     "guid": "https://www.newsmth.net/nForum/article/TheoPhys/53458",
+     "link": "https://www.newsmth.net/nForum/article/TheoPhys/53458",
+     "pub_date": "Thu, 31 Dec 2026 20:38:48 +0000",
+     "title": "2027新年快乐！",
+     "ts": 1798749528
     },
     {
-     "author": "roselara",
-     "body": "1999 年到 2026 年，二十八年，一条弯弯曲曲的线。\n前十年安安稳稳打底，从 0.8 万一点点爬到 14.4 万，横盘五年，攒了点底气。2010 年下海创业，借过 2011 年行情的东风，冲上过 53.4 万的高点，也在起起伏伏里拉扯了快十年。\n最难的是 2019 年。失业，放下身段去跑滴滴，紧接着又迎面撞上疫情，收入一夜跌回十五年前。好在手还握着方向盘，人没散架，日子就这么硬生生撑了下来。后来一点点缓过劲，2024 年到朋友公司踏实上班，2025 年终于走出一条真正的新高。\n二十八年里，打过工、创过业、跑过网约车，也在低谷里熬过最冷的冬天。能起能落，落得下去也爬得上来，人到中年还能遇上信得过的朋友并肩做事——这条线谈不上顺遂，但我很知足。",
-     "guid": "https://www.newsmth.net/nForum/article/FamilyLife/1767830547",
-     "link": "https://www.newsmth.net/nForum/article/FamilyLife/1767830547",
-     "pub_date": "Thu, 31 Dec 2026 05:25:25 +0000",
-     "title": "28年职业生涯谈笑间",
-     "ts": 1798694725
+     "author": "inikang",
+     "body": "- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/FashionShow/569225",
+     "link": "https://www.newsmth.net/nForum/article/FashionShow/569225",
+     "pub_date": "Thu, 31 Dec 2026 19:39:28 +0000",
+     "title": "元旦包饺咂～",
+     "ts": 1798745968
+    },
+    {
+     "author": "shuiumu2",
+     "body": "太惨了！\n也不知道最近22号线的开通能不能拉起燕郊房价。",
+     "guid": "https://www.newsmth.net/nForum/article/OurEstate/3555952",
+     "link": "https://www.newsmth.net/nForum/article/OurEstate/3555952",
+     "pub_date": "Thu, 31 Dec 2026 18:11:45 +0000",
+     "title": "今天在抖音看到一个悲伤的故事",
+     "ts": 1798740705
+    },
+    {
+     "author": "dehaobao",
+     "body": "",
+     "guid": "https://www.newsmth.net/nForum/article/Stock/11686491",
+     "link": "https://www.newsmth.net/nForum/article/Stock/11686491",
+     "pub_date": "Thu, 31 Dec 2026 16:38:26 +0000",
+     "title": "没有大亏总结吗？今年将近-14万，年终奖归零了",
+     "ts": 1798735106
+    },
+    {
+     "author": "qtpr",
+     "body": "",
+     "guid": "https://www.newsmth.net/nForum/article/AutoWorld/1945368428",
+     "link": "https://www.newsmth.net/nForum/article/AutoWorld/1945368428",
+     "pub_date": "Thu, 31 Dec 2026 20:03:57 +0000",
+     "title": "byd等企业的账期问题引发工信部重视",
+     "ts": 1798747437
+    },
+    {
+     "author": "bdi",
+     "body": "撒了几万井力全城跑，，\n被带偏了，就应该多找几条井狗 在校内地毯式搜查。\n重点对象集中于舍友、同学、老师、老乡，",
+     "guid": "https://www.newsmth.net/nForum/article/FamilyLife/1767832525",
+     "link": "https://www.newsmth.net/nForum/article/FamilyLife/1767832525",
+     "pub_date": "Thu, 31 Dec 2026 20:30:36 +0000",
+     "title": "当时南大案指挥真是苯",
+     "ts": 1798749036
     },
     {
      "author": "kadoyo",
-     "body": "合成的鱼子酱，真是奇葩，是乌  克   兰正在打的那个",
-     "guid": "https://www.newsmth.net/nForum/article/Food/1784812",
-     "link": "https://www.newsmth.net/nForum/article/Food/1784812",
-     "pub_date": "Thu, 31 Dec 2026 04:51:26 +0000",
-     "title": "某宝上发现，鱼子酱是合成的",
-     "ts": 1798692686
+     "body": "格鲁吉亚传统的Qvevri（克维利）发酵工艺，这种方法完全遵循自然，操作非常简单",
+     "guid": "https://www.newsmth.net/nForum/article/Wine/47362",
+     "link": "https://www.newsmth.net/nForum/article/Wine/47362",
+     "pub_date": "Thu, 31 Dec 2026 20:05:20 +0000",
+     "title": "格鲁吉亚竟然是葡萄酒已知最早的酿酒国家",
+     "ts": 1798747520
     },
     {
-     "author": "T2015",
-     "body": "1.生活 娃两岁，能沟通了，也算度过了养娃焦虑期 2.工作 完全不管一线工作了，虽然压力小，但是还是很累，完全没时间管孩子，比如今天又是出门娃没醒回家娃睡了的一天 3.其他 母校130年校庆也是本科毕业20年，重温几天校园生活，见很多同学和老师，发现留校和体制内外貌变化不大，企业的都显老，可能企业里这种朝不保夕的工作容易让人焦虑 羡慕小7的生活，自己在爸妈家带娃，每天各种做好吃的，在家当女儿，等我工作满20年，希望有条件能过上小7生活\n- 来自 水木社区APP v3.5.7",
-     "guid": "https://www.newsmth.net/nForum/article/Age/20421694",
-     "link": "https://www.newsmth.net/nForum/article/Age/20421694",
-     "pub_date": "Thu, 31 Dec 2026 05:16:24 +0000",
-     "title": "2026年终总结",
-     "ts": 1798694184
-    },
-    {
-     "author": "HLWJSJ",
-     "body": "只贴小区成交均价涨幅走势，供各位新的一年买/卖房参考。\n你回帖小区名，我来贴图",
-     "guid": "https://www.newsmth.net/nForum/article/OurEstate/3555722",
-     "link": "https://www.newsmth.net/nForum/article/OurEstate/3555722",
-     "pub_date": "Thu, 31 Dec 2026 13:01:19 +0000",
-     "title": "27年就要来了，你关心的小区26年是涨是帖，你回帖我发图",
-     "ts": 1798722079
+     "author": "cxjcxj",
+     "body": "真不少",
+     "guid": "https://www.newsmth.net/nForum/article/Aero/568856",
+     "link": "https://www.newsmth.net/nForum/article/Aero/568856",
+     "pub_date": "Thu, 31 Dec 2026 16:50:27 +0000",
+     "title": "载人航天2027年度任务",
+     "ts": 1798735827
     }
    ],
    "last_modified": null
@@ -18860,6 +18896,33 @@
   "workinglife": {
    "items": [
     {
+     "author": "YLQ888",
+     "body": "25年投资收益过百，年底飘了觉得股票配置保守了，于是26年脸被打肿，上半年追高加仓，下半年突然崩盘，形势急转直下，短短几个月从赚200万到亏80万，十几年来首次出现年度亏损。26年工资没啥变化到手210万，但是工作出现重大变化，可能躺不长了，今年也许就是职业生涯最后一年。支出刚性，稳定在50万以上，光靠投资还是有点压力，主要是波动大\n- 来自 水木社区APP v3.5.7",
+     "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360951",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/360951",
+     "pub_date": "Thu, 31 Dec 2026 16:40:27 +0000",
+     "title": "26年总结",
+     "ts": 1798735227
+    },
+    {
+     "author": "bznnd",
+     "body": "2026年，我们为打工人争取了上亿元赔偿\n1.2026年的最后一天，京城寒风肆掠，一切都在癫狂中：公司在疯狂的发解除通知，完成裁员任务；法官在疯狂的年底结案，完成年底结案率考核。我一大早到昌平法院开庭，下午又连续接待了五波被裁员的当事人。临近傍晚，连续收到四份法院发过来的判决书。全胜的判决，为饱受压力的当事人带来了喜讯，也为自己一整年的工作画上完美句号。\n2.这一年，我们团队代理了近两百个劳动者案件，获得胜诉赔偿金上亿元，平均每个案件赢得了近五十万的赔偿。五十万对于大厂而已，不如沧海之一粟，但对于一个劳动者家庭而言，却是举足轻重。虽沧海之一粟，虽明知违法，大厂们却仍然锱铢必争，不惜一切手段剥夺之，天道均平而人道偏私。先富带动后富，梦幻罢了。\n3.国家以法律为手段，平衡利益关系，一定程度上抑强扶弱，缓解社会矛盾，但并非易事。2025年9月的最高院司法解释二，征求意见稿第一条，就是股权激励属于劳动争议，但是在正式实施稿中，却删掉了这一条，大量的沪杭深等地的股权激励案仍然对劳动者极为不利。继续履行，虽然在北京等地，得到了强力支持，但是在其他省市，仍然形同虚设。\n4.路虽远，行则将至。2026年，我们写了近两百篇笔记，这些笔记都是我们的原创。都是结合最新判决，进行实战经验的总结。我们知道，经常有一些法官在看，有对手公司在看，我们甚至收到了某些公司的律师函和投诉。我们不是网红大律师，影响力还不大，但如果能让一部分打工人从中受益，能让打工人多拿回来属于自己的那部分利益，我们也会感到快乐和满足。\n5.2026年即将过去，过去的不顺与烦恼都随风而去吧。\n2027年，开心的活着。",
+     "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360943",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/360943",
+     "pub_date": "Thu, 31 Dec 2026 15:38:13 +0000",
+     "title": "2026年，我们为打工人赢得了上亿元赔偿金",
+     "ts": 1798731493
+    },
+    {
+     "author": "drifer",
+     "body": "今年对我来说，要总结的最重要的一件事，就是我表哥的病的事儿，这件事深刻的打击了我、影响了我、改变了我。我表哥48岁，我和他从小感情很深，如同亲兄弟，今年7月份，他突然查出来颅内癌症最晚期，他的日子本来非常幸福，生意挺红火，女儿刚刚考上研究生，父母身体都挺好，各方面都非常好。\n因此，今年我自己，都是好消息：9月份体检，没有什么大事儿；前几个月我胃不好瘦了十几斤，本周去医院做了胃肠镜，这几天忐忑不安等待病理检验报告，刚刚，2026年最后一天的晚上，我拿到了病理检验报告，没有太大的事儿。所以，对我而言，这是多么平安顺利的一年。\n除此之外，工作有好的有不好的，不重要；爱人不知道工作还能干多久，不重要；什么房子小什么没有车，不重要。\n2027年，我的任务是把胃养好，把血压稳定住，祈祷表哥抗住，祝家人一切都好。\n你们也要保重。",
+     "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360929",
+     "link": "https://www.newsmth.net/nForum/article/WorkingLife/360929",
+     "pub_date": "Thu, 31 Dec 2026 14:26:33 +0000",
+     "title": "年终总结-与职业无关",
+     "ts": 1798727193
+    },
+    {
      "author": "monu",
      "body": "权力太大了吧",
      "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360921",
@@ -19371,33 +19434,6 @@
      "pub_date": "Tue, 29 Dec 2026 07:40:52 +0000",
      "title": "也发一个",
      "ts": 1798530052
-    },
-    {
-     "author": "meirenai",
-     "body": "完全没有以前那种勃勃生机万物竞发的年终总结样",
-     "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360288",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/360288",
-     "pub_date": "Tue, 29 Dec 2026 07:39:56 +0000",
-     "title": "今年就寥寥几个地中xb啊",
-     "ts": 1798529996
-    },
-    {
-     "author": "popcorners",
-     "body": "",
-     "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360286",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/360286",
-     "pub_date": "Tue, 29 Dec 2026 07:35:44 +0000",
-     "title": "美国历史上也曾玩过肉票配给制度，有钱只能买骨头不准买肉。",
-     "ts": 1798529744
-    },
-    {
-     "author": "twoyears",
-     "body": "觉得房子超跌了\n2000年初  外企一个月工资买一平米北京房子  现在马龙每个月工资不止买一平米房子",
-     "guid": "https://www.newsmth.net/nForum/article/WorkingLife/360275",
-     "link": "https://www.newsmth.net/nForum/article/WorkingLife/360275",
-     "pub_date": "Tue, 29 Dec 2026 07:07:27 +0000",
-     "title": "看版上的收入",
-     "ts": 1798528047
     }
    ],
    "last_modified": null

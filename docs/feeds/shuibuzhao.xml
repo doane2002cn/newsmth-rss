@@ -5,9 +5,24 @@
     <link>https://www.newsmth.net/nForum/board/Shuibuzhao</link>
     <description>失眠（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:19:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:20:54 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/shuibuzhao.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>新年发粉！</title>
+      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59803</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Shuibuzhao/59803</guid>
+      <author>Jacqueline</author>
+      <pubDate>Thu, 31 Dec 2026 16:01:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>终于能发图</title>
+      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59801</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Shuibuzhao/59801</guid>
+      <author>urelive</author>
+      <pubDate>Thu, 31 Dec 2026 14:49:20 +0000</pubDate>
+      <description><![CDATA[今年就这样<br/>明年发积分<br/>…<br/>--发自 水木拾光(iOS)]]></description>
+    </item>
     <item>
       <title>完犊子</title>
       <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59795</link>
@@ -391,22 +406,6 @@
       <author>urelive</author>
       <pubDate>Fri, 06 Nov 2026 23:05:34 +0000</pubDate>
       <description><![CDATA[原来是<br/>来暖气了<br/>那就<br/>再来个回笼觉<br/>…]]></description>
-    </item>
-    <item>
-      <title>…</title>
-      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59635</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59635</guid>
-      <author>urelive</author>
-      <pubDate>Thu, 05 Nov 2026 02:56:48 +0000</pubDate>
-      <description><![CDATA[还是自己开车安静<br/>每次打车<br/>社恐人士总是被迫营业<br/>马德<br/>…]]></description>
-    </item>
-    <item>
-      <title>失眠的兄弟为啥不尝试达利雷生或者莱博雷生？</title>
-      <link>https://www.newsmth.net/nForum/article/Shuibuzhao/59634</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Shuibuzhao/59634</guid>
-      <author>FangLiu0</author>
-      <pubDate>Thu, 05 Nov 2026 01:10:09 +0000</pubDate>
-      <description><![CDATA[副作用很小，没有依赖，相对很安全。 是药三分毒，但相对于睡眠不足来说，副作用还是小很多啊。]]></description>
     </item>
   </channel>
 </rss>
