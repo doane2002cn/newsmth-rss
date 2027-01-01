@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Single</link>
     <description>光协（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:20:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/single.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>版主说的擦边儿</title>
+      <link>https://www.newsmth.net/nForum/article/Single/4599737</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Single/4599737</guid>
+      <author>starwar</author>
+      <pubDate>Fri, 01 Jan 2027 05:41:57 +0000</pubDate>
+      <description><![CDATA[朝阳的光在擦边<br/>海岸的浪在擦边<br/>新年的钟在擦边<br/>得分的球在擦边<br/>露边的图<br/>藏色的诗<br/>假嗔的女子<br/>装憨的版主]]></description>
+    </item>
+    <item>
+      <title>求点积分。。</title>
+      <link>https://www.newsmth.net/nForum/article/Single/4599667</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Single/4599667</guid>
+      <author>woaknew</author>
+      <pubDate>Fri, 01 Jan 2027 02:38:41 +0000</pubDate>
+      <description><![CDATA[老id挂了，555]]></description>
+    </item>
     <item>
       <title>准备跨年夜散财了</title>
       <link>https://www.newsmth.net/nForum/article/Single/4599362</link>
@@ -389,22 +405,6 @@
       <author>Tschuess</author>
       <pubDate>Wed, 01 Jul 2026 21:14:49 +0000</pubDate>
       <description><![CDATA[下次不定时展开活动，详情参见彼时版面的通知]]></description>
-    </item>
-    <item>
-      <title>休息一下</title>
-      <link>https://www.newsmth.net/nForum/article/Single/4598937</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Single/4598937</guid>
-      <author>Tschuess</author>
-      <pubDate>Wed, 01 Jul 2026 04:21:13 +0000</pubDate>
-      <description><![CDATA[目前发到此地，立个flag<br/>七月一日，标准71分，若言之有物，版主欣喜，额外随机奖励，直到坛子通知为止]]></description>
-    </item>
-    <item>
-      <title>呼吁开仓发粮，要爆仓了。</title>
-      <link>https://www.newsmth.net/nForum/article/Single/4598867</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Single/4598867</guid>
-      <author>daop</author>
-      <pubDate>Wed, 01 Jul 2026 01:02:04 +0000</pubDate>
-      <description><![CDATA[管事的老板动手呀<br/>--发自 ismth(丝滑版)]]></description>
     </item>
   </channel>
 </rss>

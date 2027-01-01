@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Coffee</link>
     <description>咖啡时光（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:20:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/coffee.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>新 年 快 乐~~~</title>
+      <link>https://www.newsmth.net/nForum/article/Coffee/54811</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Coffee/54811</guid>
+      <author>Nike</author>
+      <pubDate>Fri, 01 Jan 2027 01:43:20 +0000</pubDate>
+      <description><![CDATA[咱们也热闹一下下 散积分 前50名]]></description>
+    </item>
     <item>
       <title>咖啡馆确实卷起来了</title>
       <link>https://www.newsmth.net/nForum/article/Coffee/54757</link>
@@ -398,14 +406,6 @@
       <author>siwajiao</author>
       <pubDate>Thu, 01 Oct 2026 08:49:57 +0000</pubDate>
       <description><![CDATA[19.5元，大杯520ml]]></description>
-    </item>
-    <item>
-      <title>咖啡也就是那个样子， (转载)</title>
-      <link>https://www.newsmth.net/nForum/article/Coffee/54468</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Coffee/54468</guid>
-      <author>benenyou</author>
-      <pubDate>Wed, 30 Sep 2026 12:37:39 +0000</pubDate>
-      <description><![CDATA[【 以下文字转载自 Bull 讨论区 】<br/>埃塞的豆子烘深了，也没什么果香味。如果放凉了，就更没什么口感了。<br/>【 在 benenyou 的大作中提到: 】<br/>: 咖啡也就是那个样子。鼻子闻到一股香味，喝在嘴里一些苦，一点酸，一点果香、巧克力味之类。<br/>: 真的也就是那个样子。感官刺激，一点嗅觉味觉的刺激。茶也是这样。不如音乐的三月不知肉味的感官冲激。<br/>: 不过音乐戏曲，终究是声色犬马，听多了也厌了。<br/>: ...................]]></description>
     </item>
   </channel>
 </rss>
