@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Baking</link>
     <description>烘焙坊（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:18:49 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/baking.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Baking/121022</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Baking/121022</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:50 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 102100  ↑2100<br/>[原因]: 本期版面积分考核(202612) 版面积分已达“积分帽”100000]]></description>
+    </item>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Baking/121021</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Baking/121021</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:50 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   101020 -&gt; 100000  ↓1020<br/>[原因]: 超帽调整]]></description>
+    </item>
     <item>
       <title>烘焙</title>
       <link>https://www.newsmth.net/nForum/article/Baking/121020</link>
@@ -388,21 +404,6 @@
       <author>dzsz</author>
       <pubDate>Wed, 08 Apr 2026 14:16:21 +0000</pubDate>
       <description><![CDATA[版面太冷啦<br/>我来活跃一下]]></description>
-    </item>
-    <item>
-      <title>版面积分变更记录</title>
-      <link>https://www.newsmth.net/nForum/article/Baking/120875</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Baking/120875</guid>
-      <author>deliver</author>
-      <pubDate>Wed, 01 Apr 2026 04:35:59 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:    81759 -&gt; 83732   ↑1973<br/>[原因]: 本期版面积分考核(202603)]]></description>
-    </item>
-    <item>
-      <title>面包机做面包都像是馒头口感，咋回事</title>
-      <link>https://www.newsmth.net/nForum/article/Baking/120870</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Baking/120870</guid>
-      <author>Iamaluckypig</author>
-      <pubDate>Fri, 06 Mar 2026 00:56:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

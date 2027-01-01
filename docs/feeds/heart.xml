@@ -5,9 +5,41 @@
     <link>https://www.newsmth.net/nForum/board/Heart</link>
     <description>你今天快乐吗（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:18:49 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/heart.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>晚餐：炒菠菜，烤红薯</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250923</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250923</guid>
+      <author>newluna81</author>
+      <pubDate>Fri, 01 Jan 2027 08:25:16 +0000</pubDate>
+      <description><![CDATA[嗯，好吃]]></description>
+    </item>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250922</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250922</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:36 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 104470  ↑4470<br/>[原因]: 本期版面积分考核(202612) 版面积分已达“积分帽”100000]]></description>
+    </item>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250921</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250921</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:36 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   103694 -&gt; 100000  ↓3694<br/>[原因]: 超帽调整]]></description>
+    </item>
+    <item>
+      <title>还是pinduoduo上买菜便宜</title>
+      <link>https://www.newsmth.net/nForum/article/Heart/250918</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250918</guid>
+      <author>newluna81</author>
+      <pubDate>Fri, 01 Jan 2027 07:17:53 +0000</pubDate>
+      <description><![CDATA[菜场的菜太贵了]]></description>
+    </item>
     <item>
       <title>元旦快乐！</title>
       <link>https://www.newsmth.net/nForum/article/Heart/250916</link>
@@ -373,38 +405,6 @@
       <author>teetea</author>
       <pubDate>Thu, 10 Dec 2026 00:02:14 +0000</pubDate>
       <description><![CDATA[管用！]]></description>
-    </item>
-    <item>
-      <title>穿秋裤了</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250738</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250738</guid>
-      <author>teetea</author>
-      <pubDate>Thu, 10 Dec 2026 00:02:14 +0000</pubDate>
-      <description><![CDATA[管用！]]></description>
-    </item>
-    <item>
-      <title>晚餐已经吃完了</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250731</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250731</guid>
-      <author>newluna81</author>
-      <pubDate>Wed, 09 Dec 2026 07:34:47 +0000</pubDate>
-      <description><![CDATA[山药裤带面，炒花菜，烤花生米<br/>好吃极了，面汤好好喝]]></description>
-    </item>
-    <item>
-      <title>晚餐已经吃完了</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250731</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Heart/250731</guid>
-      <author>newluna81</author>
-      <pubDate>Wed, 09 Dec 2026 07:34:47 +0000</pubDate>
-      <description><![CDATA[山药裤带面，炒花菜，烤花生米<br/>好吃极了，面汤好好喝]]></description>
-    </item>
-    <item>
-      <title>这个月吃饭到目前只花了21元</title>
-      <link>https://www.newsmth.net/nForum/article/Heart/250725</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Heart/250725</guid>
-      <author>newluna81</author>
-      <pubDate>Wed, 09 Dec 2026 00:48:22 +0000</pubDate>
-      <description><![CDATA[就3号买了一次菜，现在菜还没吃完]]></description>
     </item>
   </channel>
 </rss>

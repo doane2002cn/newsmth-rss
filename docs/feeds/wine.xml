@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Wine</link>
     <description>葡萄酒（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:18:49 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/wine.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Wine/47389</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Wine/47389</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:05:04 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 101147  ↑1147<br/>[原因]: 本期版面积分考核(202612) 版面积分已达“积分帽”100000]]></description>
+    </item>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Wine/47388</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Wine/47388</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:05:04 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100732 -&gt; 100000  ↓732<br/>[原因]: 超帽调整]]></description>
+    </item>
     <item>
       <title>用脚踩碎葡萄酿酒，你能接受吗？</title>
       <link>https://www.newsmth.net/nForum/article/Wine/47366</link>
@@ -391,14 +407,6 @@
       <author>sqsl</author>
       <pubDate>Mon, 30 Mar 2026 03:57:14 +0000</pubDate>
       <description><![CDATA[喜欢好喝的啤酒，吃的也不错就更好了。希望人不太多，适合两个人聊天<br/>求推荐，谢谢]]></description>
-    </item>
-    <item>
-      <title>今晚喝这个</title>
-      <link>https://www.newsmth.net/nForum/article/Wine/47249</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Wine/47249</guid>
-      <author>foxknox</author>
-      <pubDate>Sat, 21 Mar 2026 12:08:37 +0000</pubDate>
-      <description><![CDATA[现在已经干了半瓶了<br/>发自「今日水木 on FLA-AL20」]]></description>
     </item>
   </channel>
 </rss>

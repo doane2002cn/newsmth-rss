@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Motorbike</link>
     <description>摩托天地（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:18:49 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/motorbike.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Motorbike/269591</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Motorbike/269591</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:42 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 102941  ↑2941<br/>[原因]: 本期版面积分考核(202612) 版面积分已达“积分帽”100000]]></description>
+    </item>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Motorbike/269590</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Motorbike/269590</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:42 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   103787 -&gt; 100000  ↓3787<br/>[原因]: 超帽调整]]></description>
+    </item>
     <item>
       <title>今天风好大，不知道几级风能把摩托车吹倒？</title>
       <link>https://www.newsmth.net/nForum/article/Motorbike/269581</link>
@@ -391,22 +407,6 @@
       <author>deliver</author>
       <pubDate>Sun, 01 Nov 2026 02:57:45 +0000</pubDate>
       <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   104679 -&gt; 100000  ↓4679<br/>[原因]: 超帽调整]]></description>
-    </item>
-    <item>
-      <title>周末去办了一下交强险</title>
-      <link>https://www.newsmth.net/nForum/article/Motorbike/269340</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Motorbike/269340</guid>
-      <author>jiu</author>
-      <pubDate>Sat, 31 Oct 2026 05:29:11 +0000</pubDate>
-      <description><![CDATA[去年上的交强险，忘记在到期之前在网上续费了。只能去先下了。<br/>昌平的人保暂时专修，不能办理。所以去了德胜门那边的人保。人很少，不用排队。<br/>不知道是不是城区办理摩托车业务的人少？以前去昌平那边，都排队。。。]]></description>
-    </item>
-    <item>
-      <title>还得等长续航电动摩托</title>
-      <link>https://www.newsmth.net/nForum/article/Motorbike/269337</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Motorbike/269337</guid>
-      <author>HYNOS</author>
-      <pubDate>Thu, 29 Oct 2026 02:37:10 +0000</pubDate>
-      <description><![CDATA[根据 AI 估算，雅迪这种一度电能跑一百公里，大型电摩算 70 公里吧。<br/>给 6 度电磷酸铁锂，续航就有 400 多，电池重量 40 公斤。加上充电机传动系统等附件，跟一台 500 排量级的发动机及变速箱差不多。成本量产之后也差不太多，目测千元级差别。<br/>配合电动汽车充电桩使用，百公里电费一块钱，相比较 500 排量级中排，每一万公里省三千块，分分钟回本。性能方面秒杀。]]></description>
     </item>
   </channel>
 </rss>

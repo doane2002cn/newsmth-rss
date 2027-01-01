@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Older</link>
     <description>养老（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:34:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:18:49 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/older.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Older/14722</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Older/14722</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:57 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 101372  ↑1372<br/>[原因]: 本期版面积分考核(202612) 版面积分已达“积分帽”100000]]></description>
+    </item>
+    <item>
+      <title>版面积分变更记录</title>
+      <link>https://www.newsmth.net/nForum/article/Older/14721</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Older/14721</guid>
+      <author>deliver</author>
+      <pubDate>Fri, 01 Jan 2027 08:04:57 +0000</pubDate>
+      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   101552 -&gt; 100000  ↓1552<br/>[原因]: 超帽调整]]></description>
+    </item>
     <item>
       <title>长了髀肉</title>
       <link>https://www.newsmth.net/nForum/article/Older/14719</link>
@@ -389,22 +405,6 @@
       <author>VChart</author>
       <pubDate>Thu, 06 Aug 2026 02:22:51 +0000</pubDate>
       <description><![CDATA[【 以下文字转载自 WorkingLife 讨论区 】<br/>很久很久以前，在我的前前前公司上班，好几百人的大公司，销售部多少人、硬件开发部多少人、软件开发部多少人、人力行政部多少人等等，本地老当时还是地青，在软件开发部里面手撸C代码，但是，公司里面有单独一个首席科学家，哪个部门也不算，他就一个人就是一个职位，就叫做首席科学家，孤苦伶仃，平时也不知道他在干什么，只有偶尔在一些部门会议的时候会看到他给我们讲各种东西输出硬核知识，后来，突然有一次，HR部门叫我去找一下这个首席科学家，这个人就和我聊开了，问我要不要转部门到他这个首席科学家来，我当时也不知道怎么回事脑抽了，就拒绝了，还是坚持手写C语言，但是没过多久我就离职了，再后来跳槽到别的很小的公司了，没过多久，就听说原公司的这个首席科学家离职走了，我现在想起来这件事，才意识到，这首席科学家是不是想推荐让我接任整个好几百人的首席科学家啊，我是不是错失了一个亿啊]]></description>
-    </item>
-    <item>
-      <title>版面积分变更记录</title>
-      <link>https://www.newsmth.net/nForum/article/Older/14391</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Older/14391</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 01 Aug 2026 13:24:42 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   100000 -&gt; 101711  ↑1711<br/>[原因]: 本期版面积分考核(202607) 版面积分已达“积分帽”100000]]></description>
-    </item>
-    <item>
-      <title>版面积分变更记录</title>
-      <link>https://www.newsmth.net/nForum/article/Older/14390</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Older/14390</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 01 Aug 2026 13:24:42 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:   103266 -&gt; 100000  ↓3266<br/>[原因]: 超帽调整]]></description>
     </item>
   </channel>
 </rss>
