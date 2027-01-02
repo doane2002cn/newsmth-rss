@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Boy</link>
     <description>老男孩（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:31:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:55:33 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/boy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>毛骨悚然的电话</title>
+      <link>https://www.newsmth.net/nForum/article/Boy/1311588</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Boy/1311588</guid>
+      <author>shuhanmoon</author>
+      <pubDate>Sat, 02 Jan 2027 05:46:07 +0000</pubDate>
+      <description><![CDATA[刚接到一个电话<br/>据说是我的小学同学xx<br/>他问我<br/>老张<br/>我儿子肾病<br/>你能找到肾源吗<br/>吓死我了<br/>放了电话好久<br/>我才隐隐约约想起来<br/>好像是有这么个人<br/>这至少三十年没联系了]]></description>
+    </item>
     <item>
       <title>版面积分变更记录</title>
       <link>https://www.newsmth.net/nForum/article/Boy/1311580</link>
@@ -399,14 +407,6 @@
       <author>sherry2010</author>
       <pubDate>Wed, 16 Dec 2026 00:45:47 +0000</pubDate>
       <description><![CDATA[按照阴历，今天是我的生日。（按照阳历，是冬至之后）<br/>作为一个草食动物的兔子，出生在如此寒冷的冬天，实在是没什么福气。]]></description>
-    </item>
-    <item>
-      <title>莫名其妙的心里难受</title>
-      <link>https://www.newsmth.net/nForum/article/Boy/1311225</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Boy/1311225</guid>
-      <author>shuhanmoon</author>
-      <pubDate>Tue, 15 Dec 2026 13:40:14 +0000</pubDate>
-      <description><![CDATA[人生最美好的时光已经过完了<br/>以后就是江河日下<br/>一年不如一年]]></description>
     </item>
   </channel>
 </rss>

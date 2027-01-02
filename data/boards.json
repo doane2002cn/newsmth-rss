@@ -307,6 +307,7 @@
   "Score": "积分",
   "ScoreService": "积分服务",
   "SecondBook": "二手图书市场",
+  "SecondComputer": "二手电脑市场",
   "SecondDigi": "二手数码产品",
   "SecondMarket": "二手市场主版",
   "Shaanxi": "三秦大地·陕西",
@@ -381,5 +382,5 @@
   "Zhejiang": "诗画之江·浙江",
   "ZuFang": "中介租房"
  },
- "generated": "2026-12-30T05:59:00+00:00"
+ "generated": "2027-01-02T05:51:41+00:00"
 }

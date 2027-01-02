@@ -5,9 +5,25 @@
     <link>https://www.newsmth.net/nForum/board/Children</link>
     <description>孩子（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:31:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:55:33 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/children.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>现在的孩子还看四大名著么？</title>
+      <link>https://www.newsmth.net/nForum/article/Children/932753782</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Children/932753782</guid>
+      <author>DDOO</author>
+      <pubDate>Sat, 02 Jan 2027 05:46:27 +0000</pubDate>
+      <description><![CDATA[想问一下]]></description>
+    </item>
+    <item>
+      <title>初中一加三政策适合啥样的孩子？</title>
+      <link>https://www.newsmth.net/nForum/article/Children/932753780</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Children/932753780</guid>
+      <author>wjhtingery</author>
+      <pubDate>Sat, 02 Jan 2027 01:34:42 +0000</pubDate>
+      <description><![CDATA[学习中不溜的？<br/>--发自 ismth(丝滑版)]]></description>
+    </item>
     <item>
       <title>求助：孩子鼻子被挠伤如何处理</title>
       <link>https://www.newsmth.net/nForum/article/Children/932753776</link>
@@ -387,22 +403,6 @@
       <author>guoguostella</author>
       <pubDate>Sat, 21 Nov 2026 02:53:39 +0000</pubDate>
       <description><![CDATA[孩子鼻炎+腺样体肿大是去儿研所还是儿童医院呀]]></description>
-    </item>
-    <item>
-      <title>孩子鼻炎+腺样体肿大是去儿研所还是儿童医院呀</title>
-      <link>https://www.newsmth.net/nForum/article/Children/932753384</link>
-      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Children/932753384</guid>
-      <author>guoguostella</author>
-      <pubDate>Sat, 21 Nov 2026 02:53:39 +0000</pubDate>
-      <description><![CDATA[孩子鼻炎+腺样体肿大是去儿研所还是儿童医院呀]]></description>
-    </item>
-    <item>
-      <title>[求助]孩子线上看病就医渠道求推荐</title>
-      <link>https://www.newsmth.net/nForum/article/Children/932753350</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Children/932753350</guid>
-      <author>Janetjiao</author>
-      <pubDate>Wed, 18 Nov 2026 07:20:03 +0000</pubDate>
-      <description><![CDATA[10年前使用过好大夫在线，那会儿感觉这个APP挺火爆，现在好像医生很少了，活跃度也不高。<br/>求推线好用的线上看病就医渠道，主要是针对一些慢性问题的咨询，实在是不想跑医院。]]></description>
     </item>
   </channel>
 </rss>
