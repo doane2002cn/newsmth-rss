@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 13:55:33 +0800",
+  "generated": "2027-01-02 21:31:20 +0800",
   "banned": false,
   "sources": [
     {
@@ -209,7 +209,7 @@
     {
       "key": "single",
       "name": "光协",
-      "count": 55,
+      "count": 56,
       "status": "更新 +20"
     },
     {

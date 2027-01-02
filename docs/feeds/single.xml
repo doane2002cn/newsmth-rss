@@ -5,9 +5,17 @@
     <link>https://www.newsmth.net/nForum/board/Single</link>
     <description>光协（水木社区 newsmth.net）</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:55:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:31:20 +0000</lastBuildDate>
     <generator>newsmth-rss</generator>
     <atom:link href="https://doane2002cn.github.io/newsmth-rss/feeds/single.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[求助]求积分1000</title>
+      <link>https://www.newsmth.net/nForum/article/Single/4599936</link>
+      <guid isPermaLink="true">https://www.newsmth.net/nForum/article/Single/4599936</guid>
+      <author>zizailaodeng</author>
+      <pubDate>Sat, 02 Jan 2027 10:43:52 +0000</pubDate>
+      <description><![CDATA[离开水木多年，新年回归]]></description>
+    </item>
     <item>
       <title>版面积分变更记录</title>
       <link>https://www.newsmth.net/nForum/article/Single/4599763</link>
@@ -397,14 +405,6 @@
       <author>miao77777</author>
       <pubDate>Wed, 15 Jul 2026 02:22:54 +0000</pubDate>
       <description><![CDATA[一个人吃双份，不错]]></description>
-    </item>
-    <item>
-      <title>版面积分变更记录</title>
-      <link>https://www.newsmth.net/nForum/article/Single/4599070</link>
-      <guid isPermaLink="true">http://www.newsmth.net/nForum/article/Single/4599070</guid>
-      <author>deliver</author>
-      <pubDate>Sat, 11 Jul 2026 08:32:07 +0000</pubDate>
-      <description><![CDATA[【此篇文章是由自动发信系统所张贴】<br/>[版面积分变更情况]<br/>版面积分:    89897 -&gt; 91732   ↑1835<br/>[原因]: 本期版面积分考核(202606)]]></description>
     </item>
   </channel>
 </rss>
